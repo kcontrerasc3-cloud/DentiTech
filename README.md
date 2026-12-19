@@ -24,7 +24,7 @@ DentiTech/
 └── PFC/
     └── E1/                          # Entrega 1
         ├── main.tex                 # Documento principal LaTeX
-        ├── DentiTech.pdf            # Informe técnico compilado
+        ├── main.pdf                 # Informe técnico compilado
         ├── DentiTech.zip            # Proyecto fuente de Overleaf
         ├── referencias.bib          # Bibliografía en formato IEEE
         ├── figuras/                 # Diagramas exportados en PNG
@@ -51,7 +51,7 @@ Se consideran ocho actores en el modelo de contexto. Los roles de Asistente dent
 
 ## Documentos de la Entrega 1
 
-- **Informe PDF:** `PFC/E1/DentiTech.pdf`
+- **Informe PDF:** `PFC/E1/main.pdf`
 - **Proyecto Overleaf:** `PFC/E1/DentiTech.zip`
 - **Archivo principal:** `PFC/E1/main.tex`
 - **Bibliografía:** `PFC/E1/referencias.bib`
