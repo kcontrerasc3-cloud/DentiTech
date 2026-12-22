@@ -8,84 +8,113 @@
 
 \section{Partes Interesadas y Contexto del Sistema}
 
-\subsection{Matriz Poder-Interés}
+\subsection{Identificación y Caracterización de Partes Interesadas}
 
-Conforme a la norma ISO/IEC/IEEE 29148:2018 \cite{iso29148}, la especificación rigurosa de requisitos demanda identificar previamente a las partes interesadas que interactúan con el sistema o reciben impacto de su operación en la \textbf{Clínica Odontológica Medicus}, ubicada en el sector Cooperativa Jet de la ciudad de Quevedo, provincia de Los Ríos, Ecuador. Para garantizar el cumplimiento de confidencialidad establecido en la Ley Orgánica de Protección de Datos Personales (LOPDP) \cite{lopdp2021}, los actores se caracterizan exclusivamente por su rol organizacional, sin registrar identidades personales.
-
-La Tabla~\ref{tab:partes_interesadas} detalla los ocho roles propuestos para la operación de la Clínica Odontológica Medicus, su interés principal respecto al sistema \textbf{DentiTech}, su grado de influencia sobre las decisiones del proyecto, su disponibilidad estimada para las sesiones de elicitación y la estrategia de participación asignada.
+La identificación de las partes interesadas de DentiTech
+se actualiza a partir de las entrevistas realizadas.
+Se diferencia entre los roles identificados mediante
+evidencias y aquellos pendientes de confirmación
+en la Clínica Odontológica Medicus.
 
 \begin{table}[htbp]
 \centering
-\caption{Caracterización de las partes interesadas de la Clínica Odontológica Medicus}
+\caption{Caracterización actualizada de las partes interesadas}
 \label{tab:partes_interesadas}
-\begingroup
-\scriptsize
-\setlength{\tabcolsep}{3pt}
-\renewcommand{\arraystretch}{1.18}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.3}
+
 \begin{tabularx}{\textwidth}{
->{\raggedright\arraybackslash}p{1.65cm}
+>{\raggedright\arraybackslash}p{2.2cm}
 >{\raggedright\arraybackslash}X
->{\centering\arraybackslash}p{0.95cm}
->{\centering\arraybackslash}p{0.75cm}
->{\raggedright\arraybackslash}p{1.35cm}
->{\raggedright\arraybackslash}X}
+>{\raggedright\arraybackslash}p{3.2cm}
+>{\raggedright\arraybackslash}p{2.6cm}}
+
 \toprule
-\textbf{Rol} & \textbf{Interés principal} & \textbf{Influencia} &
-\textbf{Interés} & \textbf{Disponibilidad} &
+\textbf{Rol} &
+\textbf{Necesidad identificada o propuesta} &
+\textbf{Fuente y estado} &
 \textbf{Estrategia de participación}\\
 \midrule
+
 Administrador &
-Supervisar indicadores clínicos y operativos, gestionar roles de usuario, respaldos, cobros, saldos y reportes gerenciales. &
-Alta & Alto & Baja (1--2 h/sem) &
-Entrevistas ejecutivas breves y validación de reportes administrativos y financieros clave.\\
+Supervisar los procesos administrativos, cobros y reportes. &
+Propuesto en E1. Pendiente de validación. &
+Entrevista directa.\\
+
 \addlinespace
 
-Odontólogo &
-Agilizar el registro de odontogramas digitales, diagnósticos, planes de tratamiento, evoluciones clínicas y recetas. &
-Alta & Alto & Media (2--3 h/sem) &
-Talleres de prototipado de interfaz clínica y observación directa en consultorio.\\
+Odontóloga &
+Registrar y consultar información relacionada
+con la atención odontológica. &
+Rol mencionado en MED-ASD-01.
+Necesidades pendientes de validación directa. &
+Entrevista y revisión del proceso clínico.\\
+
 \addlinespace
 
 Higienista &
-Consultar planes de tratamiento programados, registrar consumo de insumos y controlar protocolos de bioseguridad. &
-Media & Alto & Media (2 h/sem) &
-Cuestionario operativo y observación del flujo de preparación de instrumental.\\
+Apoyar los procedimientos odontológicos. &
+Propuesto en E1. Pendiente de confirmación. &
+Entrevista, si se confirma el rol.\\
+
 \addlinespace
 
 Recepcionista &
-Administrar la agenda de citas, confirmar asistencia, reducir inasistencias y registrar filiación de pacientes. &
-Alta & Alto & Alta (3--4 h/sem) &
-Entrevista semiestructurada y observación directa en el puesto de recepción.\\
+Gestionar citas y registrar información de pacientes. &
+Propuesto en E1. La asistente realiza estas actividades
+según MED-ASD-01. &
+Confirmar si existe como puesto independiente.\\
+
 \addlinespace
 
 Paciente &
-Recibir recordatorios oportunos de citas, conocer presupuestos claros de tratamientos y acceder a sus comprobantes. &
-Baja & Alto & Baja (15 min/cita) &
-Cuestionario breve de satisfacción y canales de comunicación post-atención.\\
+Recibir confirmaciones, recordatorios y proteger
+la privacidad de su información. &
+EXT-PAC-01 y EXT-PAC-02.
+Fuentes externas. &
+Validación con pacientes de Medicus.\\
+
 \addlinespace
 
 Proveedor de insumos &
-Recibir órdenes de reposición oportunas y mantener actualizados catálogos, lotes y fechas de caducidad. &
-Baja & Bajo & Baja (bajo demanda) &
-Revisión de formatos de pedidos y listas de precios vigentes.\\
+Coordinar el abastecimiento de materiales odontológicos. &
+Propuesto en E1. Pendiente de validación. &
+Entrevista y revisión documental.\\
+
 \addlinespace
 
 Asistente dental &
-Consultar citas programadas, apoyar la preparación de consultorios y registrar los materiales utilizados durante los procedimientos odontológicos. &
-Media & Alto & Media (2 h/sem, estimada) &
-Entrevista breve y observación del proceso de preparación del consultorio.\\
+Registrar datos de pacientes, coordinar y reprogramar
+citas e identificar citas pendientes de confirmación. &
+Entrevista MED-ASD-01. &
+Entrevista y validación de requisitos.\\
+
 \addlinespace
 
 Responsable de contabilidad &
-Consultar registros de cobros, abonos, saldos pendientes y reportes de ingresos asociados a los tratamientos. &
-Media & Alto & Baja (1 h/sem, estimada) &
-Entrevista semiestructurada y revisión de formatos de cobros y reportes administrativos.\\
+Consultar cobros, abonos y saldos pendientes. &
+Propuesto en E1. Pendiente de confirmación. &
+Entrevista y revisión de registros.\\
+
 \bottomrule
 \end{tabularx}
-\endgroup
 \end{table}
 
-Los roles de Asistente dental y Responsable de contabilidad se incorporan como propuestas complementarias para la elicitación. Su existencia como funciones diferenciadas y las disponibilidades indicadas deberán confirmarse con la Clínica Odontológica Medicus.
+La entrevista realizada a la asistente dental permite
+identificar su participación en la gestión de citas.
+Los demás cargos administrativos requieren validación
+para determinar si corresponden a puestos independientes.
+
+Las entrevistas a pacientes externos se consideran
+fuentes complementarias y no representan directamente
+el funcionamiento de la Clínica Medicus.
+
+La disponibilidad, influencia y nivel de interés
+de cada participante se encuentran pendientes
+de validación definitiva.
+
+
 
 \subsection{Matriz Poder-Interés}
 
@@ -231,6 +260,5 @@ Pendiente de validación.\\
 \end{tabularx}
 \end{table}
 
-\end{table}
 
 % FIN DEL APORTE INDIVIDUAL DE LANDY FUERTES
