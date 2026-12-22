@@ -143,71 +143,94 @@ En el modelo de ocho actores, el Asistente dental se relaciona con la consulta d
 
 El sistema central gestiona de manera integrada el agendamiento de citas, la historia clínica odontológica (odontograma, diagnósticos y evoluciones), el control de inventario de insumos y la administración de cobros y reportes. Quedan fuera de la frontera del software los equipos médicos de diagnóstico por imagen (rayos X intraorales) y las plataformas bancarias externas, con las cuales únicamente se registran referencias documentales de resultados o comprobantes de pago.
 
-El diagrama de contexto presenta las interacciones propuestas para los ocho roles, conservando los seis actores originales del modelo elaborado por Landy e incorporando los dos roles complementarios sujetos a validación.
 
 \subsection{Análisis de las Ocho Perspectivas del Contexto}
 
-Para asegurar una comprensión integral del entorno donde operará \textbf{DentiTech} en la Clínica Odontológica Medicus (sector Cooperativa Jet, Quevedo), la Tabla~\ref{tab:ocho_perspectivas} sistematiza el análisis bajo las ocho perspectivas del contexto definidas en el sílabo de la asignatura \cite{ireb2026}.
+El análisis del contexto de DentiTech se organiza según las ocho
+perspectivas indicadas en la retroalimentación de la primera
+entrega. Se distinguen los hallazgos obtenidos mediante entrevistas,
+las propuestas del equipo y los aspectos pendientes de validación.
 
 \begin{table}[htbp]
 \centering
-\caption{Análisis del entorno operativo de Medicus según ocho perspectivas del contexto}
+\caption{Análisis de las ocho perspectivas del contexto de DentiTech}
 \label{tab:ocho_perspectivas}
-\begingroup
-\scriptsize
-\setlength{\tabcolsep}{3pt}
-\renewcommand{\arraystretch}{1.2}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.3}
+
 \begin{tabularx}{\textwidth}{
->{\raggedright\arraybackslash}p{2.25cm}
+>{\raggedright\arraybackslash}p{1.8cm}
 >{\raggedright\arraybackslash}X
->{\raggedright\arraybackslash}X}
+>{\raggedright\arraybackslash}p{3.1cm}}
 \toprule
 \textbf{Perspectiva} &
-\textbf{Aspecto evaluado en el dominio odontológico} &
-\textbf{Hallazgo en la Clínica Odontológica Medicus}\\
+\textbf{Hallazgo o aspecto analizado} &
+\textbf{Fuente y estado}\\
 \midrule
 
-1. Negocio / Organizacional &
-Estructura jerárquica, flujo de atención al paciente, horarios de consulta y modelo de cobro por procedimientos. &
-La clínica opera en el sector Cooperativa Jet de Quevedo brindando atención odontológica bajo esquema de citas programadas y atención por demanda, con cobros por sesión o abonos por tratamiento supervisados por el Administrador.\\
+Uso &
+La asistente dental participa en el registro de datos de
+pacientes, la coordinación y la reprogramación de citas. &
+Entrevista MED-ASD-01.\\
+
 \addlinespace
 
-2. Usuario / Operativa &
-Nivel de alfabetización digital del personal (Administrador, Odontólogo, Higienista, Recepcionista) y carga en horas pico. &
-El personal clínico y administrativo maneja herramientas ofimáticas básicas; el registro actual de citas y fichas presenta cuellos de botella en horas de mayor afluencia de pacientes.\\
+Sujeto &
+El dominio comprende pacientes, profesionales, citas,
+tratamientos y pagos. Los campos obligatorios de los
+registros requieren validación. &
+Alcance E1 y entrevista MED-ASD-01.\\
+
 \addlinespace
 
-3. Técnica / Tecnológica &
-Equipamiento de cómputo disponible en recepción y consultorios, conectividad a internet y respaldos locales. &
-El establecimiento cuenta con estaciones de cómputo en área administrativa y acceso a internet comercial estable, sin un sistema integrado especializado en gestión odontológica.\\
+TI &
+Se requiere identificar los equipos informáticos,
+la conectividad y las herramientas utilizadas actualmente
+en la clínica. &
+Pendiente de validación.\\
+
 \addlinespace
 
-4. Datos / Información &
-Volumen de historias clínicas activas, estructura del odontograma, trazabilidad de abonos e inventario de insumos. &
-Las historias clínicas, odontogramas, pagos y movimientos de insumos requieren centralización digital para evitar duplicidad de fichas y facilitar el seguimiento histórico por paciente.\\
+Desarrollo &
+El equipo utiliza GitHub para el control de versiones,
+LaTeX para la documentación y Draw.io para el modelado. &
+Repositorio del proyecto.\\
+
 \addlinespace
 
-5. Legal / Normativa &
-Cumplimiento de la LOPDP del Ecuador \cite{lopdp2021} respecto a datos sensibles de salud, consentimiento informado y normativa sanitaria del MSP. &
-La clínica requiere custodia estricta de historias clínicas y consentimientos informados firmados antes de intervenciones invasivas, bajo principios de confidencialidad y control de acceso por rol.\\
+Negocio &
+La clínica ofrece servicios de odontología general
+y estética, según lo indicado por la asistente dental. &
+Entrevista MED-ASD-01.\\
+
 \addlinespace
 
-6. Económica / Financiera &
-Restricciones presupuestarias para licenciamiento de software, costos de mantenimiento e impacto de insumos caducados. &
-Se prioriza una solución sostenible sin costos elevados de licenciamiento recurrente, orientada a reducir pérdidas por caducidad de materiales entregados por el Proveedor de insumos.\\
+Innovación &
+Se propone centralizar la gestión de citas e identificar
+a los pacientes que todavía no han confirmado su asistencia. &
+Propuesta derivada de MED-ASD-01.\\
+
 \addlinespace
 
-7. Cultural / Social &
-Hábitos de comunicación de los pacientes de Quevedo (preferencia por mensajería instantánea) y adopción del sistema. &
-Los pacientes del sector prefieren confirmaciones y recordatorios ágiles mediante mensajería instantánea, mientras que el equipo clínico demanda interfaces intuitivas de rápida adopción.\\
+Sociedad &
+Los pacientes entrevistados expresaron la necesidad de
+mantener privada su información clínica. &
+EXT-PAC-01 y EXT-PAC-02.
+Fuentes externas.\\
+
 \addlinespace
 
-8. Ambiental / Física &
-Condiciones físicas de los consultorios (iluminación, bioseguridad, uso de guantes durante la consulta) que condicionan la operación. &
-La operación clínica del Odontólogo e Higienista exige interfaces de registro rápido con mínima manipulación de periféricos durante la atención y equipos fuera de zonas húmedas.\\
+Técnica &
+Se deben identificar las condiciones físicas y técnicas
+del consultorio que puedan afectar la utilización
+del sistema. &
+Pendiente de validación.\\
+
 \bottomrule
 \end{tabularx}
-\endgroup
+\end{table}
+
 \end{table}
 
 % FIN DEL APORTE INDIVIDUAL DE LANDY FUERTES
