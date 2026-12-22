@@ -114,40 +114,57 @@ La disponibilidad, influencia y nivel de interés
 de cada participante se encuentran pendientes
 de validación definitiva.
 
-
-
 \subsection{Matriz Poder-Interés}
 
-A partir de los atributos de poder e interés consignados en la Tabla~\ref{tab:partes_interesadas}, la Figura~\ref{fig:matriz_poder_interes} clasifica a los ocho roles propuestos dentro de los cuatro cuadrantes de gobernanza según su grado de influencia y nivel de interés en el sistema \textbf{DentiTech} \cite{iso29148}.
+La matriz poder-interés permite establecer estrategias
+de participación para las partes interesadas de DentiTech.
+Su clasificación es preliminar, debido a que los niveles
+de influencia e interés requieren validación con Medicus.
+
+La entrevista MED-ASD-01 confirma la participación
+de la asistente dental en el registro de pacientes
+y la coordinación de citas. Sin embargo, su capacidad
+de decisión sobre el sistema todavía debe determinarse.
 
 \begin{figure}[htbp]
 \centering
-\IfFileExists{figuras/matriz_poder_interes.png}{
-    \includegraphics[width=0.88\textwidth]{figuras/matriz_poder_interes.png}
-}{
-    \fbox{\parbox{0.82\textwidth}{
-        \centering
-        Imagen pendiente: matriz poder-interés.\\
-        Verificar el archivo figuras/matriz\_poder\_interes.png
-    }}
-}
-\caption{Matriz Poder-Interés de las ocho partes interesadas propuestas para DentiTech}
+\includegraphics[width=0.88\textwidth]
+{figuras/matriz_poder_interes.png}
+\caption{Matriz poder-interés preliminar de DentiTech}
 \label{fig:matriz_poder_interes}
 \end{figure}
 
-La clasificación de los dos roles complementarios es preliminar y deberá validarse con la clínica. La matriz considera los ocho roles identificados en la caracterización de partes interesadas.
-
-La distribución resultante orienta la estrategia de participación durante la ingeniería de requisitos:
+La clasificación propuesta se distribuye de la
+siguiente manera:
 
 \begin{itemize}
-    \item \textbf{Gestionar de cerca (Alto Poder / Alto Interés):} Agrupa al \textbf{Administrador}, al \textbf{Odontólogo} y a la \textbf{Recepcionista}. Estos roles definen las reglas operativas, clínicas y administrativas de la Clínica Odontológica Medicus; su validación continua es indispensable para aprobar los entregables del sistema.
 
-    \item \textbf{Mantener satisfecho (Alto Poder / Bajo-Medio Interés):} No registra actores exclusivos en este cuadrante, dado que los roles con mayor capacidad de decisión en la clínica participan directamente en la operación diaria del sistema.
+    \item \textbf{Gestionar de cerca:}
+    Administrador y odontóloga, considerando su posible
+    participación en las decisiones administrativas
+    y clínicas del proyecto.
 
-    \item \textbf{Mantener informado (Bajo-Medio Poder / Alto Interés):} Comprende al \textbf{Higienista}, al \textbf{Paciente}, al \textbf{Asistente dental} y al \textbf{Responsable de contabilidad}. Sus necesidades sobre flujos de preparación clínica, bioseguridad, recordatorios, claridad en presupuestos y seguimiento de cobros se recogen mediante instrumentos focalizados sin sobrecargar las decisiones arquitectónicas.
+    \item \textbf{Mantener satisfechos:}
+    No se han identificado participantes definitivos
+    para este cuadrante.
 
-    \item \textbf{Monitorear (Bajo Poder / Bajo Interés):} Corresponde al \textbf{Proveedor de insumos}, cuya interacción se limita al intercambio estándar de catálogos, lotes, fechas de caducidad y órdenes de reposición.
+    \item \textbf{Mantener informados:}
+    Asistente dental, pacientes, recepcionista,
+    higienista y responsable de contabilidad,
+    considerando las necesidades operativas propuestas.
+
+    \item \textbf{Monitorear:}
+    Proveedor de insumos, cuya participación
+    debe validarse con la organización.
+
 \end{itemize}
+
+La ubicación de cada rol dentro de la matriz constituye
+una propuesta de análisis del equipo y no una medición
+confirmada por la clínica. Los roles pendientes de
+identificación deberán validarse durante las próximas
+actividades de elicitación.
+
 
 \subsection{Contexto y Límites del Sistema}
 
