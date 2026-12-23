@@ -25,7 +25,7 @@ DentiTech/
     └── E1/                          # Entrega 1
         ├── main.tex                 # Documento principal LaTeX
         ├── main.pdf                 # Informe técnico compilado
-        ├── DentiTech.zip            # Proyecto fuente de Overleaf
+        ├── DentiTech.zip            # Archivo histórico; no usar para compilar
         ├── referencias.bib          # Bibliografía en formato IEEE
         ├── figuras/                 # Diagramas exportados en PNG
         ├── modelos/                 # Diagramas editables Draw.io
