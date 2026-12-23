@@ -51,8 +51,6 @@ Se consideran ocho actores en el modelo de contexto. Los roles de Asistente dent
 
 ## Documentos de la Entrega 1
 
-## Documentos de la Entrega 1
-
 - **Informe PDF:** `PFC/E1/main.pdf`
 - **Archivo principal:** `PFC/E1/main.tex`
 - **Bibliografía:** `PFC/E1/referencias.bib`
@@ -111,6 +109,18 @@ Por protección de datos personales, no deben publicarse historias clínicas, id
 
 ## Estado del Proyecto
 
-**Entrega 1:** Informe integrado, diagramas, instrumentos, bibliografía y archivos fuente organizados en el repositorio.
+**Entrega 1:** En proceso de corrección según la
+retroalimentación de mi docente.
 
-**Pendiente:** Completar las evidencias de campo y validaciones que correspondan.
+**Correcciones realizadas:**
+
+- Actualización de las ocho perspectivas del contexto.
+- Revisión de partes interesadas.
+- Actualización de la matriz poder-interés.
+- Actualización del diagrama de contexto.
+- Integración del aporte individual en main.tex.
+- Corrección de la referencia LaTeX.
+- Actualización de las instrucciones de compilación.
+
+**Pendiente:** Verificar la compilación, actualizar el PDF
+y completar las evidencias y validaciones.
