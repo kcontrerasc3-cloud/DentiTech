@@ -43,11 +43,14 @@ efectuados y los aspectos pendientes de comprobación.
 - PFC/E1/main.tex
 - README.md
 
-## Verificación
 
-El historial de GitHub permite consultar las modificaciones
-efectuadas. Las correcciones pendientes deberán comprobarse
-antes de finalizar la segunda entrega.
+## Trazabilidad de las modificaciones
 
-Se recibió asistencia de ChatGPT para estructurar este
-registro y revisar aspectos técnicos de las correcciones.
+| Corrección | Archivo modificado | Commit |
+|---|---|---|
+| COR-04 | PFC/E1/modelos/matriz_poder_interes.drawio | 726ffc0 |
+| COR-05 | PFC/E1/modelos/diagrama_contexto.drawio | 25bc7ea |
+| COR-08 | README.md | df4f511 |
+
+Los identificadores restantes se incorporarán después
+de comprobar el historial de modificaciones de cada archivo.
