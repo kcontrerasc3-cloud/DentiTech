@@ -51,21 +51,55 @@ Se consideran ocho actores en el modelo de contexto. Los roles de Asistente dent
 
 ## Documentos de la Entrega 1
 
+## Documentos de la Entrega 1
+
 - **Informe PDF:** `PFC/E1/main.pdf`
-- **Proyecto Overleaf:** `PFC/E1/DentiTech.zip`
 - **Archivo principal:** `PFC/E1/main.tex`
 - **Bibliografía:** `PFC/E1/referencias.bib`
+- **Aportes individuales:** `PFC/E1/aportes/`
+- **Figuras:** `PFC/E1/figuras/`
 - **Evidencias:** `PFC/E1/evidencias/MANIFIESTO.md`
+
+El archivo `DentiTech.zip` corresponde a una versión
+anterior y no debe utilizarse para compilar.
+
+## Compilación local desde el repositorio
+
+Se requiere Git y una instalación de LaTeX,
+como TeX Live o MiKTeX.
+
+Clonar el repositorio:
+
+```bash
+git clone https://github.com/kcontrerasc3-cloud/DentiTech.git
+cd DentiTech/PFC/E1
+```
+
+Ejecutar los siguientes comandos:
+
+```bash
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+bibtex main
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+```
+
+El resultado esperado es el archivo main.pdf.
 
 ## Compilación en Overleaf
 
-1. Descargar `DentiTech.zip`.
-2. Ingresar a https://www.overleaf.com/.
-3. Crear un proyecto mediante la opción de subir un archivo ZIP.
-4. Seleccionar `main.tex` como documento principal.
-5. Compilar el proyecto y generar el PDF.
+1. Descargar el repositorio actualizado mediante Code > Download ZIP.
+2. Descomprimir e ingresar a PFC/E1.
+3. Comprimir main.tex, referencias.bib y las carpetas
+   aportes/ y figuras/.
+4. Subir el nuevo ZIP a Overleaf.
+5. Seleccionar main.tex como documento principal.
+6. Utilizar pdfLaTeX como compilador.
+7. Compilar y revisar los mensajes de error.
 
-El archivo `main.tex` contiene el informe integrado. Los archivos individuales de la carpeta `aportes/` documentan las contribuciones de cada integrante y no deben compilarse de forma independiente.
+El documento principal incorpora el aporte de partes
+interesadas y contexto mediante el comando `\input`.
+Debe conservarse la estructura de carpetas del repositorio.
 
 ## Evidencias y Validación
 
