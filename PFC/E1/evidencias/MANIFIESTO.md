@@ -22,13 +22,12 @@ Este manifiesto distingue los documentos elaborados por el equipo de las evidenc
 
 | ID | Documento | Ubicación | Estado |
 |---|---|---|---|
-| DOC-01 | Guion de entrevista | `../instrumentos/01_guion_entrevista.pdf` | Disponible |
-| DOC-02 | Cuestionario | `../instrumentos/02_cuestionario.pdf` | Disponible |
-| DOC-03 | Guía de observación | `../instrumentos/03_guia_observacion.pdf` | Disponible |
-| DOC-04 | Consentimiento informado | `../instrumentos/04_consentimiento_informado.pdf` | Disponible |
+| DOC-01 | Consentimiento Informado DentiTech | `../instrumentos/Consentimiento_Informado_DentiTech (tex y pdf)` | Disponible |
+| DOC-02 | Guion de entrevista a odontólogos| `../instrumentos/Guion_de_entrevista_a_odontólogos (tex y pdf)` | Disponible |
+| DOC-03 | Guion de entrevista a pacientes | `../instrumentos/Guion_de_entrevista_a_pacientes (tex y pdf)` | Disponible |
 | MOD-01 | Diagrama de contexto | `../modelos/diagrama_contexto.drawio` | Disponible |
 | MOD-02 | Matriz poder-interés | `../modelos/matriz_poder_interes.drawio` | Disponible |
-| INF-01 | Informe DentiTech | `../DentiTech.pdf` | Disponible |
+| INF-01 | Informe DentiTech | `../main.pdf` | Disponible |
 
 **Nota:** Los instrumentos y modelos son productos elaborados para el proyecto. Su existencia no demuestra que se hayan aplicado entrevistas, observaciones o validaciones con Medicus.
 
