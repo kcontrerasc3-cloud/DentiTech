@@ -281,6 +281,46 @@ Responsable de contabilidad (propuesto) & Consultar registros de cobros, abonos,
 
 Los roles de \textit{Asistente dental} y \textit{Responsable de contabilidad} se incorporan como propuestas complementarias para la elicitaci{\'o}n. Su existencia como funciones diferenciadas y las disponibilidades indicadas deber{\'a}n confirmarse con la Cl{\'i}nica Odontol{\'o}gica Medicus.
 
+\subsection{Matriz Poder-Inter{\'e}s}
+
+A partir de los atributos de poder e inter{\'e}s consignados en la Tabla~\ref{tab:partes_interesadas}, la Figura~\ref{fig:matriz_poder_interes} clasifica a los ocho roles propuestos dentro de los cuatro cuadrantes de gobernanza seg{\'u}n su grado de influencia y nivel de inter{\'e}s en el sistema DentiTech \cite{iso29148}. La clasificaci{\'o}n de los dos roles complementarios es preliminar y deber{\'a} validarse con la cl{\'i}nica.
+
+% NOTA: Si tu imagen tiene otro nombre o ruta, ajusta el \includegraphics.
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figuras/matriz_poder_interes.png}
+\caption{Matriz Poder-Inter{\'e}s de las ocho partes interesadas propuestas para DentiTech}
+\label{fig:matriz_poder_interes}
+\end{figure}
+
+La distribuci{\'o}n resultante orienta la estrategia de participaci{\'o}n durante la ingenier{\'i}a de requisitos:
+
+\begin{itemize}
+    \item \textbf{Gestionar de cerca (Alto Poder / Alto Inter{\'e}s):} Agrupa al Administrador, al Odont{\'o}logo y a la Recepcionista. Estos roles definen las reglas operativas, cl{\'i}nicas y administrativas de la Cl{\'i}nica Odontol{\'o}gica Medicus; su validaci{\'o}n continua es indispensable para aprobar los entregables del sistema.
+    \item \textbf{Mantener satisfecho (Alto Poder / Bajo-Medio Inter{\'e}s):} No registra actores exclusivos en este cuadrante, dado que los roles con mayor capacidad de decisi{\'o}n en la cl{\'i}nica participan directamente en la operaci{\'o}n diaria del sistema.
+    \item \textbf{Mantener informado (Bajo-Medio Poder / Alto Inter{\'e}s):} Comprende al Higienista, al Paciente, al Asistente dental y al Responsable de contabilidad. Sus necesidades sobre flujos de preparaci{\'o}n cl{\'i}nica, bioseguridad, recordatorios, claridad en presupuestos y seguimiento de cobros se recogen mediante instrumentos focalizados sin sobrecargar las decisiones arquitect{\'o}nicas.
+    \item \textbf{Monitorear (Bajo Poder / Bajo Inter{\'e}s):} Corresponde al Proveedor de insumos, cuya interacci{\'o}n se limita al intercambio est{\'a}ndar de cat{\'a}logos, lotes, fechas de caducidad y {\'o}rdenes de reposici{\'o}n.
+\end{itemize}
+\subsection{Contexto y L{\'i}mites del Sistema}
+
+Siguiendo los principios de delimitaci{\'o}n de contexto establecidos por Pohl \cite{pohl2025} y el programa de estudios IREB \cite{ireb2026}, el diagrama de contexto de la Figura~\ref{fig:diagrama_contexto} establece la frontera entre DentiTech y las ocho entidades externas propuestas de su entorno operativo en la Cl{\'i}nica Odontol{\'o}gica Medicus.
+
+% NOTA: Si tu imagen tiene otro nombre o ruta, ajusta el \includegraphics.
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{figuras/diagrama_contexto.png}
+\caption{Diagrama de contexto del sistema DentiTech y flujos de informaci{\'o}n con ocho entidades externas}
+\label{fig:diagrama_contexto}
+\end{figure}
+
+En el modelo de ocho actores, el Asistente dental se relaciona con la consulta de citas y el registro de materiales utilizados, mientras que el Responsable de contabilidad se relaciona con la consulta de cobros, abonos, saldos y reportes. Estas interacciones se proponen para validaci{\'o}n.
+
+El sistema central gestiona de manera integrada el agendamiento de citas, la historia cl{\'i}nica odontol{\'o}gica (odontograma, diagn{\'o}sticos y evoluciones), el control de inventario de insumos y la administraci{\'o}n de cobros y reportes. Quedan fuera de la frontera del software los equipos m{\'e}dicos de diagn{\'o}stico por imagen (rayos X intraorales) y las plataformas bancarias externas, con las cuales {\'u}nicamente se registran referencias documentales de resultados o comprobantes de pago.
+
+
+
+
+
 
 
 
