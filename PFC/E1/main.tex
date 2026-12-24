@@ -10,6 +10,7 @@
 \usepackage{longtable}
 \usepackage{array}
 \usepackage{float}
+\usepackage{placeins}
 \usepackage{enumitem}
 \usepackage{cite}
 \usepackage{microtype}
@@ -48,27 +49,9 @@
 \newpage
 
 % ================================================================
-% INTEGRACION E1: se preservan los aportes originales por autor.
-% Cada archivo se mantiene en su ruta para conservar trazabilidad.
-% ================================================================
-
 % 1. ORGANIZACION, VISION, OBJETIVOS, ALCANCE Y RESTRICCIONES
+% ================================================================
 \section{Caracterizaci{\'o}n de la Organizaci{\'o}n, Visi{\'o}n y Alcance}
-% Anderson Alcivar: caracterizacion, vision y objetivos.
-
-% ===== INICIO APORTE: aportes/anderson/01_organizacion_vision_objetivos =====
-% =========================================================
-% Aporte individual: Alcivar Velez Anderson Adonis
-% Seccion 1 (parte de Anderson): Caracterizacion de la organizacion,
-% vision del sistema y objetivos de negocio medibles.
-% El alcance y las restricciones de esta misma seccion son aporte de Kevin.
-% Entrega: TA-PFC-E1 -- DentiTech
-%
-% Criterio de redaccion: solo se usan datos ya registrados por el equipo
-% (README, analisis de contexto de Landy, instrumentos de Frixon).
-% Todo dato que aun no se ha medido en la clinica se marca como
-% "por confirmar" e indica el instrumento y la pregunta que lo obtendra.
-% =========================================================
 
 \subsection{Caracterizaci{\'o}n de la Cl{\'i}nica Odontol{\'o}gica Medicus}
 
@@ -76,7 +59,7 @@
 
 La Tabla~\ref{tab:and_ficha_org} resume los datos de la organizaci{\'o}n cliente que el equipo ha registrado hasta la Entrega E1. Los datos de las personas que trabajan en la cl{\'i}nica no se incluyen: cada una se identifica solo por su rol, conforme a la LOPDP \cite{lopdp2021}.
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{Ficha de la Cl{\'i}nica Odontol{\'o}gica Medicus}
 \label{tab:and_ficha_org}
@@ -98,7 +81,7 @@ Roles internos identificados & Administrador, Odont{\'o}logo, Higienista, Asiste
 \addlinespace
 Roles externos identificados & Paciente y Proveedor de insumos. \\
 \addlinespace
-Equipamiento tecnol{\'o}gico & Estaciones de c{\'o}mputo en el {\'a}rea administrativa y acceso a internet comercial. \\
+Equipamiento tecnol{\'o}gico & Por confirmar en campo (estaciones de c{\'o}mputo en el {\'a}rea administrativa y acceso a internet comercial). \\
 \addlinespace
 Sistema de informaci{\'o}n actual & No dispone de un sistema integrado especializado en gesti{\'o}n odontol{\'o}gica. \\
 \bottomrule
@@ -130,7 +113,7 @@ El an{\'a}lisis de contexto del equipo registra tres problemas en la operaci{\'o
 
 Los datos de la Tabla~\ref{tab:and_datos_pendientes} todav{\'i}a no se han medido en la cl{\'i}nica. No se presentan valores supuestos: cada dato se obtendr{\'a} en las sesiones de las semanas 5 y 6 con el instrumento indicado, y servir{\'a} como l{\'i}nea base de los objetivos de negocio.
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{Datos de Medicus pendientes de confirmar y forma de obtenerlos}
 \label{tab:and_datos_pendientes}
@@ -169,7 +152,7 @@ Los objetivos de negocio expresan el beneficio que la cl{\'i}nica espera obtener
 
 Las l{\'i}neas base no se presentan como valores porque a{\'u}n no se han medido (Tabla~\ref{tab:and_datos_pendientes}). Las metas son una propuesta del equipo y deben ser aprobadas por el Administrador de Medicus en la Sesi{\'o}n 1.
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{Objetivos de negocio medibles de DentiTech}
 \label{tab:and_objetivos}
@@ -188,270 +171,145 @@ OB-03 & Controlar todos los abonos y saldos de los tratamientos. & Porcentaje de
 \end{table}
 
 El cumplimiento de cada objetivo se medir{\'a} con los registros del propio sistema DentiTech (agenda, historial de consultas y registro de caja), sin usar datos que identifiquen a los pacientes.
-% ===== FIN APORTE =====
-
-% Kevin Contreras: alcance y restricciones.
-
-% ===== INICIO APORTE: aportes/kevin/02_alcance_sistema =====
 
 \subsection{Alcance del Sistema DentiTech}
 
-El proyecto DentiTech propone un sistema de gestion
-integral para la Clinica Odontologica Medicus,
-ubicada en el sector Cooperativa Jet de Quevedo,
-provincia de Los Rios, Ecuador.
+El proyecto DentiTech propone un sistema de gesti{\'o}n integral para la Cl{\'i}nica Odontol{\'o}gica Medicus, ubicada en el sector Cooperativa Jet de Quevedo, provincia de Los R{\'i}os, Ecuador.
 
-Su finalidad es apoyar la organizacion de los
-procesos administrativos y odontologicos mediante
-el registro centralizado de informacion, la
-programacion de citas y el seguimiento de los
-servicios prestados a los pacientes.
+Su finalidad es apoyar la organizaci{\'o}n de los procesos administrativos y odontol{\'o}gicos mediante el registro centralizado de informaci{\'o}n, la programaci{\'o}n de citas y el seguimiento de los servicios prestados a los pacientes.
 
-El alcance descrito corresponde a una propuesta
-inicial que debera validarse con los representantes
-de la clinica durante el levantamiento de requisitos.
+El alcance descrito corresponde a una propuesta inicial que deber{\'a} validarse con los representantes de la cl{\'i}nica durante el levantamiento de requisitos.
 
 \subsubsection{Funcionalidades Incluidas}
 
 \begin{enumerate}
-    \item \textbf{Gestion de pacientes:}
-    Registrar, consultar y actualizar informacion
-    de identificacion y contacto de los pacientes.
-
-    \item \textbf{Gestion de citas odontologicas:}
-    Programar, modificar y cancelar citas, consultar
-    la disponibilidad de horarios y registrar
-    el estado de asistencia.
-
-    \item \textbf{Historias clinicas odontologicas:}
-    Organizar los antecedentes, diagnosticos,
-    odontogramas, tratamientos y evoluciones
-    de cada paciente, mediante accesos autorizados.
-
-    \item \textbf{Gestion de tratamientos:}
-    Registrar planes de tratamiento, procedimientos
-    realizados y seguimiento de las atenciones.
-
-    \item \textbf{Control de inventario:}
-    Registrar insumos odontologicos, cantidades
-    disponibles, movimientos y fechas de caducidad.
-
-    \item \textbf{Registro de cobros:}
-    Registrar pagos, abonos y saldos pendientes
-    relacionados con los tratamientos realizados.
-
-    \item \textbf{Reportes administrativos:}
-    Consultar informacion sobre citas, pacientes,
-    tratamientos, inventario y cobros.
-
-    \item \textbf{Gestion de usuarios:}
-    Administrar cuentas y permisos de acceso
-    de acuerdo con las responsabilidades
-    del personal autorizado.
+    \item \textbf{Gesti{\'o}n de pacientes:} Registrar, consultar y actualizar informaci{\'o}n de identificaci{\'o}n y contacto de los pacientes.
+    \item \textbf{Gesti{\'o}n de citas odontol{\'o}gicas:} Programar, modificar y cancelar citas, consultar la disponibilidad de horarios y registrar el estado de asistencia.
+    \item \textbf{Historias cl{\'i}nicas odontol{\'o}gicas:} Organizar los antecedentes, diagn{\'o}sticos, odontogramas, tratamientos y evoluciones de cada paciente, mediante accesos autorizados.
+    \item \textbf{Gesti{\'o}n de tratamientos:} Registrar planes de tratamiento, procedimientos realizados y seguimiento de las atenciones.
+    \item \textbf{Control de inventario:} Registrar insumos odontol{\'o}gicos, cantidades disponibles, movimientos y fechas de caducidad.
+    \item \textbf{Registro de cobros:} Registrar pagos, abonos y saldos pendientes relacionados con los tratamientos realizados.
+    \item \textbf{Reportes administrativos:} Consultar informaci{\'o}n sobre citas, pacientes, tratamientos, inventario y cobros.
+    \item \textbf{Gesti{\'o}n de usuarios:} Administrar cuentas y permisos de acceso de acuerdo con las responsabilidades del personal autorizado.
 \end{enumerate}
 
 \subsubsection{Funcionalidades Excluidas}
 
 \begin{enumerate}
-    \item Integracion directa con equipos medicos
-    de diagnostico por imagen, como aparatos
-    de rayos X intraorales.
-
-    \item Procesamiento directo de transacciones
-    mediante plataformas bancarias externas.
-
-    \item Desarrollo de un sistema contable
-    y tributario completo.
-
-    \item Sustitucion de los procedimientos
-    clinicos que requieren intervencion
-    directa del profesional odontologo.
-
-    \item Automatizacion de decisiones medicas
-    o diagnosticos sin supervision profesional.
+    \item Integraci{\'o}n directa con equipos m{\'e}dicos de diagn{\'o}stico por imagen, como aparatos de rayos X intraorales.
+    \item Procesamiento directo de transacciones mediante plataformas bancarias externas.
+    \item Desarrollo de un sistema contable y tributario completo.
+    \item Sustituci{\'o}n de los procedimientos cl{\'i}nicos que requieren intervenci{\'o}n directa del profesional odont{\'o}logo.
+    \item Automatizaci{\'o}n de decisiones m{\'e}dicas o diagn{\'o}sticos sin supervisi{\'o}n profesional.
 \end{enumerate}
 
-\subsubsection{Limites del Sistema}
+\subsubsection{L{\'i}mites del Sistema}
 
-DentiTech se plantea como una herramienta de apoyo
-a la gestion de la clinica y no como un reemplazo
-de la atencion odontologica presencial.
+DentiTech se plantea como una herramienta de apoyo a la gesti{\'o}n de la cl{\'i}nica y no como un reemplazo de la atenci{\'o}n odontol{\'o}gica presencial.
 
-El sistema administrara informacion relacionada
-con citas, pacientes, tratamientos, insumos y
-cobros. La realizacion de procedimientos clinicos,
-la evaluacion profesional de los pacientes y las
-decisiones sobre tratamientos permaneceran bajo
-responsabilidad del personal odontologico.
+El sistema administrar{\'a} informaci{\'o}n relacionada con citas, pacientes, tratamientos, insumos y cobros. La realizaci{\'o}n de procedimientos cl{\'i}nicos, la evaluaci{\'o}n profesional de los pacientes y las decisiones sobre tratamientos permanecer{\'a}n bajo responsabilidad del personal odontol{\'o}gico.
 
-La incorporacion de funcionalidades adicionales
-debera analizarse y aprobarse durante las etapas
-posteriores del proyecto, evitando modificaciones
-no planificadas del alcance inicial.
-% ===== FIN APORTE =====
+La incorporaci{\'o}n de funcionalidades adicionales deber{\'a} analizarse y aprobarse durante las etapas posteriores del proyecto, evitando modificaciones no planificadas del alcance inicial.
 
-
-% ===== INICIO APORTE: aportes/kevin/03_restricciones_proyecto =====
 \subsection{Restricciones del Proyecto DentiTech}
 
-El desarrollo del proyecto DentiTech esta sujeto
-a condiciones academicas, organizacionales,
-tecnologicas y legales que deben considerarse
-durante la ingenieria de requisitos.
-
-Estas restricciones permiten establecer limites
-realistas y orientar la planificacion del equipo.
+El desarrollo del proyecto DentiTech est{\'a} sujeto a condiciones acad{\'e}micas, organizacionales, tecnol{\'o}gicas y legales que deben considerarse durante la ingenier{\'i}a de requisitos. Estas restricciones permiten establecer l{\'i}mites realistas y orientar la planificaci{\'o}n del equipo.
 
 \subsubsection{Restricciones de Tiempo}
-
-El proyecto se desarrolla dentro del periodo
-academico SPA 2026--2027 de la Universidad
-Tecnica Estatal de Quevedo.
-
-Las actividades deberan ajustarse al cronograma
-establecido para las semanas 4 a 17, considerando
-las fechas de entrega, revisiones y evaluaciones
-de la asignatura Ingenieria de Requerimientos.
+El proyecto se desarrolla dentro del per{\'i}odo acad{\'e}mico SPA 2026--2027 de la Universidad T{\'e}cnica Estatal de Quevedo. Las actividades deber{\'a}n ajustarse al cronograma establecido para las semanas 4 a 17, considerando las fechas de entrega, revisiones y evaluaciones de la asignatura Ingenier{\'i}a de Requerimientos.
 
 \subsubsection{Restricciones de Recursos Humanos}
+El equipo est{\'a} integrado por cuatro estudiantes, quienes distribuyen las actividades de an{\'a}lisis del negocio, modelado del contexto, elicitaci{\'o}n de requisitos, gesti{\'o}n e integraci{\'o}n documental. La ejecuci{\'o}n del proyecto depende de la coordinaci{\'o}n entre los integrantes y de la disponibilidad de los representantes de la Cl{\'i}nica Odontol{\'o}gica Medicus para participar en entrevistas y validaciones.
 
-El equipo esta integrado por cuatro estudiantes,
-quienes distribuyen las actividades de analisis
-del negocio, modelado del contexto, elicitacion
-de requisitos, gestion e integracion documental.
+\subsubsection{Restricciones Econ{\'o}micas}
+Se priorizar{\'a} una propuesta tecnol{\'o}gica sostenible, evitando costos elevados de licenciamiento y mantenimiento. La selecci{\'o}n definitiva de herramientas y servicios depender{\'a} de los recursos disponibles y de las necesidades confirmadas por la cl{\'i}nica. No se establece un presupuesto econ{\'o}mico definitivo hasta disponer de informaci{\'o}n validada por la organizaci{\'o}n cliente.
 
-La ejecucion del proyecto depende de la
-coordinacion entre los integrantes y de la
-disponibilidad de los representantes de la
-Clinica Odontologica Medicus para participar
-en entrevistas y validaciones.
-
-\subsubsection{Restricciones Economicas}
-
-Se priorizara una propuesta tecnologica
-sostenible, evitando costos elevados de
-licenciamiento y mantenimiento.
-
-La seleccion definitiva de herramientas y
-servicios dependera de los recursos disponibles
-y de las necesidades confirmadas por la clinica.
-
-No se establece un presupuesto economico
-definitivo hasta disponer de informacion
-validada por la organizacion cliente.
-
-\subsubsection{Restricciones Tecnologicas}
-
-La solucion debera considerar la infraestructura
-informatica disponible en la clinica, incluyendo
-equipos de computo, conectividad y mecanismos
-de respaldo.
-
-Antes de seleccionar una arquitectura definitiva,
-sera necesario verificar las condiciones reales
-de los equipos y el acceso a internet.
-
-El sistema debera contemplar mecanismos de
-autenticacion, control de acceso por roles y
-proteccion de la informacion almacenada.
+\subsubsection{Restricciones Tecnol{\'o}gicas}
+La soluci{\'o}n deber{\'a} considerar la infraestructura inform{\'a}tica disponible en la cl{\'i}nica, incluyendo equipos de c{\'o}mputo, conectividad y mecanismos de respaldo. Antes de seleccionar una arquitectura definitiva, ser{\'a} necesario verificar las condiciones reales de los equipos y el acceso a internet. El sistema deber{\'a} contemplar mecanismos de autenticaci{\'o}n, control de acceso por roles y protecci{\'o}n de la informaci{\'o}n almacenada.
 
 \subsubsection{Restricciones Legales y de Datos}
-
-El tratamiento de datos personales y de salud
-debera respetar la Ley Organica de Proteccion
-de Datos Personales del Ecuador.
-
-Durante las actividades academicas se evitara
-incorporar nombres, diagnosticos, documentos
-de identidad u otros datos sensibles de
-pacientes en repositorios publicos.
-
-Las entrevistas, observaciones y recopilacion
-de evidencias deberan realizarse con las
-autorizaciones correspondientes y siguiendo
-el protocolo de consentimiento informado
-establecido por el equipo.
+El tratamiento de datos personales y de salud deber{\'a} respetar la Ley Org{\'a}nica de Protecci{\'o}n de Datos Personales del Ecuador \cite{lopdp2021}. Durante las actividades acad{\'e}micas se evitar{\'a} incorporar nombres, diagn{\'o}sticos, documentos de identidad u otros datos sensibles de pacientes en repositorios p{\'u}blicos. Las entrevistas, observaciones y recopilaci{\'o}n de evidencias deber{\'a}n realizarse con las autorizaciones correspondientes y siguiendo el protocolo de consentimiento informado establecido por el equipo.
 
 \subsubsection{Restricciones Operativas}
-
-La obtencion de informacion dependera de los
-horarios y de la disponibilidad del personal
-de la clinica.
-
-Las sesiones de levantamiento de requisitos
-deberan organizarse procurando no interrumpir
-la atencion odontologica.
-
-Las funcionalidades y reglas de negocio
-propuestas deberan validarse antes de
-considerarse requisitos definitivos.
+La obtenci{\'o}n de informaci{\'o}n depender{\'a} de los horarios y de la disponibilidad del personal de la cl{\'i}nica. Las sesiones de levantamiento de requisitos deber{\'a}n organizarse procurando no interrumpir la atenci{\'o}n odontol{\'o}gica. Las funcionalidades y reglas de negocio propuestas deber{\'a}n validarse antes de considerarse requisitos definitivos.
 
 \subsubsection{Control de Cambios del Alcance}
+Las solicitudes de nuevas funcionalidades deber{\'a}n documentarse y evaluarse en funci{\'o}n de su importancia, complejidad y efecto sobre el cronograma del proyecto. Se dar{\'a} prioridad a los procesos esenciales de gesti{\'o}n odontol{\'o}gica, evitando incorporar m{\'o}dulos no contemplados sin la aprobaci{\'o}n correspondiente.
 
-Las solicitudes de nuevas funcionalidades
-deberan documentarse y evaluarse en funcion
-de su importancia, complejidad y efecto
-sobre el cronograma del proyecto.
+\FloatBarrier
 
-Se dara prioridad a los procesos esenciales
-de gestion odontologica, evitando incorporar
-modulos no contemplados sin la aprobacion
-correspondiente.
-% ===== FIN APORTE =====
+% ================================================================
+% 2. PARTES INTERESADAS Y CONTEXTO DEL SISTEMA
+% ================================================================
+\section{Partes Interesadas y Contexto del Sistema}
 
+\subsection{Identificaci{\'o}n y Caracterizaci{\'o}n de Partes Interesadas}
 
-% 2 Y 3. PARTES INTERESADAS, MATRIZ, CONTEXTO Y OCHO PERSPECTIVAS
-% Landy Fuertes: su archivo ya contiene el encabezado de seccion
-% y las subsecciones de partes interesadas y contexto.
+Conforme a la norma ISO/IEC/IEEE 29148:2018 \cite{iso29148}, la especificaci{\'o}n rigurosa de requisitos demanda identificar previamente a las partes interesadas que interact{\'u}an con el sistema o reciben impacto de su operaci{\'o}n en la Cl{\'i}nica Odontol{\'o}gica Medicus, ubicada en el sector Cooperativa Jet de la ciudad de Quevedo, provincia de Los R{\'i}os, Ecuador. Para garantizar el cumplimiento de confidencialidad establecido en la Ley Org{\'a}nica de Protecci{\'o}n de Datos Personales (LOPDP) \cite{lopdp2021}, los actores se caracterizan exclusivamente por su rol organizacional, sin registrar identidades personales.
 
-% ===== INICIO APORTE: aportes/landy/02_stakeholders_contexto =====
+La Tabla~\ref{tab:partes_interesadas} detalla los ocho roles propuestos para la operaci{\'o}n de la Cl{\'i}nica Odontol{\'o}gica Medicus, su inter{\'e}s principal respecto al sistema DentiTech, su grado de influencia sobre las decisiones del proyecto, su disponibilidad estimada para las sesiones de elicitaci{\'o}n y la estrategia de participaci{\'o}n asignada.
 
-\input{aportes/landy/02_stakeholders_contexto}
-% ===== FIN APORTE =====
-
-% Anderson Alcivar: tabla y correspondencia complementarias.
-% Son aportes propios que se conservan; los dos roles adicionales
-% siguen pendientes de validacion con Medicus.
-
-% ===== INICIO APORTE: aportes/anderson/02_partes_interesadas_complemento =====
-\subsection{Correspondencia con el plan de elicitaci{\'o}n}
-
-Para que las ocho partes interesadas tengan una t{\'e}cnica de elicitaci{\'o}n asignada, la Tabla~\ref{tab:and_correspondencia} relaciona cada rol con su t{\'e}cnica y con el instrumento del directorio \texttt{PFC/E1/instrumentos/}. Los roles 1 a 6 conservan la t{\'e}cnica del plan de elicitaci{\'o}n; los roles 7 y 8 usan la estrategia definida en la Tabla~\ref{tab:partes_interesadas}.
-
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
-\caption{Correspondencia entre partes interesadas, t{\'e}cnicas e instrumentos}
-\label{tab:and_correspondencia}
-\small
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.5cm} >{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}X}
+\caption{Caracterizaci{\'o}n de las partes interesadas de la Cl{\'i}nica Odontol{\'o}gica Medicus}
+\label{tab:partes_interesadas}
+\scriptsize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.0cm} >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{1.2cm} >{\centering\arraybackslash}p{1.1cm} >{\centering\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}p{3.0cm}}
 \toprule
-\textbf{N.\textsuperscript{o}} & \textbf{Parte interesada} & \textbf{T{\'e}cnica} & \textbf{Instrumento} \\
+\textbf{Rol} & \textbf{Inter{\'e}s principal} & \textbf{Influencia} & \textbf{Inter{\'e}s} & \textbf{Disponibilidad} & \textbf{Estrategia de participaci{\'o}n} \\
 \midrule
-1 & Administrador & Entrevista semiestructurada y revisi{\'o}n documental & Guion 01 (bloque A) y Cuestionario 02 (secci{\'o}n A) \\
-2 & Odont{\'o}logo & Entrevista y observaci{\'o}n & Guion 01 (bloque B) y Gu{\'i}a 03 \\
-3 & Higienista & Observaci{\'o}n directa y entrevista breve & Gu{\'i}a 03 y Guion 01 (pregunta B-03) \\
-4 & Recepcionista & Cuestionario y entrevista & Cuestionario 02 (secci{\'o}n A) y Guion 01 (bloque C) \\
-5 & Paciente & Cuestionario breve y observaci{\'o}n & Cuestionario 02 (secciones B y C) \\
-6 & Proveedor de insumos & Entrevista breve estructurada & Guion 01 (pregunta C-03) \\
-7 & Asistente dental & Entrevista breve y observaci{\'o}n & Gu{\'i}a 03 y Guion 01 (pregunta B-03) \\
-8 & Responsable de contabilidad & Entrevista semiestructurada y revisi{\'o}n documental & Guion 01 (preguntas A-02 y A-03) y formatos de cobros y reportes \\
+Administrador & Supervisar indicadores cl{\'i}nicos y operativos, gestionar roles de usuario, respaldos, cobros, saldos y reportes gerenciales. & Alta & Alto & Baja (1--2 h/sem) & Entrevistas ejecutivas breves y validaci{\'o}n de reportes administrativos y financieros clave. \\
+\addlinespace
+Odont{\'o}logo & Agilizar el registro de odontogramas digitales, diagn{\'o}sticos, planes de tratamiento, evoluciones cl{\'i}nicas y recetas. & Alta & Alto & Media (2--3 h/sem) & Talleres de prototipado de interfaz cl{\'i}nica y observaci{\'o}n directa en consultorio. \\
+\addlinespace
+Higienista & Consultar planes de tratamiento programados, registrar consumo de insumos y controlar protocolos de bioseguridad. & Media & Alto & Media (2 h/sem) & Cuestionario operativo y observaci{\'o}n del flujo de preparaci{\'o}n de instrumental. \\
+\addlinespace
+Recepcionista & Administrar la agenda de citas, confirmar asistencia, reducir inasistencias y registrar filiaci{\'o}n de pacientes. & Alta & Alto & Alta (3--4 h/sem) & Entrevista semiestructurada y observaci{\'o}n directa en el puesto de recepci{\'o}n. \\
+\addlinespace
+Paciente & Recibir recordatorios oportunos de citas, conocer presupuestos claros de tratamientos y acceder a sus comprobantes. & Baja & Alto & Baja (15 min/cita) & Cuestionario breve de satisfacci{\'o}n y canales de comunicaci{\'o}n post-atenci{\'o}n. \\
+\addlinespace
+Proveedor de insumos & Recibir {\'o}rdenes de reposici{\'o}n oportunas y mantener actualizados cat{\'a}logos, lotes y fechas de caducidad. & Baja & Bajo & Baja (bajo demanda) & Revisi{\'o}n de formatos de pedidos y listas de precios vigentes. \\
+\addlinespace
+Asistente dental (propuesto) & Consultar citas programadas, apoyar la preparaci{\'o}n de consultorios y registrar los materiales utilizados durante los procedimientos odontol{\'o}gicos. & Media & Alto & Media (2 h/sem, estimada) & Entrevista breve y observaci{\'o}n del proceso de preparaci{\'o}n del consultorio. \\
+\addlinespace
+Responsable de contabilidad (propuesto) & Consultar registros de cobros, abonos, saldos pendientes y reportes de ingresos asociados a los tratamientos. & Media & Alto & Baja (1 h/sem, estimada) & Entrevista semiestructurada y revisi{\'o}n de formatos de cobros y reportes administrativos. \\
 \bottomrule
 \end{tabularx}
+\end{adjustbox}
 \end{table}
-% ===== FIN APORTE =====
+
+Los roles de \textit{Asistente dental} y \textit{Responsable de contabilidad} se incorporan como propuestas complementarias para la elicitaci{\'o}n. Su existencia como funciones diferenciadas y las disponibilidades indicadas deber{\'a}n confirmarse con la Cl{\'i}nica Odontol{\'o}gica Medicus.
 
 
-% 4. PLAN DE ELICITACION E INSTRUMENTOS (Aporte de Frixon)
+
+
+
+
+
+
+
+
+
+
+% ================================================================
+% 3. PLAN DE ELICITACION E INSTRUMENTOS
+% ================================================================
 \section{Plan de Elicitaci{\'o}n de Requisitos}
+
 El levantamiento de requisitos para \textit{DentiTech} en la \textbf{Cl{\'i}nica Odontol{\'o}gica Medicus} (Cooperativa Jet, Quevedo) se planifica considerando la naturaleza de cada rol, el tipo de conocimiento involucrado (t{\'a}cito, expl{\'i}cito, procedimental o normativo) y la disponibilidad operativa de la cl{\'i}nica \cite{iso29148, pohl2025}.
+
 \subsection{Selecci{\'o}n de T{\'e}cnicas por Rol de Parte Interesada}
+
 A continuaci{\'o}n se detalla la t{\'e}cnica de elicitaci{\'o}n asignada a cada uno de los ocho roles propuestos para el sistema \textit{DentiTech}, justificando su pertinencia seg{\'u}n el conocimiento requerido y la fuente de informaci{\'o}n.
-\begin{table}[htbp]
+
+\begin{table}[H]
 \centering
 \caption{Plan de elicitaci{\'o}n por rol para la Cl{\'i}nica Odontol{\'o}gica Medicus}
 \label{tab:plan_elicitacion_medicus}
+\scriptsize
 \begin{adjustbox}{max width=\textwidth}
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.7cm} >{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}X}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Rol} & \textbf{Tipo de Conocimiento} & \textbf{Fuente} & \textbf{T{\'e}cnica} & \textbf{Justificaci{\'o}n} \\
 \midrule
@@ -474,13 +332,16 @@ Responsable de contabilidad & Administrativo y expl{\'i}cito & Cobros, abonos, s
 \end{tabularx}
 \end{adjustbox}
 \end{table}
+
 \subsection{Cronograma de Sesiones y Artefactos Esperados}
 
 Las sesiones de levantamiento se programan en coordinaci{\'o}n con la direcci{\'o}n de \textit{Medicus} para aprovechar ventanas de menor afluencia y contar con instrumentos estructurados que agilicen cada encuentro.
-\begin{table}[htbp]
+
+\begin{table}[H]
 \centering
 \caption{Cronograma de sesiones de elicitaci{\'o}n y artefactos esperados}
 \label{tab:cronograma_elicitacion}
+\small
 \begin{adjustbox}{max width=\textwidth}
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X}
 \toprule
@@ -496,11 +357,8 @@ Sesi{\'o}n 3 (Sem. 6) & Pacientes y Proveedor de insumos & Cuestionario breve y 
 \end{adjustbox}
 \end{table}
 
-Los dos roles complementarios se incorporan de manera provisional a las sesiones de levantamiento, sujetos a confirmaci{\'o}n de su existencia y disponibilidad por parte de Medicus.
+Los dos roles complementarios se incorporan de manera provisional a las sesiones de levantamiento, sujetos a confirmaci{\'o}n de su existencia y disponibilidad por parte de Medicus. Los instrumentos previstos para estas actividades se organizan en el directorio \texttt{PFC/E1/instrumentos/} bajo los nombres \texttt{01\_guion\_entrevista.pdf}, \texttt{02\_cuestionario.pdf} y \texttt{03\_guia\_observacion.pdf}.
 
-Los instrumentos previstos para estas actividades se organizarán en el directorio \texttt{PFC/E1/instrumentos/} bajo los nombres \texttt{01\_guion\_entrevista.pdf}, \texttt{02\_cuestionario.pdf} y \texttt{03\_guia\_observacion.pdf}.
-
-% 5. ETICA Y PROTECCION DE DATOS PERSONALES (Aporte de Frixon)
 El levantamiento de informaci{\'o}n en la \textbf{Cl{\'i}nica Odontol{\'o}gica Medicus} involucra procesos cl{\'i}nicos, administrativos y de atenci{\'o}n a pacientes, por lo que su ejecuci{\'o}n se ajusta a los principios {\'e}ticos de la investigaci{\'o}n acad{\'e}mica y a la Ley Org{\'a}nica de Protecci{\'o}n de Datos Personales (\textbf{LOPDP}) del Ecuador \cite{lopdp2021, reglamento_lopdp2023}.
 
 \subsection{Protocolo de Anonimizaci{\'o}n}
@@ -511,6 +369,7 @@ Antes de incorporar cualquier evidencia al repositorio o a los documentos del pr
     \item \textbf{Seudonimizaci{\'o}n por rol y c{\'o}digo:} Cada participante se identifica mediante un c{\'o}digo funcional y correlativo (por ejemplo, \texttt{MED-ADM-01}, \texttt{MED-ODO-01}, \texttt{MED-HIG-01}, \texttt{MED-REC-01}, \texttt{MED-PAC-01}, \texttt{MED-PRV-01}).
     \item \textbf{Revisi{\'o}n previa a cada commit:} Antes de subir archivos a GitHub, el responsable verifica que no existan datos personales ni documentos firmados en las carpetas del repositorio p{\'u}blico.
 \end{itemize}
+
 \subsection{Custodia de Evidencias y Cumplimiento LOPDP}
 
 Para garantizar la confidencialidad, integridad y trazabilidad de la informaci{\'o}n recabada en \textit{Medicus}:
@@ -519,15 +378,16 @@ Para garantizar la confidencialidad, integridad y trazabilidad de la informaci{\
     \item \textbf{Trazabilidad mediante hash SHA-256:} Los archivos sensibles resguardados en el entorno privado institucional se registran mediante su huella \texttt{SHA-256} en el manifiesto del proyecto para verificar su integridad sin exponer su contenido.
     \item \textbf{Derechos de los titulares:} Los participantes son informados sobre el car{\'a}cter acad{\'e}mico del levantamiento y sobre sus derechos de acceso, rectificaci{\'o}n, eliminaci{\'o}n y oposici{\'o}n previstos en la LOPDP.
 \end{itemize}
+
 \subsection{Consentimiento Informado}
 
 Toda entrevista, cuestionario u observaci{\'o}n en la cl{\'i}nica se realiza previa entrega y explicaci{\'o}n del formato de consentimiento informado, incluido en blanco como \texttt{PFC/E1/instrumentos/04\_consentimiento\_informado.pdf}. En dicho documento se especifica el objetivo del proyecto \textit{DentiTech}, el car{\'a}cter libre y voluntario de la participaci{\'o}n, la ausencia de impacto cl{\'i}nico en la atenci{\'o}n del paciente y las condiciones de confidencialidad y protecci{\'o}n de datos.
 
+\FloatBarrier
 
-
-
-
-% 6. GESTION DEL PROYECTO Y DECLARACION DE USO DE IA (Aporte de Kevin)
+% ================================================================
+% 4. GESTION DEL PROYECTO
+% ================================================================
 \section{Gesti{\'o}n del Proyecto}
 
 La gesti{\'o}n del Proyecto Fin de Curso (PFC) correspondiente al sistema \textit{DentiTech} para la cl{\'i}nica odontol{\'o}gica \textit{Medicus} (ubicada en el sector Cooperativa Jet, cant{\'o}n Quevedo, provincia de Los R{\'i}os) se estructura bajo los principios de direcci{\'o}n de proyectos establecidos en la gu{\'i}a PMBOK \cite{pmbok2021}. Esta planificaci{\'o}n garantiza la trazabilidad de los entregables, el cumplimiento de los hitos acad{\'e}micos de la asignatura Ingenier{\'i}a de Requerimientos (ISR-401) y la coordinaci{\'o}n efectiva con la organizaci{\'o}n cliente.
@@ -536,12 +396,13 @@ La gesti{\'o}n del Proyecto Fin de Curso (PFC) correspondiente al sistema \texti
 
 El equipo de trabajo est{\'a} conformado por cuatro estudiantes de cuarto nivel de la Carrera de Software de la Universidad T{\'e}cnica Estatal de Quevedo (UTEQ). Con el prop{\'o}sito de asegurar una distribuci{\'o}n equitativa y verificable mediante el control de versiones en GitHub, se asignaron los roles detallados en la Tabla~\ref{tab:roles_equipo}.
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{Distribuci{\'o}n de roles y responsabilidades del equipo de proyecto}
 \label{tab:roles_equipo}
+\small
 \begin{adjustbox}{max width=\textwidth}
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}p{3.8cm} >{\raggedright\arraybackslash}X}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.0cm} >{\raggedright\arraybackslash}p{3.8cm} >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Integrante} & \textbf{Rol Asignado} & \textbf{Responsabilidades Principales} \\
 \midrule
@@ -561,12 +422,13 @@ Mor{\'a}n Pilaguano Frixon Fernando & Especialista en Elicitaci{\'o}n y {\'E}tic
 
 El desarrollo de \textit{DentiTech} abarca desde la identificaci{\'o}n inicial del problema en la Semana 4 hasta la validaci{\'o}n y entrega final en la Semana 17 del per{\'i}odo acad{\'e}mico SPA 2026-2027. La Tabla~\ref{tab:cronograma_pfc} resume las fases, actividades clave y productos verificables planificados.
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{Cronograma de actividades del PFC DentiTech (Semanas 4 a 17)}
 \label{tab:cronograma_pfc}
+\small
 \begin{adjustbox}{max width=\textwidth}
-\begin{tabularx}{\textwidth}{>{\centering\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.3cm}}
+\begin{tabularx}{\textwidth}{>{\centering\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}p{3.8cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.2cm}}
 \toprule
 \textbf{Semanas} & \textbf{Fase del Proyecto} & \textbf{Actividades Principales} & \textbf{Entregable / Hito} \\
 \midrule
@@ -592,12 +454,13 @@ Semana 17 & Cierre y Sustentaci{\'o}n Final & Integraci{\'o}n final del reposito
 
 Para evitar interrupciones en la jornada cl{\'i}nica de \textit{Medicus} y mantener un canal formal de coordinaci{\'o}n, se establece el protocolo de comunicaci{\'o}n descrito en la Tabla~\ref{tab:plan_comunicacion}. Toda evidencia recabada se resguarda conforme a la Ley Org{\'a}nica de Protecci{\'o}n de Datos Personales \cite{lopdp2021, reglamento_lopdp2023}.
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{Plan de comunicaci{\'o}n con la cl{\'i}nica odontol{\'o}gica Medicus}
 \label{tab:plan_comunicacion}
+\small
 \begin{adjustbox}{max width=\textwidth}
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Instancia} & \textbf{Participantes} & \textbf{Canal y Frecuencia} & \textbf{Prop{\'o}sito y Registro} \\
 \midrule
@@ -617,12 +480,13 @@ Consultas operativas r{\'a}pidas & Enlace operativo de Medicus e Integrador & Me
 
 Se identificaron seis riesgos principales asociados tanto a la operaci{\'o}n diaria de \textit{Medicus} en Quevedo como a la ejecuci{\'o}n t{\'e}cnica del equipo, junto con sus estrategias de mitigaci{\'o}n (Tabla~\ref{tab:registro_riesgos}).
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{Registro y plan de mitigaci{\'o}n de riesgos del proyecto DentiTech}
 \label{tab:registro_riesgos}
+\scriptsize
 \begin{adjustbox}{max width=\textwidth}
-\begin{tabularx}{\textwidth}{>{\centering\arraybackslash}p{1.2cm} >{\raggedright\arraybackslash}p{3.8cm} >{\centering\arraybackslash}p{2.0cm} >{\centering\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}X}
+\begin{tabularx}{\textwidth}{>{\centering\arraybackslash}p{1.0cm} >{\raggedright\arraybackslash}p{3.8cm} >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.6cm} >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{ID} & \textbf{Descripci{\'o}n del Riesgo} & \textbf{Probabilidad} & \textbf{Impacto} & \textbf{Estrategia de Mitigaci{\'o}n} \\
 \midrule
@@ -642,48 +506,31 @@ R-06 & Conflictos de integraci{\'o}n en LaTeX o entregas tard{\'i}as en el repos
 \end{adjustbox}
 \end{table}
 
+\FloatBarrier
+
+% ================================================================
+% 5. DECLARACION DE USO DE INTELIGENCIA ARTIFICIAL
+% ================================================================
 \section{Declaraci{\'o}n de Uso de Inteligencia Artificial}
 
-docs(E1): ampliar declaracion de asistencia de IA
+En cumplimiento de las normas de integridad acad{\'e}mica de la asignatura, se declara el uso de herramientas de inteligencia artificial generativa exclusivamente como apoyo t{\'e}cnico y editorial durante la elaboraci{\'o}n de este informe:
 
 \begin{itemize}
     \item \textbf{Herramientas utilizadas:} Google Gemini (seg{\'u}n la declaraci{\'o}n original del equipo) y ChatGPT de OpenAI (apoyo posterior a la integraci{\'o}n documental y correcciones LaTeX).
     \item \textbf{Prop{\'o}sito del uso:} Asistencia en la estructuraci{\'o}n de plantillas y tablas en lenguaje LaTeX, configuraci{\'o}n de comandos de control de versiones en Git y revisi{\'o}n ortogr{\'a}fica y de estilo t{\'e}cnico en espa{\~n}ol.
     \item \textbf{Mecanismo de verificaci{\'o}n y autor{\'i}a:} El equipo defini{\'o} de forma aut{\'o}noma el caso de estudio de la cl{\'i}nica odontol{\'o}gica \textit{Medicus} en Quevedo, el alcance del sistema \textit{DentiTech}, los roles, el cronograma y los instrumentos de elicitaci{\'o}n. Los fragmentos de c{\'o}digo LaTeX sugeridos requieren revisi{\'o}n del equipo, compilaci{\'o}n y contraste con las fuentes bibliogr{\'a}ficas originales en formato IEEE \cite{iso29148, pohl2025, ireb2026}.
 \end{itemize}
+
 \subsection{Asistencia de IA durante las correcciones}
 
-El 22 de diciembre de 2026, yo : Fuertes Calvo
-Landy Lorena utilicé ChatGPT de OpenAI como apoyo durante
-la revisión de la retroalimentación docente.
+El 22 de diciembre de 2026, Fuertes Calvo Landy Lorena utiliz{\'o} ChatGPT de OpenAI como apoyo durante la revisi{\'o}n de la retroalimentaci{\'o}n docente.
 
 \begin{itemize}
-
-    \item \textbf{Actividades asistidas:}
-    Revisión de la estructura del documento, elaboración
-    de borradores de las tablas de partes interesadas y
-    perspectivas del contexto, y corrección de referencias
-    en LaTeX.
-
-    \item \textbf{Modelado visual:}
-    Generación de propuestas de código XML para actualizar
-    la matriz poder-interés y el diagrama de contexto
-    en Draw.io.
-
-    \item \textbf{Documentación:}
-    Asistencia en la redacción de instrucciones de
-    compilación y organización del registro de correcciones.
-
-    \item \textbf{Fuentes de información:}
-    Transcripciones de entrevistas proporcionadas por la
-    estudiante, retroalimentación docente y archivos
-    existentes del proyecto.
-
-    \item \textbf{Verificación:}
-    Los cambios requieren revisión del equipo,
-    comprobación de las fuentes y validación con
-    la organización cuando corresponda.
-
+    \item \textbf{Actividades asistidas:} Revisi{\'o}n de la estructura del documento, elaboraci{\'o}n de borradores de las tablas de partes interesadas y perspectivas del contexto, y correcci{\'o}n de referencias en LaTeX.
+    \item \textbf{Modelado visual:} Generaci{\'o}n de propuestas de c{\'o}digo XML para actualizar la matriz poder-inter{\'e}s y el diagrama de contexto en Draw.io.
+    \item \textbf{Documentaci{\'o}n:} Asistencia en la redacci{\'o}n de instrucciones de compilaci{\'o}n y organizaci{\'o}n del registro de correcciones.
+    \item \textbf{Fuentes de informaci{\'o}n:} Transcripciones de entrevistas proporcionadas por la estudiante, retroalimentaci{\'o}n docente y archivos existentes del proyecto.
+    \item \textbf{Verificaci{\'o}n:} Los cambios requieren revisi{\'o}n del equipo, comprobaci{\'o}n de las fuentes y validaci{\'o}n con la organizaci{\'o}n cuando corresponda.
 \end{itemize}
 
 \bibliographystyle{IEEEtran}
