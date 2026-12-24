@@ -1,1 +1,140 @@
+\documentclass[11pt,a4paper]{article}
 
+% --- Paquetes ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage[a4paper, top=2.8cm, bottom=1.7cm, left=2cm, right=2cm, headheight=1.6cm]{geometry}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{xcolor}
+
+% --- Ruta de imágenes ---
+\graphicspath{{logo/}}
+
+% --- Color institucional ---
+\definecolor{verdeUTEQ}{RGB}{32, 108, 48}
+\definecolor{pieGrisVerde}{RGB}{110, 150, 125}
+
+% --- Encabezado y pie de página ---
+\pagestyle{fancy}
+\fancyhf{}
+
+% Encabezado 
+\chead{\includegraphics[width=\textwidth,height=1.35cm,keepaspectratio]{logo_uteq.png}}
+\renewcommand{\headrulewidth}{0.0pt}
+
+% Pie de página
+\rfoot{\footnotesize\color{pieGrisVerde}ISR-401 $\cdot$ DentiTech $\cdot$ Guion de entrevista \textcolor{pieGrisVerde}{|} Página~\thepage\ de~\pageref{LastPage}}
+\renewcommand{\footrulewidth}{0pt}
+
+% --- Comandos de relleno  ---
+\newcommand{\linea}[1]{\underline{\hspace{#1}}}
+\newcommand{\notas}{%
+    \par\vspace{0.12cm}%
+    \noindent\textbf{Notas:} \hrulefill \\[0.32cm]%
+}
+\newcommand{\notasdoble}{%
+    \par\vspace{0.08cm}%
+    \noindent\textbf{Notas:} \hrulefill \\[-2pt]%
+    \noindent\hrulefill \\[0.18cm]%
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\begin{document}
+
+% ==========================================
+% PÁGINA 1
+% ==========================================
+
+\begin{center}
+    {\color{verdeUTEQ}\textbf{DENTITECH $\cdot$ LEVANTAMIENTO DE REQUISITOS}} \\[4pt]
+    {\Large \color{verdeUTEQ}\textbf{GUION DE ENTREVISTA A PACIENTES}}
+\end{center}
+
+\vspace{0.3cm}
+
+\textbf{Código:} \linea{3.5cm} \hfill \textbf{Fecha:} \linea{3cm} \hfill \textbf{Hora:} \linea{2.5cm} \\[6pt]
+\textbf{Entrevistador:} \linea{6cm} \hfill \textbf{Modalidad:} \linea{4cm} \\[6pt]
+\textbf{Organización o contexto (sin datos personales):} \hrulefill \\[6pt]
+\vspace{0.4cm}
+
+\section*{\color{verdeUTEQ}Apertura}
+Somos estudiantes de Software de la UTEQ. Estamos estudiando cómo mejorar la gestión de citas y la atención odontológica mediante DentiTech. Su participación es voluntaria. Puede omitir preguntas o detenerse. Antes de empezar, revise el consentimiento y marque sus autorizaciones. No solicitaremos nombres de terceros, diagnósticos ni documentos clínicos.
+
+\vspace{0.2cm}
+\textbf{Consentimiento obtenido:} \linea{3cm} \hspace{1.5cm} \textbf{Audio autorizado:} \linea{3cm}
+
+\vspace{0.4cm}
+
+\section*{\color{verdeUTEQ}Preguntas 1--6}
+
+\textbf{1.} ¿Ha recibido atención odontológica? ¿Utiliza brackets actualmente, los utilizó antes o nunca los ha utilizado? Puede omitir esta información si lo prefiere.
+\notas
+
+\textbf{02.} ¿Cómo solicitó su última cita odontológica y qué pasos siguió hasta que fue confirmada?
+\notas
+
+\textbf{03.} ¿Cómo conoció los horarios disponibles y eligió el día y la hora de su cita?
+\notas
+
+\textbf{04.} ¿Qué dificultades ha tenido al solicitar una cita o recibir su confirmación, si ha tenido alguna?
+\notas
+
+\textbf{05.} ¿Ha necesitado cambiar o cancelar una cita? ¿Cómo lo hizo y qué respuesta recibió?
+\notas
+
+\textbf{06.} ¿Cómo se entera de la fecha y hora de su próxima cita? ¿Qué sucede si olvida asistir?
+\notas
+
+\newpage
+
+% ==========================================
+% PÁGINA 2
+% ==========================================
+
+\begin{center}
+    {\large \color{verdeUTEQ}\textbf{GUION DE ENTREVISTA $\cdot$ PACIENTES}}
+\end{center}
+
+\vspace{0.2cm}
+\textbf{Código del participante:} \linea{4.5cm}
+
+\vspace{-0.2cm}
+
+\section*{\color{verdeUTEQ}Preguntas 7--12}
+
+\textbf{07.} ¿Cómo se organiza la atención al llegar al consultorio y qué experiencia ha tenido con los tiempos de espera?
+\notasdoble
+
+\textbf{08.} Si ha necesitado varias consultas o controles, por ejemplo de brackets, ¿cómo recuerda las próximas citas y las indicaciones recibidas? Si no aplica, puede omitirla.
+\notasdoble
+
+\textbf{09.} ¿Cómo recibe información sobre los costos, pagos y valores pendientes, sin indicar montos personales?
+\notasdoble
+
+\textbf{10.} ¿Qué medio prefiere para comunicarse con el consultorio y por qué?
+\notasdoble
+
+\textbf{11.} ¿Qué información considera que debe mantenerse privada y quién debería tener permiso para consultarla?
+\notasdoble
+
+\textbf{12.} ¿Qué mejoraría del proceso de atención y qué funciones le serían útiles en una aplicación o página web del consultorio? ¿Por qué?
+\notasdoble
+
+\vspace{0.08cm}
+
+\section*{\color{verdeUTEQ}Cierre}
+¿Hay algo más que quisiera agregar? Gracias por su colaboración.
+
+\vspace{0.06cm}
+\noindent\textbf{Observaciones:} \hrulefill \\[0.12cm]
+\noindent\hrulefill
+
+\vspace{0.08cm}
+\noindent\textbf{Instrucción para el entrevistador:} pedir ejemplos sin datos identificables; no sugerir respuestas. Registrar ``no aplica'', ``no sabe'' o ``prefiere no responder'' cuando corresponda. Utilizar notas adicionales si es necesario.
+
+\end{document}
