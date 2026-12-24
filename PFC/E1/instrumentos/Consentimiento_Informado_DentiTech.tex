@@ -1,0 +1,209 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- Paquetes ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage[a4paper, top=2.3cm, bottom=1.8cm, left=1.7cm, right=1.7cm, headheight=1.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{amssymb}
+\usepackage{url}
+\usepackage{enumitem}
+
+% --- Ruta de imágenes ---
+\graphicspath{{logo/}{Logo/}}
+
+% --- Colores institucionales ---
+\definecolor{verdeUTEQ}{RGB}{32, 108, 48}
+\definecolor{pieGrisVerde}{RGB}{110, 150, 125}
+\definecolor{doradoUTEQ}{RGB}{212, 165, 32}
+
+% --- Encabezado y pie de página ---
+\pagestyle{fancy}
+\fancyhf{}
+
+% Encabezado 
+\chead{\includegraphics[width=\textwidth,height=1.35cm,keepaspectratio]{logo_uteq.png}}
+\renewcommand{\headrulewidth}{0.0pt}
+
+% Pie de página 
+\lfoot{\footnotesize\color{verdeUTEQ}ISR-401 Ingeniería de Requisitos $\cdot$ Consentimiento informado $\cdot$ PFC-ISR401-DT-A03}
+\cfoot{}
+\rfoot{\footnotesize\color{verdeUTEQ}Página~\thepage\ de~\pageref{LastPage}}
+
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\footrule}{%
+  \vspace*{2pt}%
+  {\color{doradoUTEQ}\hrule width\headwidth height 0.9pt}%
+}
+
+% --- Comandos auxiliares ---
+\newcommand{\linea}[1]{\underline{\hspace{#1}}}
+\newcommand{\secTitulo}[1]{\section*{\color{verdeUTEQ}#1}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\begin{document}
+
+% ==========================================
+% PÁGINA 1
+% ==========================================
+
+\begin{center}
+    {\small\color{verdeUTEQ}\textbf{FACULTAD DE CIENCIAS DE LA COMPUTACIÓN $\cdot$ CARRERA DE INGENIERÍA DE SOFTWARE}} \\[2pt]
+    {\Large \color{verdeUTEQ}\textbf{FORMULARIO DE CONSENTIMIENTO INFORMADO}} \\[1pt]
+    {\normalsize Participación voluntaria en el levantamiento de requisitos de un proyecto académico}
+\end{center}
+
+\vspace{0.15cm}
+
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{|>{\bfseries\color{verdeUTEQ}}p{4.3cm}|X|}
+    \hline
+    Código del documento & PFC-ISR401-DT-A03 \quad Versión 1.0 (07/12/2026) \\
+    \hline
+    Asignatura & Ingeniería de Requisitos (ISR-401) $\cdot$ 4.° nivel $\cdot$ Paralelo A $\cdot$ Período 2026-2027 \\
+    \hline
+    Proyecto & DentiTech Sistema de gestión integral para clínica odontológica \\
+    \hline
+    Organización estudiada & Clínica Odontológica Medicus, Quevedo, Los Ríos \\
+    \hline
+    Clasificación ética & Categoría A: dominio con datos sensibles (salud) \\
+    \hline
+    Docente responsable & Ing. Gleiston Cicerón Guerrero Ulloa, PhD \quad \url{gguerrero@uteq.edu.ec} \\
+    \hline
+    Contacto del equipo & Nombre: \hrulefill \quad Correo: \hrulefill \\
+    \hline
+    \multicolumn{2}{|l|}{\textbf{Código del participante:} \linea{4.5cm} \hspace{1.2cm} \textbf{Rol:} \linea{5.5cm}} \\
+    \hline
+\end{tabularx}
+\renewcommand{\arraystretch}{1.0}
+
+\vspace{0.15cm}
+
+Usted ha sido invitado o invitada a participar en una actividad académica de la Universidad Técnica Estatal de Quevedo (UTEQ). Antes de decidir, lea con calma este documento o pida que se lo lean en voz alta. Puede hacer todas las preguntas que necesite. Firmar es opcional: si no desea participar, no tiene que dar ninguna explicación.
+
+\secTitulo{1. ¿Para qué es este estudio?}
+Un equipo de estudiantes de Ingeniería de Software está estudiando cómo se trabaja en Clínica Odontológica Medicus, Quevedo, Los Ríos, en particular en gestión de citas, atención odontológica, tratamientos, insumos y cobros, con el fin de identificar, analizar y documentar los requisitos de un sistema informático (DentiTech Sistema de gestión integral para clínica odontológica). También se recogen experiencias de pacientes y profesionales de otros consultorios, sin atribuirlas a Medicus. La información se usará como evidencia para elaborar documentos de ingeniería de requisitos: listas de requisitos, casos de uso, modelos, prototipos y registros de validación. Se trata de una propuesta académica: su participación no implica la compra, instalación ni entrega de ningún sistema a la organización.
+
+\secTitulo{2. ¿Qué tendría que hacer?}
+Según su rol, se le pedirá una o varias de estas actividades, que el equipo le indicará antes de empezar:
+\begin{itemize}[leftmargin=1.4em, itemsep=1pt, topsep=1pt, parsep=0pt]
+    \item Una entrevista sobre sus tareas diarias o su experiencia de atención, los problemas que encuentra y las mejoras que considera necesarias (aproximadamente 10 a 15 minutos).
+    \item Responder un cuestionario breve, impreso o en línea.
+    \item Permitir que un integrante del equipo observe su trabajo sin intervenir (observación no participante).
+    \item Revisar pantallas o prototipos del sistema propuesto y opinar si reflejan su trabajo (sesión de validación).
+\end{itemize}
+Lo que usted diga se registrará con notas escritas. El audio, el video y las fotografías solo se usarán si usted lo autoriza en la Sección 7. Negarse a ser grabado no le impide participar. No se le pedirá: historias clínicas, diagnósticos ni datos de pacientes identificables; tampoco datos financieros, contraseñas ni información de terceros que permita identificarlos.
+
+% ==========================================
+% SECCIONES 3 A 7 
+% ==========================================
+
+\secTitulo{3. Riesgos y cómo se reducen}
+La participación no implica riesgos físicos. Los riesgos posibles son sentirse incómodo al hablar de su experiencia de atención, su trabajo o de problemas internos de la organización, y que la información se use de forma indebida. Para reducirlos: puede omitir cualquier pregunta, pausar o terminar la actividad cuando quiera; el equipo usará un código en lugar de su nombre; y ninguna opinión suya se comunicará a sus superiores de forma que lo identifique.
+
+\secTitulo{4. Beneficios}
+No recibirá pago ni beneficio económico. Su colaboración ayudará a que la propuesta de sistema responda a las necesidades reales de su trabajo o atención y contribuirá a la formación de futuros profesionales de la Ingeniería de Software.
+
+\secTitulo{5. Confidencialidad y protección de sus datos}
+Sus datos personales serán tratados conforme a la Ley Orgánica de Protección de Datos Personales del Ecuador (LOPDP), que le reconoce, entre otros, los derechos de acceso, rectificación, eliminación y oposición sobre sus datos.
+
+Lo que nunca se publica: su nombre, número de cédula, firma, rostro, voz, contacto ni su cargo específico. En todo documento, presentación o repositorio público usted aparecerá solo con su código de participante o con un rol genérico (por ejemplo, ``Operario de bodega'').
+
+Dónde se guarda lo identificable: este formulario firmado y las grabaciones originales se guardan en una zona restringida, dentro de un archivo cifrado cuya contraseña solo conoce el docente responsable. En la zona pública del repositorio del proyecto (\url{https://github.com/kcontrerasc3-cloud/DentiTech}) solo se publica material anonimizado y el instrumento en blanco; no se publica el consentimiento firmado.
+
+Cuánto tiempo: el material identificable se conservará como máximo 24 meses desde el cierre del período académico y luego será destruido. Solo se conservarán los instrumentos en blanco y los resultados totalmente anonimizados.
+
+\secTitulo{6. Participación voluntaria y derecho a retirarse}
+Su participación es libre. Puede negarse a responder cualquier pregunta y retirarse en cualquier momento, sin dar explicaciones y sin ninguna consecuencia laboral, académica ni de otro tipo. Si se retira, puede pedir que se eliminen sus datos usando el desprendible de la última página o escribiendo a los contactos indicados al inicio; se eliminarán siempre que aún no se hayan integrado en resultados agregados o anonimizados de forma irreversible. Este formulario está dirigido a personas de 18 años o más; las personas menores de edad no participan en el estudio.
+
+\secTitulo{7. Autorizaciones específicas}
+Marque Sí o No en cada fila. Puede aceptar unas y rechazar otras; solo la primera es necesaria para participar.
+
+\vspace{0.2cm}
+
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\textwidth}{|X|>{\centering\arraybackslash}p{1.2cm}|>{\centering\arraybackslash}p{1.2cm}|}
+    \hline
+    \textbf{\color{verdeUTEQ}Autorización} & \textbf{\color{verdeUTEQ}Sí} & \textbf{\color{verdeUTEQ}No} \\
+    \hline
+    a) Acepto participar en la actividad que se me ha explicado. & $\square$ & $\square$ \\
+    \hline
+    b) Autorizo la grabación en audio de mi participación. & $\square$ & $\square$ \\
+    \hline
+    c) Autorizo la grabación en video de mi participación. & $\square$ & $\square$ \\
+    \hline
+    d) Autorizo fotografías fechadas del entorno de trabajo, sin mi rostro, sin documentos legibles y sin ubicación GPS. & $\square$ & $\square$ \\
+    \hline
+    e) Autorizo que se citen textualmente frases mías, sin datos que me identifiquen. & $\square$ & $\square$ \\
+    \hline
+    f) Autorizo el uso de mis datos anonimizados en los trabajos académicos de la asignatura. & $\square$ & $\square$ \\
+    \hline
+    g) Autorizo el uso de mis datos anonimizados en publicaciones académicas o científicas derivadas del proyecto. & $\square$ & $\square$ \\
+    \hline
+    h) Autorizo el depósito de mis datos anonimizados en un repositorio abierto de datos de investigación, bajo licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0). & $\square$ & $\square$ \\
+    \hline
+\end{tabularx}
+\renewcommand{\arraystretch}{1.0}
+
+\vspace{0.15cm}
+Ninguna de estas autorizaciones permite publicar datos que lo identifiquen.
+
+\secTitulo{8. Declaración y firmas}
+Declaro que tengo 18 años o más; que he leído este formulario, o me lo han leído; que pude hacer preguntas y recibí respuestas claras; y que comprendo el objetivo, las actividades, los riesgos, los beneficios, el manejo de mis datos y mi derecho a retirarme. Acepto participar de forma voluntaria según las opciones que marqué en la Sección 7. Se firman dos ejemplares: uno queda en mi poder y otro en el expediente restringido del proyecto.
+
+\vspace{0.35cm}
+
+\begin{tabularx}{\textwidth}{@{}X@{\hspace{1.2cm}}X@{}}
+    \hrulefill & \hrulefill \\
+    \small Nombres y apellidos del participante & \small Número de cédula \\
+    \\[0.55cm]
+    \hrulefill & \hrulefill \\
+    \small Firma del participante & \small Lugar y fecha ($dd/mm/aaaa$) \\
+    \\[0.55cm]
+    \hrulefill & \hrulefill \\
+    \small Nombre y firma del estudiante que aplica el instrumento & \small Nombre y firma del testigo (opcional; obligatorio si el formulario se leyó en voz alta) \\
+\end{tabularx}
+
+\vspace{0.35cm}
+\begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \footnotesize \textbf{Uso interno del equipo.} El original firmado se escanea completo y se guarda cifrado en \texttt{02\_Evidencias/00\_Restringido/}. En la carpeta pública \texttt{02\_Evidencias/Consentimientos/} se publica solo el instrumento en blanco y se registra el código en el manifiesto de evidencias. La fecha del consentimiento debe ser igual o anterior a la de la entrevista, encuesta u observación que ampara. \\
+    \hline
+\end{tabularx}
+
+\newpage
+
+% ==========================================
+% DESPRENDIBLE (SECCIÓN 9)
+% ==========================================
+
+\secTitulo{9. Revocación del consentimiento (opcional) - desprendible para el participante}
+Conserve esta hoja. Si más adelante desea retirarse del estudio, complétela y entréguela a cualquier integrante del equipo o envíe su contenido por correo a los contactos indicados en la primera página.
+
+\vspace{0.35cm}
+
+Yo, \linea{8.5cm}, participante con código \linea{4.5cm}, retiro mi consentimiento para participar en el proyecto \textbf{DentiTech Sistema de gestión integral para clínica odontológica} y solicito:
+
+\vspace{0.25cm}
+\begin{itemize}[leftmargin=1.5em, itemsep=6pt]
+    \item[$\square$] Eliminar mis datos identificables (formulario firmado, grabaciones, fotografías).
+    \item[$\square$] Eliminar también mis respuestas anonimizadas, siempre que aún no se hayan integrado en resultados agregados.
+\end{itemize}
+
+\vspace{0.8cm}
+
+\begin{tabularx}{\textwidth}{@{}X@{\hspace{1.5cm}}X@{}}
+    \hrulefill & \hrulefill \\
+    \small Firma & \small Fecha ($dd/mm/aaaa$) \\
+\end{tabularx}
+
+\end{document}
