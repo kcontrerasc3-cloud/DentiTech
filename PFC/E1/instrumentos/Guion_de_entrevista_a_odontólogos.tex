@@ -1,0 +1,137 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- Paquetes ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage[a4paper, top=2.8cm, bottom=1.7cm, left=2cm, right=2cm, headheight=1.6cm]{geometry}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{xcolor}
+
+% --- Ruta de imágenes ---
+\graphicspath{{logo/}}
+
+% --- Color institucional ---
+\definecolor{verdeUTEQ}{RGB}{32, 108, 48}
+\definecolor{pieGrisVerde}{RGB}{110, 150, 125}
+
+% --- Encabezado y pie de página ---
+\pagestyle{fancy}
+\fancyhf{}
+
+% Encabezado 
+\chead{\includegraphics[width=\textwidth,height=1.35cm,keepaspectratio]{logo_uteq.png}}
+\renewcommand{\headrulewidth}{0.0pt}
+
+% Pie de página
+\rfoot{\footnotesize\color{pieGrisVerde}ISR-401 $\cdot$ DentiTech $\cdot$ Guion de entrevista \textcolor{pieGrisVerde}{|} Página~\thepage\ de~\pageref{LastPage}}
+\renewcommand{\footrulewidth}{0pt}
+
+% --- Comandos de relleno ---
+\newcommand{\linea}[1]{\underline{\hspace{#1}}}
+\newcommand{\notas}{
+    \vspace{0.2cm}
+    \noindent\textbf{Notas:} \hrulefill \\[0.45cm]
+}
+\newcommand{\notasdoble}{
+    \vspace{0.08cm}
+    \noindent\textbf{Notas:} \hrulefill \\[-2pt]
+    \noindent\hrulefill \\[0.18cm]
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\begin{document}
+
+% ==========================================
+% PÁGINA 1
+% ==========================================
+
+\begin{center}
+    {\color{verdeUTEQ}\textbf{DENTITECH $\cdot$ LEVANTAMIENTO DE REQUISITOS}} \\[4pt]
+    {\Large \color{verdeUTEQ}\textbf{GUION DE ENTREVISTA A ODONTÓLOGOS}}
+\end{center}
+
+\vspace{0.3cm}
+
+\textbf{Código:} \linea{3.5cm} \hfill \textbf{Fecha:} \linea{3cm} \hfill \textbf{Hora:} \linea{2.5cm} \\[6pt]
+\textbf{Entrevistador:} \linea{6cm} \hfill \textbf{Modalidad:} \linea{4cm} \\[6pt]
+\textbf{Organización o contexto (sin datos personales):} \hrulefill \\[6pt]
+\vspace{0.4cm}
+
+\section*{\color{verdeUTEQ}Apertura}
+Somos estudiantes de Software de la UTEQ. Estamos estudiando cómo mejorar la gestión de citas y la atención odontológica mediante DentiTech. Su participación es voluntaria. Puede omitir preguntas o detenerse. Antes de empezar, revise el consentimiento y marque sus autorizaciones. No solicitaremos nombres de terceros, diagnósticos ni documentos clínicos.
+
+\vspace{0.2cm}
+\textbf{Consentimiento obtenido:} \linea{3cm} \hspace{1.5cm} \textbf{Audio autorizado:} \linea{3cm}
+
+\vspace{0.4cm}
+
+\section*{\color{verdeUTEQ}Preguntas 1--6}
+
+\textbf{1.} ¿Qué funciones realiza en el consultorio y cómo se distribuyen las tareas entre los miembros del personal?
+\notas
+
+\textbf{02.} ¿Cómo se solicita y registra una cita desde el primer contacto del paciente hasta su confirmación? ¿Quién participa?
+\notas
+
+\textbf{03.} ¿Cómo se comprueba la disponibilidad de horarios de cada odontólogo y qué sucede si dos pacientes solicitan el mismo horario?
+\notas
+
+\textbf{04.} ¿Cómo se reprograma o cancela una cita? ¿Quién puede hacerlo y qué condiciones deben cumplirse?
+\notas
+
+\textbf{05.} ¿Qué sucede cuando un paciente no llega, se retrasa o solicita una atención no programada?
+\notas
+
+\textbf{06.} ¿Cómo se registra a un paciente nuevo y qué datos son indispensables para gestionar su atención, sin mencionar datos reales?
+\notas
+
+\newpage
+
+% ==========================================
+% PÁGINA 2
+% ==========================================
+
+\begin{center}
+    {\large \color{verdeUTEQ}\textbf{GUION DE ENTREVISTA $\cdot$ ODONTÓLOGOS}}
+\end{center}
+
+\vspace{0.2cm}
+\textbf{Código del participante:} \linea{4.5cm}
+
+\vspace{-0.2cm}
+
+\section*{\color{verdeUTEQ}Preguntas 7--12}
+
+\textbf{07.} ¿Cómo se registra y consulta la historia clínica y quién puede actualizarla cuando intervienen varios profesionales?
+\notasdoble
+
+\textbf{08.} ¿Cómo se organizan los controles posteriores, por ejemplo, de ortodoncia, y cómo se informa al paciente sobre su próxima cita?
+\notasdoble
+
+\textbf{09.} ¿Cómo se registran los cobros, abonos y saldos pendientes? ¿Quién se encarga de esa tarea?
+\notasdoble
+
+\textbf{10.} ¿Cómo se controla el inventario de insumos, su consumo y caducidad? ¿Quién es responsable?
+\notasdoble
+
+\textbf{11.} ¿Qué información o reportes necesitan consultar y qué permisos debería tener cada rol del personal?
+\notasdoble
+
+\textbf{12.} ¿Qué problemas considera prioritarios y qué funciones debería tener un sistema para resolverlos? ¿Qué limitaciones tendría su uso?
+\notasdoble
+
+\vspace{0.1cm}
+
+\section*{\color{verdeUTEQ}Cierre}
+¿Hay algo más que quisiera agregar? Gracias por su colaboración.
+
+\vspace{0.08cm}
+\noindent\textbf{Observaciones:} \hrulefill \\[0.15cm]
+\noindent\hrulefill
+
+\end{document}
