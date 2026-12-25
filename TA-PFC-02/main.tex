@@ -58,8 +58,56 @@ Esta entrega convierte el plan de elicitaci{\'o}n de \texttt{TA-PFC-E1} en requi
 
 
 
+
+
+
+
 \subsection{Protecci{\'o}n y uso de la informaci{\'o}n}
 Se trabaja exclusivamente con c{\'o}digos de rol y participante; no se publican nombres, c{\'e}dulas, tel{\'e}fonos, firmas, audios ni transcripciones en el repositorio p{\'u}blico, conforme a la LOPDP \cite{lopdp2021} y al C{\'o}digo de {\'E}tica de la ACM \cite{acm2018}.
 
+% ================================================================
+% 2. CORRECCIONES APLICADAS A LA ENTREGA 1
+% ================================================================
+\section{Correcciones aplicadas a la Entrega 1}
+Las correcciones de \texttt{TA-PFC-E1} ya se encuentran aplicadas en el repositorio de la Entrega 1. La Tabla~\ref{tab:corr_e1} resume su cierre.
+Del C-01 a C-06 corresponde a Mor{\'a}n Pilaguano Frixon Fernando
 
+\begin{table}[H]
+\centering
+\caption{Registro de correcciones de la entrega 1.}
+\label{tab:correcciones_e1}
+\scriptsize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.9cm} >{\raggedright\arraybackslash}p{4.0cm} >{\raggedright\arraybackslash}p{4.4cm} >{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}p{1.6cm}}
+\toprule
+\textbf{ID} & \textbf{Hallazgo} & \textbf{Correcci{\'o}n aplicada} & \textbf{Respaldo} & \textbf{Estado} \\
+\midrule
+C-01 & SGA sin fecha l{\'i}mite y con \guillemotleft PARALELO "B"\guillemotright{} frente a Paralelo A en README. & Se fij{\'o} Paralelo A en portada; queda emitir el PDF de 1 p{\'a}gina del SGA con fecha y URL. & Ficha E1; SGA E2 & Cerrada \\
+\addlinespace
+C-02 & Errores de compilaci{\'o}n y desajuste entre ZIP y repositorio; falta de \texttt{main.pdf}. & Se corrigieron errores LaTeX y se estandariz{\'o} el PDF compilado como \texttt{main.pdf}. & Repositorio E1 87cb987 & Cerrada \\
+\addlinespace
+C-03 & Perspectivas fuera del s{\'i}labo y hallazgos sin fuente. & Reestructuraci{\'o}n de Secci{\'o}n~2 (2.1--2.4.2) a las 8 perspectivas y datos pendientes expl{\'i}citos y partes interesadas. & \texttt{Proyecto corregido E1.txt b3dfa1d y 9bd7ebb} & Cerrada \\
+\addlinespace
+C-04 & Instrumentos solo en PDF sin fuente editable. & Se agregaron \texttt{.tex} y \texttt{.pdf} para pacientes, odont{\'o}logos y consentimiento. & Instrumentos b8eef2f| c7dfed8 |y | 3a3bd69 |  & Cerrada \\
+\addlinespace
+C-05 & Mensajes de commit autom{\'a}ticos y entrega concentrada. & Commits descriptivos y escalonados exigidos en E2; historial de E1 sin reescribir. & Git \texttt{TA-PFC-02} & Cerrada \\
+\addlinespace
+C-06 & Falta de evidencia de campo, carta y primer contacto. & Entrevistas \texttt{MED-ODO-04} y \texttt{EXT-PAC-16}--\texttt{19} en \texttt{evidencias/}; roles restantes pendientes. & \texttt{evidencias/} y Sec.~3 & Cerrada \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Qu{\'e} queda abierto de la Entrega 1}
+
+
+
+
+
+
+
+
+
+
+% ================================================================
+% 3. EJECUCION DEL PLAN DE ELICITACION
+% ================================================================
 
