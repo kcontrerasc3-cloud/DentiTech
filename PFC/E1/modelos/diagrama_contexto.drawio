@@ -1,4 +1,3 @@
-
 <mxGraphModel dx="1704" dy="999" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
   <root>
     <mxCell id="0" />
@@ -60,7 +59,7 @@
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
 
-    <mxCell id="e7" edge="1" parent="1" source="ext7" target="sys" style="endArrow=classic;startArrow=classic;html=0;strokeColor=#548235;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.88;fontSize=11;labelBackgroundColor=#ffffff;" value="Datos de pacientes&#xa;Citas y reprogramaciones&#xa;Confirmaciones pendientes">
+    <mxCell id="e7" edge="1" parent="1" source="ext7" target="sys" style="endArrow=classic;startArrow=classic;html=0;strokeColor=#548235;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.88;fontSize=11;labelBackgroundColor=#ffffff;" value="Datos de pacientes&#xa;Citas y reprogramaciones&#xa;Confirmaciones pendientes&#xa;Materiales utilizados (propuesto)">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
 
@@ -68,7 +67,7 @@
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
 
-    <mxCell id="e5" edge="1" parent="1" source="ext5" target="sys" style="endArrow=classic;startArrow=classic;html=0;dashed=1;exitX=0;exitY=0.5;entryX=1;entryY=0.37;fontSize=11;labelBackgroundColor=#ffffff;" value="Solicitudes de citas&#xa;y recordatorios">
+    <mxCell id="e5" edge="1" parent="1" source="ext5" target="sys" style="endArrow=classic;startArrow=classic;html=0;dashed=1;exitX=0;exitY=0.5;entryX=1;entryY=0.37;fontSize=11;labelBackgroundColor=#ffffff;" value="Solicitudes de citas&#xa;y recordatorios&#xa;Presupuestos y comprobantes">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
 
@@ -76,11 +75,11 @@
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
 
-    <mxCell id="e8" edge="1" parent="1" source="ext8" target="sys" style="endArrow=classic;startArrow=classic;html=0;dashed=1;exitX=0;exitY=0.5;entryX=1;entryY=0.88;fontSize=11;labelBackgroundColor=#ffffff;" value="Cobros, saldos&#xa;y reportes">
+    <mxCell id="e8" edge="1" parent="1" source="ext8" target="sys" style="endArrow=classic;startArrow=classic;html=0;dashed=1;exitX=0;exitY=0.5;entryX=1;entryY=0.88;fontSize=11;labelBackgroundColor=#ffffff;" value="Cobros, abonos, saldos&#xa;y reportes">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
 
-    <mxCell id="leyenda" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=12;fontSize=12;" value="LEYENDA&#xa;Línea verde: propuesta fundamentada en la entrevista MED-ASD-01.&#xa;Línea discontinua: intercambio propuesto pendiente de validación.&#xa;La perspectiva del paciente se complementa con EXT-PAC-01 y EXT-PAC-02.&#xa;El modelo representa el software futuro, no un sistema ya implementado." vertex="1">
+    <mxCell id="leyenda" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=12;fontSize=12;" value="LEYENDA&#xa;Línea verde: propuesta fundamentada en MED-ASD-01, excepto elementos propuestos.&#xa;Línea discontinua: intercambio propuesto pendiente de validación.&#xa;La perspectiva del paciente se complementa con EXT-PAC-01 y EXT-PAC-02.&#xa;El registro de materiales está pendiente de validación.&#xa;El modelo representa el software futuro, no un sistema ya implementado." vertex="1">
       <mxGeometry x="260" y="650" width="650" height="130" as="geometry" />
     </mxCell>
 
