@@ -211,3 +211,15 @@ RF-18 & El sistema debe identificar y filtrar citas pendientes de confirmaci{\'o
     \item \textbf{RNF-02 (Privacidad LOPDP):} Reserva de c{\'e}dula, contacto, historial y montos frente a terceros (\texttt{EXT-PAC-03}--\texttt{05} P11).
     \item \textbf{RNF-03 (Usabilidad):} Flujos breves sin portales complejos (\texttt{EXT-PAC-04} P12).
 \end{itemize}
+
+% ================================================================
+% 5. ANALISIS DE REQUISITOS
+% ================================================================
+\section{An{\'a}lisis de requisitos}
+\subsection{Conflictos y su resoluci{\'o}n}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{C-01 (Cobros operativos y pago web vs.\ alcance sin contabilidad ni pasarelas):} \texttt{MED-ODO-03} (P9) rechaza contabilidad tributaria compleja; \texttt{EXT-PAC-02} (P12) solicita una p{\'a}gina web para pagar. Resoluci{\'o}n: se cubren presupuestos, abonos, adicionales, m{\'e}todos de pago y consulta de saldo interno (RF-11, RF-12); se mantienen excluidas la contabilidad/facturaci{\'o}n tributaria y las pasarelas bancarias en l{\'i}nea (\texttt{EXC-01}).
+    \item \textbf{C-02 (Criterio ante cruces de horario: orden de llegada vs.\ confirmaci{\'o}n previa/urgencia):} \texttt{MED-ODO-02} (P6) indica atender por orden de llegada si dos pacientes coinciden; \texttt{MED-ODO-03} (P3) prioriza confirmaci{\'o}n previa o urgencia y pide bloqueo en tiempo real. Resoluci{\'o}n: prevenci{\'o}n con bloqueo en tiempo real (RF-03) e identificaci{\'o}n de no confirmados (RF-18); ante excepci{\'o}n o urgencia, prevalece la validaci{\'o}n cl{\'i}nica (RF-06).
+    \item \textbf{C-03 (Flexibilidad de agenda vs.\ control cl{\'i}nico):} Pacientes solicitan reubicaci{\'o}n sencilla (\texttt{EXT-PAC-01}--\texttt{05} P5); \texttt{MED-ODO-03} (P4) exige validaci{\'o}n en cambios tard{\'i}os o que alteren tratamiento. Resoluci{\'o}n: regla de dos niveles (RF-04) con pol{\'i}tica visible (RF-16).
+    \item \textbf{C-04 (Avisos autom{\'a}ticos vs.\ LOPDP y conectividad):} Recordatorios y consulta de saldo (\texttt{EXT-PAC-01,03,05}) frente a privacidad (\texttt{EXT-PAC-01}--\texttt{05} P11) y red d{\'e}bil. Resoluci{\'o}n: mensajes m{\'i}nimos sin datos cl{\'i}nicos (RF-08) y acceso detallado autenticado por rol (RF-15).
+\end{itemize}
