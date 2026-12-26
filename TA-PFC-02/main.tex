@@ -306,3 +306,47 @@ RF-17 & Could & Medio & Bajo & Reportes operativos agregados posteriores al n{\'
 EXC-01 & Won't & Bajo & Alto & Contabilidad/SRI, rayos X y pasarelas bancarias web fuera de alcance. \\
 \bottomrule
 \end{longtable}
+% ================================================================
+% 7. CASOS DE USO
+% ================================================================
+\section{Casos de uso}
+
+\subsection{Diagrama general}
+
+La Figura~\ref{fig:casos_uso_general} presenta el límite
+del sistema \textbf{DentiTech}, los actores y los casos de uso.
+Las funcionalidades excluidas del alcance, como la facturación
+tributaria, los rayos X intraorales y las pasarelas bancarias
+en línea, no se representan como casos de uso.
+
+\begin{table}[H]
+\centering
+\caption{Actores y casos de uso en los que participan.}
+\label{tab:actores_cu}
+\small
+\begin{tabularx}{\textwidth}{p{2.2cm} p{4.2cm} X}
+\toprule
+\textbf{Actor} & \textbf{Rol} & \textbf{Casos de uso} \\
+\midrule
+PAC-01 & Paciente & CU-01, CU-02, CU-03, CU-04 \\
+REC-01 & Recepción / Asistente dental & CU-01, CU-02, CU-03, CU-04 \\
+ODO-01 & Odontólogo / Especialista & CU-02, CU-05, CU-06 \\
+ADM-01 & Administración & CU-04, CU-06 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figuras/casos_uso_general.png}
+\caption{Diagrama general de casos de uso del sistema DentiTech.}
+\label{fig:casos_uso_general}
+
+\small
+Fuente: especificaciones del equipo DentiTech.
+Diagrama generado con asistencia de ChatGPT a partir
+de los casos de uso CU-01 a CU-06 remitidos por
+Frixon Morán.
+\end{figure}
+
+\end{document}
