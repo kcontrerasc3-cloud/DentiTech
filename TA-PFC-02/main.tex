@@ -271,3 +271,38 @@ RF-18 & RF-02, RF-05 & El filtro de pendientes de confirmaci{\'o}n opera sobre l
 
 \subsection{Completitud}
 La agenda, admisi{\'o}n, historia cl{\'i}nica y experiencia del paciente cuentan con respaldo directo de tres odont{\'o}logos y cinco pacientes. Quedan pendientes de validaci{\'o}n en la siguiente iteraci{\'o}n las reglas detalladas de cierre de caja, reposici{\'o}n con proveedores, el t{\'e}rmino exacto ``bono'' en \texttt{MED-ODO-02} y el umbral horario de \texttt{RF-04}.
+
+% ================================================================
+% 6. PRIORIZACION MOSCOW
+% ================================================================
+\section{Priorizaci{\'o}n MoSCoW}
+\begin{longtable}{>{\raggedright\arraybackslash}p{1.2cm} >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}p{1.2cm} >{\raggedright\arraybackslash}p{1.2cm} >{\raggedright\arraybackslash}p{6.2cm}}
+\toprule
+\textbf{ID} & \textbf{Prioridad} & \textbf{Valor} & \textbf{Riesgo} & \textbf{Justificaci{\'o}n} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Prioridad} & \textbf{Valor} & \textbf{Riesgo} & \textbf{Justificaci{\'o}n} \\
+\midrule
+\endhead
+RF-01 & Must & Alto & Alto & Base de admisi{\'o}n, alertas sist{\'e}micas y consentimiento; evita duplicados. \\
+RF-02 & Must & Alto & Alto & Centraliza canales y cronogramas itinerantes en agenda \'unica. \\
+RF-03 & Must & Alto & Alto & Bloqueo en tiempo real contra dobles reservas. \\
+RF-04 & Must & Alto & Alto & Regla de dos niveles y validaci{\'o}n en cambios tard{\'i}os. \\
+RF-05 & Must & Alto & Medio & Respaldo escrito de confirmaci{\'o}n para el paciente. \\
+RF-07 & Must & Alto & Alto & Alertas cl{\'i}nicas previas para seguridad del paciente. \\
+RF-09 & Must & Alto & Alto & Historia cl{\'i}nica y odontograma centralizados con auditor{\'i}a. \\
+RF-11 & Must & Alto & Alto & Control de presupuestos, abonos, adicionales y saldos. \\
+RF-15 & Must & Alto & Alto & Control RBAC y protecci{\'o}n de datos bajo LOPDP. \\
+RF-06 & Should & Alto & Medio & Llegadas, inasistencias y urgencias; apoyable en recepci{\'o}n. \\
+RF-08 & Should & Alto & Medio & Recordatorios y avisos de retraso sin exponer datos. \\
+RF-10 & Should & Alto & Medio & Vincula controles (ortodoncia) al plan de tratamiento. \\
+RF-12 & Should & Medio & Medio & Consulta segura de historial y saldo propio. \\
+RF-13 & Should & Medio & Medio & Descuento de insumos por consumo registrado. \\
+RF-16 & Should & Medio & Bajo & Pol{\'i}tica visible de cancelaci{\'o}n y reprogramaci{\'o}n. \\
+RF-18 & Should & Alto & Medio & Filtro de citas pendientes de confirmaci{\'o}n (\texttt{MED-ODO-02}). \\
+RF-14 & Could & Medio & Bajo & Alertas preventivas de caducidad y reposici{\'o}n. \\
+RF-17 & Could & Medio & Bajo & Reportes operativos agregados posteriores al n{\'u}cleo. \\
+EXC-01 & Won't & Bajo & Alto & Contabilidad/SRI, rayos X y pasarelas bancarias web fuera de alcance. \\
+\bottomrule
+\end{longtable}
