@@ -348,5 +348,125 @@ Diagrama generado con asistencia de ChatGPT a partir
 de los casos de uso CU-01 a CU-06 remitidos por
 Frixon Morán.
 \end{figure}
+% --- CU-01 ---
+\subsection{CU-01: Solicitar y bloquear una cita}
 
+\begin{table}[H]
+\centering
+\scriptsize
+\begin{tabularx}{\textwidth}{p{2.7cm} X}
+\toprule
+\multicolumn{2}{l}{\textbf{CU-01 --- Solicitar y bloquear una cita}} \\
+\midrule
+\textbf{Actores} & REC-01 (principal); PAC-01 (solicitante). \\
+\midrule
+\textbf{Objetivo} & Centralizar la solicitud de citas multicanal,
+bloquear el cupo en tiempo real para evitar cruces y
+entregar confirmación escrita. \\
+\midrule
+\textbf{Precondiciones} & Usuario autenticado con rol de
+recepción/asistente (RF-15); paciente registrado sin ficha
+duplicada (RF-01); agenda y cronograma de especialistas
+itinerantes cargados (RF-02). \\
+\midrule
+\textbf{Postcondiciones} & Cupo bloqueado en agenda única;
+cita confirmada o pendiente de confirmación;
+comprobante escrito con fecha, hora y política visible
+(RF-05, RF-16). \\
+\midrule
+\textbf{Flujo principal} &
+\begin{enumerate}[leftmargin=*,nosep]
+    \item El paciente solicita una cita por WhatsApp, teléfono
+    o presencialmente, indicando motivo y preferencia horaria.
+    \item Recepción busca disponibilidad en la agenda única (RF-02).
+    \item El sistema muestra los cupos libres y bloquea
+    temporalmente el espacio elegido (RF-03).
+    \item Recepción confirma la cita y el sistema emite
+    un comprobante escrito (RF-05, RF-16).
+\end{enumerate} \\
+\midrule
+\textbf{Flujos alternativos} &
+\textbf{A1} El paciente aún no confirma el horario:
+el sistema registra la cita como pendiente (RF-18).\newline
+\textbf{A2} Conectividad inestable: el sistema conserva
+los datos mínimos y reintenta el envío (RNF-01). \\
+\midrule
+\textbf{Excepciones} &
+\textbf{E1} Cruce simultáneo de horario: el sistema rechaza
+la reserva duplicada y muestra alternativas libres.\newline
+\textbf{E2} Paciente no registrado o posible duplicado:
+el sistema solicita validar la ficha (RF-01). \\
+\midrule
+\textbf{Requisitos} & RF-01, RF-02, RF-03, RF-05, RF-15,
+RF-16, RF-18, RNF-01. \\
+\midrule
+\textbf{Evidencia} & MED-ODO-01 (P2), MED-ODO-02
+(P2--P4, P6, P9), MED-ODO-03 (P2, P3, P12),
+EXT-PAC-01--05 (P2--P4, P12). \\
+\bottomrule
+\end{tabularx}
+\caption{Especificación del caso de uso CU-01.}
+\label{tab:cu01}
+\end{table}
+
+% --- CU-02 ---
+\subsection{CU-02: Reprogramar o cancelar una cita}
+
+\begin{table}[H]
+\centering
+\scriptsize
+\begin{tabularx}{\textwidth}{p{2.7cm} X}
+\toprule
+\multicolumn{2}{l}{\textbf{CU-02 --- Reprogramar o cancelar una cita}} \\
+\midrule
+\textbf{Actores} & REC-01 (principal); PAC-01 (solicitante);
+ODO-01 (valida cambios tardíos o clínicos). \\
+\midrule
+\textbf{Objetivo} & Reubicar o liberar un cupo de agenda
+aplicando la regla de dos niveles y conservando
+trazabilidad del motivo. \\
+\midrule
+\textbf{Precondiciones} & Usuario autenticado (RF-15);
+existe una cita activa registrada en agenda (CU-01). \\
+\midrule
+\textbf{Postcondiciones} & Cupo anterior liberado;
+nuevo cupo bloqueado si existe reprogramación;
+movimiento registrado con usuario, hora y motivo;
+nuevo comprobante emitido (RF-04, RF-05). \\
+\midrule
+\textbf{Flujo principal} &
+\begin{enumerate}[leftmargin=*,nosep]
+    \item El paciente solicita cambiar o cancelar su cita.
+    \item Recepción localiza la cita y verifica si la
+    solicitud está dentro del plazo temprano.
+    \item Selecciona un nuevo cupo disponible o libera
+    el cupo actual si se cancela la cita (RF-03).
+    \item El sistema actualiza la agenda, guarda la
+    trazabilidad y emite un comprobante con la
+    política visible (RF-04, RF-05, RF-16).
+\end{enumerate} \\
+\midrule
+\textbf{Flujos alternativos} &
+\textbf{A1} Cambio tardío o que altera un tratamiento activo:
+se exige validación del odontólogo y registro del motivo
+(RF-04).\newline
+\textbf{A2} Inasistencia o urgencia: se libera o reasigna
+el cupo según disponibilidad y bioseguridad (RF-06). \\
+\midrule
+\textbf{Excepciones} &
+\textbf{E1} Falta el motivo de un cambio tardío:
+el sistema impide guardar la modificación.\newline
+\textbf{E2} No existen cupos disponibles: el sistema mantiene
+la cita actual y muestra otras opciones. \\
+\midrule
+\textbf{Requisitos} & RF-03, RF-04, RF-05, RF-06,
+RF-15, RF-16. \\
+\midrule
+\textbf{Evidencia} & MED-ODO-01 (P4), MED-ODO-02 (P7),
+MED-ODO-03 (P4, P5), EXT-PAC-01--05 (P5--P7). \\
+\bottomrule
+\end{tabularx}
+\caption{Especificación del caso de uso CU-02.}
+\label{tab:cu02}
+\end{table}
 \end{document}
