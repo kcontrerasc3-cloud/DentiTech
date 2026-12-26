@@ -582,4 +582,118 @@ MED-ODO-03 (P1, P9), EXT-PAC-01--05 (P9, P11, P12). \\
 \caption{Especificación del caso de uso CU-04.}
 \label{tab:cu04}
 \end{table}
+% --- CU-05 ---
+\subsection{CU-05: Registrar historia clínica y odontograma}
+
+\begin{table}[H]
+\centering
+\scriptsize
+\begin{tabularx}{\textwidth}{p{2.7cm} X}
+\toprule
+\multicolumn{2}{l}{\textbf{CU-05 --- Historia clínica y odontograma}} \\
+\midrule
+\textbf{Actores} & ODO-01 (principal). \\
+\midrule
+\textbf{Objetivo} & Centralizar la atención clínica
+con alertas previas, odontograma editable, controles
+vinculados al plan y auditoría de cambios. \\
+\midrule
+\textbf{Precondiciones} & Usuario autenticado con rol
+de odontólogo (RF-15); paciente con ficha y cita activa
+(RF-01, CU-01). \\
+\midrule
+\textbf{Postcondiciones} & Historia clínica y odontograma
+actualizados con registro de autor, fecha y hora;
+consumo de insumos registrado si corresponde. \\
+\midrule
+\textbf{Flujo principal} &
+\begin{enumerate}[leftmargin=*,nosep]
+    \item El odontólogo abre la ficha del paciente.
+    \item El sistema muestra el motivo de consulta,
+    alergias y enfermedades sistémicas (RF-07).
+    \item El odontólogo actualiza el odontograma,
+    evolución, recetas e indicaciones (RF-09).
+    \item Vincula el control posterior al plan de
+    tratamiento activo (RF-10).
+    \item El sistema guarda los cambios con auditoría
+    de autor, fecha y hora.
+\end{enumerate} \\
+\midrule
+\textbf{Flujos alternativos} &
+\textbf{A1} Consumo de insumos durante la consulta:
+el personal clínico registra los materiales utilizados
+para descontar inventario (RF-13). \\
+\midrule
+\textbf{Excepciones} &
+\textbf{E1} Usuario sin permiso clínico intenta abrir
+o editar la historia: el sistema bloquea la acción
+y registra el intento (RF-15). \\
+\midrule
+\textbf{Requisitos} & RF-01, RF-07, RF-09, RF-10,
+RF-13, RF-15. \\
+\midrule
+\textbf{Evidencia} & MED-ODO-01 (P6), MED-ODO-03
+(P1, P2, P6--P8, P10), EXT-PAC-02 (P1),
+EXT-PAC-03 (P8). \\
+\bottomrule
+\end{tabularx}
+\caption{Especificación del caso de uso CU-05.}
+\label{tab:cu05}
+\end{table}
+
+% --- CU-06 ---
+\subsection{CU-06: Controlar inventario y generar reportes operativos}
+
+\begin{table}[H]
+\centering
+\scriptsize
+\begin{tabularx}{\textwidth}{p{2.7cm} X}
+\toprule
+\multicolumn{2}{l}{\textbf{CU-06 --- Inventario y reportes operativos}} \\
+\midrule
+\textbf{Actores} & ODO-01 (registra consumo);
+ADM-01 (consulta alertas y reportes). \\
+\midrule
+\textbf{Objetivo} & Descontar existencias por consumo
+en consulta, alertar sobre caducidad y niveles mínimos,
+y emitir reportes operativos consolidados. \\
+\midrule
+\textbf{Precondiciones} & Usuario autenticado con rol
+autorizado (RF-15); catálogo de insumos con stock
+mínimo y fechas de caducidad registrados. \\
+\midrule
+\textbf{Postcondiciones} & Existencias actualizadas,
+alertas emitidas al cruzar umbrales y reporte
+operativo generado para el periodo. \\
+\midrule
+\textbf{Flujo principal} &
+\begin{enumerate}[leftmargin=*,nosep]
+    \item El odontólogo o apoyo clínico registra
+    los insumos consumidos durante la consulta (RF-13).
+    \item El sistema descuenta las existencias y
+    verifica los niveles mínimos y fechas de caducidad.
+    \item Si un insumo cruza el umbral, el sistema
+    emite una alerta de reposición o caducidad (RF-14).
+    \item Administración solicita el reporte operativo
+    de agenda, inasistencias, saldos e inventario (RF-17).
+\end{enumerate} \\
+\midrule
+\textbf{Flujos alternativos} &
+\textbf{A1} Consulta sin registro de insumos:
+el sistema permite cerrar la atención y marca
+el consumo como pendiente de revisión. \\
+\midrule
+\textbf{Excepciones} &
+\textbf{E1} Descuento mayor a las existencias disponibles:
+el sistema advierte la inconsistencia y exige
+justificación para continuar. \\
+\midrule
+\textbf{Requisitos} & RF-13, RF-14, RF-15, RF-17. \\
+\midrule
+\textbf{Evidencia} & MED-ODO-03 (P1, P9--P11). \\
+\bottomrule
+\end{tabularx}
+\caption{Especificación del caso de uso CU-06.}
+\label{tab:cu06}
+\end{table}
 \end{document}
