@@ -469,4 +469,117 @@ MED-ODO-03 (P4, P5), EXT-PAC-01--05 (P5--P7). \\
 \caption{Especificación del caso de uso CU-02.}
 \label{tab:cu02}
 \end{table}
+% --- CU-03 ---
+\subsection{CU-03: Enviar recordatorios y avisos de retraso}
+
+\begin{table}[H]
+\centering
+\scriptsize
+\begin{tabularx}{\textwidth}{p{2.7cm} X}
+\toprule
+\multicolumn{2}{l}{\textbf{CU-03 --- Enviar recordatorios y avisos de retraso}} \\
+\midrule
+\textbf{Actores} & REC-01 (dispara o supervisa);
+PAC-01 (receptor). \\
+\midrule
+\textbf{Objetivo} & Recordar citas o controles próximos
+y notificar retrasos sin exponer datos clínicos
+ni personales sensibles. \\
+\midrule
+\textbf{Precondiciones} & Cita confirmada o control
+vinculado a un plan activo (RF-02, RF-10);
+canal de mensajería registrado. \\
+\midrule
+\textbf{Postcondiciones} & Recordatorio o aviso enviado
+con fecha, hora y estado mínimo; registro del envío
+guardado sin datos sensibles (RF-08, RNF-02). \\
+\midrule
+\textbf{Flujo principal} &
+\begin{enumerate}[leftmargin=*,nosep]
+    \item El sistema identifica citas o controles próximos.
+    \item Genera un mensaje breve con fecha, hora y ubicación,
+    omitiendo cédula, diagnóstico y montos (RF-08).
+    \item El mensaje se envía al paciente por el canal registrado.
+    \item El sistema guarda el estado del envío para recepción.
+\end{enumerate} \\
+\midrule
+\textbf{Flujos alternativos} &
+\textbf{A1} Retraso o urgencia en la atención:
+recepción activa un aviso hacia el siguiente
+turno afectado (RF-08). \\
+\midrule
+\textbf{Excepciones} &
+\textbf{E1} Falla de red: el sistema conserva el mensaje
+en cola para reintentar el envío y alerta a recepción
+(RNF-01). \\
+\midrule
+\textbf{Requisitos} & RF-02, RF-05, RF-08, RF-10,
+RNF-01, RNF-02. \\
+\midrule
+\textbf{Evidencia} & MED-ODO-03 (P8),
+EXT-PAC-01,02 (P6), EXT-PAC-03,05 (P12). \\
+\bottomrule
+\end{tabularx}
+\caption{Especificación del caso de uso CU-03.}
+\label{tab:cu03}
+\end{table}
+
+% --- CU-04 ---
+\subsection{CU-04: Registrar presupuesto, abonos y consultar saldo}
+
+\begin{table}[H]
+\centering
+\scriptsize
+\begin{tabularx}{\textwidth}{p{2.7cm} X}
+\toprule
+\multicolumn{2}{l}{\textbf{CU-04 --- Presupuestos, abonos y saldos}} \\
+\midrule
+\textbf{Actores} & REC-01 (registra); PAC-01
+(consulta saldo propio); ADM-01 (supervisa). \\
+\midrule
+\textbf{Objetivo} & Controlar presupuestos, abonos
+parciales, adicionales y saldos pendientes, sin incluir
+contabilidad tributaria ni pasarelas bancarias externas. \\
+\midrule
+\textbf{Precondiciones} & Usuario autenticado con rol
+autorizado (RF-15); paciente y plan de tratamiento
+registrados (RF-01, RF-10). \\
+\midrule
+\textbf{Postcondiciones} & Pago y abono registrados
+con método y comprobante interno;
+saldo pendiente recalculado. \\
+\midrule
+\textbf{Flujo principal} &
+\begin{enumerate}[leftmargin=*,nosep]
+    \item Recepción consulta la ficha financiera del paciente.
+    \item Registra el presupuesto o los abonos parciales (RF-11).
+    \item Selecciona el medio de pago: efectivo, transferencia
+    o bono por confirmar.
+    \item El sistema actualiza el saldo y emite un
+    comprobante interno (RF-11).
+    \item El paciente autenticado consulta su historial
+    de pagos y saldo propio (RF-12).
+\end{enumerate} \\
+\midrule
+\textbf{Flujos alternativos} &
+\textbf{A1} Cargo adicional, como daño de brackets:
+se registra el rubro y se recalcula el saldo (RF-11). \\
+\midrule
+\textbf{Excepciones} &
+\textbf{E1} Intento de consultar saldos de otro paciente:
+el sistema bloquea el acceso (RF-12, RF-15).\newline
+\textbf{E2} Abono superior al saldo pendiente:
+el sistema advierte la diferencia y solicita corregir
+el monto. \\
+\midrule
+\textbf{Requisitos} & RF-01, RF-10, RF-11, RF-12,
+RF-15, RNF-02, RNF-03. \\
+\midrule
+\textbf{Evidencia} & MED-ODO-02 (P5, P8),
+MED-ODO-03 (P1, P9), EXT-PAC-01--05 (P9, P11, P12). \\
+\bottomrule
+\end{tabularx}
+\caption{Especificación del caso de uso CU-04.}
+\label{tab:cu04}
+\end{table}
 \end{document}
