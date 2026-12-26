@@ -170,3 +170,37 @@ INS-01/02 & Guiones \texttt{.tex}+\texttt{.pdf} & \texttt{[rutas / hash]} & Inst
 
 \subsection{Qu{\'e} tipos de evidencia tenemos y cu{\'a}les no}
 Se cuenta con ocho entrevistas codificadas (cuatro completas y cuatro parciales) y sus guiones editables en \texttt{TA-PFC-01/}. No se cuenta a{\'u}n con actas de observaci{\'o}n en sill{\'o}n ni entrevistas a recepci{\'o}n, administraci{\'o}n o contabilidad; por ello, las reglas de caja y reposici{\'o}n se mantienen como provisionales.
+
+% ================================================================
+% 4. REQUISITOS FUNCIONALES CANDIDATOS
+% ================================================================
+\section{Requisitos funcionales}
+\begin{longtable}{>{\raggedright\arraybackslash}p{1.2cm} >{\raggedright\arraybackslash}p{5.8cm} >{\raggedright\arraybackslash}p{3.5cm} >{\raggedright\arraybackslash}p{3.0cm}}
+\toprule
+\textbf{ID} & \textbf{Requisito} & \textbf{Criterio de verificaci{\'o}n} & \textbf{Fuente} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Requisito} & \textbf{Criterio de verificaci{\'o}n} & \textbf{Fuente} \\
+\midrule
+\endhead
+RF-01 & El sistema debe registrar pacientes nuevos (filiaci{\'o}n, alergias, enfermedades sist{\'e}micas como hipertensi{\'o}n/diabetes, antecedentes y consentimiento) evitando fichas duplicadas. & Alta duplicada rechazada; ficha persistida. & \texttt{MED-ODO-01} (P6); \texttt{MED-ODO-02} (P2, P4); \texttt{MED-ODO-03} (P6, P12) \\
+RF-02 & El sistema debe centralizar citas solicitadas por chat/WhatsApp, tel{\'e}fono, directo o presencial en una agenda \'unica con cronograma de especialistas itinerantes. & Cita de cualquier canal visible en agenda. & \texttt{MED-ODO-01} (P2); \texttt{MED-ODO-02} (P3); \texttt{MED-ODO-03} (P2); \texttt{EXT-PAC-01}--\texttt{05} (P2, P3) \\
+RF-03 & El sistema debe verificar disponibilidad en tiempo real y bloquear el cupo para impedir cruces. & Doble reserva simult{\'a}nea bloqueada. & \texttt{MED-ODO-02} (P6); \texttt{MED-ODO-03} (P3, P12); \texttt{EXT-PAC-03,04} (P3) \\
+RF-04 & El sistema debe gestionar reprogramaciones y cancelaciones: tempranas en recepci{\'o}n/coordinaci{\'o}n; tard{\'i}as con validaci{\'o}n cl{\'i}nica y motivo registrado. & Cambio tard{\'i}o sin motivo rechazado. & \texttt{MED-ODO-01} (P4); \texttt{MED-ODO-02} (P7); \texttt{MED-ODO-03} (P4); \texttt{EXT-PAC-01}--\texttt{05} (P5) \\
+RF-05 & El sistema debe emitir confirmaci{\'o}n escrita y comprobante de cita (fecha, hora espec{\'i}fica, ubicaci{\'o}n y estado). & Comprobante emitido tras agendar/mover. & \texttt{EXT-PAC-01} (P4, P12); \texttt{EXT-PAC-03}--\texttt{05} (P4, P10, P12) \\
+RF-06 & El sistema debe registrar llegada, liberar cupos por inasistencia y permitir urgencias seg{\'u}n sill{\'o}n y bioseguridad. & Inasistencia libera cupo; urgencia auditable. & \texttt{MED-ODO-03} (P3, P5); \texttt{EXT-PAC-03}--\texttt{05} (P6--P7) \\
+RF-07 & El sistema debe mostrar motivo de consulta, enfermedades sist{\'e}micas y alertas cl{\'i}nicas antes de abrir consulta. & Alergias/alertas visibles al abrir ficha. & \texttt{MED-ODO-01} (P6); \texttt{MED-ODO-03} (P2, P6) \\
+RF-08 & El sistema debe enviar recordatorios autom{\'a}ticos de citas/controles y avisos de retraso sin exponer datos sensibles. & Recordatorio sin c{\'e}dula ni diagn{\'o}stico. & \texttt{MED-ODO-03} (P8); \texttt{EXT-PAC-01,02} (P6); \texttt{EXT-PAC-03,05} (P12) \\
+RF-09 & El sistema debe centralizar historia cl{\'i}nica y odontograma con edici{\'o}n cl{\'i}nica y auditor{\'i}a de cambios. & Edici{\'o}n guarda autor, fecha y hora. & \texttt{MED-ODO-03} (P1, P7) \\
+RF-10 & El sistema debe vincular controles (ej.\ ortodoncia) al plan de tratamiento y registrar evoluci{\'o}n, recetas e indicaciones. & Control enlazado al plan activo. & \texttt{MED-ODO-03} (P1, P8); \texttt{EXT-PAC-02} (P1); \texttt{EXT-PAC-03} (P8) \\
+RF-11 & El sistema debe registrar presupuesto, abonos parciales, cargos adicionales (ej.\ da{\~n}os de brackets), m{\'e}todo de pago (transferencia/efectivo/bono por confirmar) y saldo pendiente. & Saldo = total $+$ adicionales $-$ abonos. & \texttt{MED-ODO-02} (P5, P8); \texttt{MED-ODO-03} (P1, P9); \texttt{EXT-PAC-01}--\texttt{05} (P9) \\
+RF-12 & El sistema debe permitir consultar historial de citas, pagos y saldo propio bajo autenticaci{\'o}n. & Aislamiento entre pacientes verificado. & \texttt{EXT-PAC-03,04} (P9, P12) \\
+RF-13 & El sistema debe descontar inventario por consumo registrado en consulta. & Stock decrece seg{\'u}n consumo. & \texttt{MED-ODO-03} (P1, P10) \\
+RF-14 & El sistema debe alertar por caducidad pr{\'o}xima y stock m{\'i}nimo para reposici{\'o}n. & Alerta emitida al cruzar umbral. & \texttt{MED-ODO-03} (P10) \\
+RF-15 & El sistema debe aplicar control de acceso basado en roles (RBAC) y m{\'i}nimo privilegio. & Acceso no autorizado bloqueado y auditado. & \texttt{MED-ODO-03} (P1, P6, P11); \texttt{EXT-PAC-01}--\texttt{05} (P11) \\
+RF-16 & El sistema debe mostrar reglas visibles de cancelaci{\'o}n y reprogramaci{\'o}n al confirmar. & Pol{\'i}tica visible en comprobante. & \texttt{MED-ODO-03} (P4) \\
+RF-17 & El sistema debe generar reportes operativos de agenda, inasistencias, saldos e inventario. & Reporte cuadra con registros del periodo. & \texttt{MED-ODO-03} (P9, P11) \\
+RF-18 & El sistema debe identificar y filtrar citas pendientes de confirmaci{\'o}n para seguimiento por recepci{\'o}n o asistente. & Listado de citas no confirmadas visible. & \texttt{MED-ODO-02} (P9); \texttt{EXT-PAC-01} (P4) \\
+\bottomrule
+\end{longtable}
