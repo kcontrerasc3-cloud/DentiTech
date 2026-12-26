@@ -223,3 +223,51 @@ RF-18 & El sistema debe identificar y filtrar citas pendientes de confirmaci{\'o
     \item \textbf{C-03 (Flexibilidad de agenda vs.\ control cl{\'i}nico):} Pacientes solicitan reubicaci{\'o}n sencilla (\texttt{EXT-PAC-01}--\texttt{05} P5); \texttt{MED-ODO-03} (P4) exige validaci{\'o}n en cambios tard{\'i}os o que alteren tratamiento. Resoluci{\'o}n: regla de dos niveles (RF-04) con pol{\'i}tica visible (RF-16).
     \item \textbf{C-04 (Avisos autom{\'a}ticos vs.\ LOPDP y conectividad):} Recordatorios y consulta de saldo (\texttt{EXT-PAC-01,03,05}) frente a privacidad (\texttt{EXT-PAC-01}--\texttt{05} P11) y red d{\'e}bil. Resoluci{\'o}n: mensajes m{\'i}nimos sin datos cl{\'i}nicos (RF-08) y acceso detallado autenticado por rol (RF-15).
 \end{itemize}
+
+\subsection{Dependencias entre requisitos}
+\begin{table}[H]
+\centering
+\caption{Dependencias entre requisitos funcionales de DentiTech.}
+\label{tab:dependencias_rf}
+\scriptsize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.4cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{RF} & \textbf{Depende de} & \textbf{Motivo} \\
+\midrule
+RF-02 & RF-01 & Sin ficha de paciente no se consolida la agenda \'unica. \\
+\addlinespace
+RF-03 & RF-02 & El bloqueo en tiempo real opera sobre solicitudes centralizadas. \\
+\addlinespace
+RF-04 & RF-02, RF-03 & Solo se reprograma o cancela una cita ya agendada y bloqueada. \\
+\addlinespace
+RF-05 & RF-02, RF-03 & La confirmaci{\'o}n escrita requiere cita registrada y cupo asignado. \\
+\addlinespace
+RF-06 & RF-02, RF-03 & Llegadas, inasistencias y urgencias act{\'u}an sobre la agenda activa. \\
+\addlinespace
+RF-07 & RF-01, RF-02 & Las alertas cl{\'i}nicas previas exigen ficha y cita vinculada. \\
+\addlinespace
+RF-08 & RF-02, RF-05, RF-10 & Recordatorios y avisos de retraso usan citas, confirmaciones y controles. \\
+\addlinespace
+RF-09 & RF-01, RF-15 & Historia cl{\'i}nica y odontograma exigen paciente y control RBAC. \\
+\addlinespace
+RF-10 & RF-01, RF-09 & Controles y evoluci{\'o}n dependen del plan y la historia cl{\'i}nica. \\
+\addlinespace
+RF-11 & RF-01, RF-10 & Presupuesto, abonos, adicionales y saldos se enlazan al paciente y plan. \\
+\addlinespace
+RF-12 & RF-01, RF-11, RF-15 & Consulta segura de citas y saldos exige autenticaci{\'o}n y RBAC. \\
+\addlinespace
+RF-13 & RF-07, RF-09 & El descuento por consumo se asocia a la atenci{\'o}n cl{\'i}nica. \\
+\addlinespace
+RF-14 & RF-13 & Alertas de caducidad y reposici{\'o}n usan el stock descontado. \\
+\addlinespace
+RF-16 & RF-04, RF-05 & Pol{\'i}ticas visibles se integran en confirmaci{\'o}n y cambios. \\
+\addlinespace
+RF-17 & RF-02, RF-06, RF-11, RF-13, RF-14 & Reportes operativos agregan agenda, asistencias, saldos e insumos. \\
+\addlinespace
+RF-18 & RF-02, RF-05 & El filtro de pendientes de confirmaci{\'o}n opera sobre la agenda \'unica. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Completitud}
+La agenda, admisi{\'o}n, historia cl{\'i}nica y experiencia del paciente cuentan con respaldo directo de tres odont{\'o}logos y cinco pacientes. Quedan pendientes de validaci{\'o}n en la siguiente iteraci{\'o}n las reglas detalladas de cierre de caja, reposici{\'o}n con proveedores, el t{\'e}rmino exacto ``bono'' en \texttt{MED-ODO-02} y el umbral horario de \texttt{RF-04}.
