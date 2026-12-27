@@ -15,7 +15,10 @@ No se cuenta aún con entrevistas de Administrador, Recepcionista, Higienista, R
 
 | ID | Archivo | Fecha | Detalle | SHA-256 |
 | :--- | :--- | :--- | :--- | :--- |
-| DOC-E1 | Pendiente | Pendiente verificar | Primer contacto de Clínica Odontológica Medicus (pendiente por falta de entrega de Contreras) | Pendiente / no aplica |
+| DOC-E1-A | `DOC-E1-A.webp` | 21/11/2026 | Identificación de Medicus en la cooperativa Jet y solicitud de entrevista. | `7577C683138BD9BA8D38B1ADFB44DEB658D1BEE41AE7452ABA06130C0A68AFA5` |
+| DOC-E1-B | `DOC-E1-B.webp` | 21/11/2026 | Respuesta del intermediario sobre una posible reunión por Zoom, sujeta a coordinación. | `76E59A06E75173306FB176519D68408AB6B6C7CC73CB394E5E6BA099EC64A18C` |
+
+**DOC-E1 · Primer contacto documentado por Kevin Contreras.** La fecha corresponde a la conversación de WhatsApp. Las huellas identifican las copias privadas en formato WebP. La segunda captura muestra una transcripción automática de la respuesta del intermediario. La reunión sigue sin fecha y la aceptación formal de la clínica está pendiente. Estas dos piezas acreditan la gestión de contacto y se excluyen del conteo de entrevistas.
 
 ## Entrevistas — Transcripciones
 
