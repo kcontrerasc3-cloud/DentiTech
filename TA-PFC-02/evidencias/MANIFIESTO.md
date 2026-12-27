@@ -7,7 +7,7 @@ Yo, Frixon Fernando Morán Pilaguano, junto con el equipo DentiTech (Contreras C
 Esta entrega (`TA-PFC-02`) documenta doce entrevistas codificadas:
 - Cuatro entrevistas conducidas por Landy Fuertes (`MED-ODO-01`, `MED-ODO-02`, `EXT-PAC-01`, `EXT-PAC-02`), registradas como parciales con ítems pendientes de recuperación en audio (archivos y hashes SHA-256 ya incorporados en este manifiesto).
 - Cuatro entrevistas conducidas por Frixon Morán (`MED-ODO-03`, `EXT-PAC-03`, `EXT-PAC-04`, `EXT-PAC-05`), completas (12 preguntas cada una). `EXT-PAC-03`, `EXT-PAC-04` y `EXT-PAC-05` cuentan con consentimiento, audio, grabación de Google Meet y transcripción; `MED-ODO-03` cuenta con consentimiento y transcripción, **sin video ni audio**.
-- Cuatro entrevistas de Kevin Contreras (`EXT-PAC-06` a `EXT-PAC-09`) del 26/12/2026. Se registran los archivos disponibles en el expediente privado. Falta confirmar su depósito institucional, el cotejo verbal de las transcripciones y la correspondencia de las hojas de consentimiento y las fotografías.
+- Cuatro entrevistas de Kevin Contreras (`EXT-PAC-06` a `EXT-PAC-09`) del 26/12/2026. Kevin confirmó el depósito institucional privado y la verificación de los audios, las transcripciones, las hojas de consentimiento y las fotografías de cada participante.
 
 No se cuenta aún con entrevistas de Administrador, Recepcionista, Higienista, Responsable de contabilidad ni Proveedor de insumos, ni con actas de observación directa en sillón.
 
@@ -65,7 +65,7 @@ No se cuenta aún con entrevistas de Administrador, Recepcionista, Higienista, R
 
 ## Entrevistas externas de Kevin Contreras · 26/12/2026
 
-Cada sesión reúne el audio, el acta y la transcripción automática. La duración se expresa en horas, minutos y segundos. Los códigos de las actas se cotejaron con el contenido de las transcripciones. El audio se asoció por nombre de archivo. Las fotografías y hojas de autorización se mantienen fuera de esta tabla hasta verificar su asignación individual.
+Cada sesión reúne el audio, el acta y la transcripción automática. La duración se expresa en horas, minutos y segundos. Los códigos de las actas se cotejaron con el contenido de las transcripciones. Kevin confirmó el cotejo del audio con el texto de cada sesión. Las fotografías y hojas de autorización se conservan en privado y no se incluyen en esta tabla.
 
 | ID | Sesión | Archivo privado | Duración | SHA-256 |
 |---|---|---|---|---|
