@@ -10,6 +10,11 @@
 - **Paralelo:** A.
 - **Docente:** Ing. Gleiston Cicerón Guerrero Ulloa, PhD.
 - **Organización estudiada:** Clínica Odontológica Medicus.
+- - **Integrantes del equipo:**
+  - Alcívar Vélez Anderson Adonis.
+  - Contreras Chávez Kevin Germán.
+  - Fuertes Calvo Landy Lorena.
+  - Morán Pilaguano Frixon Fernando.
 
 ## Descripción del proyecto
 
