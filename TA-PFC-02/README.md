@@ -13,7 +13,7 @@
 - Morán Pilaguano Frixon Fernando
 
 ## Contenido de la entrega
-Esta entrega (TA-PFC-02) documenta el análisis, priorización y modelado de requisitos para DentiTech bajo ISO/IEC/IEEE 29148:2018, MoSCoW y UML: registro de correcciones de la Entrega 1 (C-01 a C-08), registro de 12 entrevistas codificadas (MED-ODO-01 a MED-ODO-03 y EXT-PAC-01 a EXT-PAC-09), 18 requisitos funcionales candidatos (RF-01 a RF-18) y 3 requisitos no funcionales clave (RNF-01 a RNF-03), análisis de conflictos, dependencias y completitud, priorización MoSCoW (incluyendo exclusión EXC-01), 6 casos de uso UML (CU-01 a CU-06) y diagrama general, matriz de trazabilidad y manifiesto de evidencias con SHA-256, y declaración de uso de inteligencia artificial.
+Esta entrega (TA-PFC-02) documenta el análisis, priorización y modelado de requisitos para DentiTech bajo ISO/IEC/IEEE 29148:2018, MoSCoW y UML: registro de correcciones de la Entrega 1 (C-01 a C-08), registro de primer contacto por intermediario (DOC-E1, sin reunión confirmada) y de 12 entrevistas codificadas (MED-ODO-01 a MED-ODO-03 y EXT-PAC-01 a EXT-PAC-09), 18 requisitos funcionales candidatos (RF-01 a RF-18) y 3 requisitos no funcionales clave (RNF-01 a RNF-03), análisis de conflictos, dependencias y completitud, priorización MoSCoW de los 21 requisitos (propuesta pendiente de validación con Medicus) y exclusión EXC-01, 6 casos de uso UML (CU-01 a CU-06) y diagrama general, matriz de trazabilidad y manifiesto de evidencias con SHA-256, y declaración de uso de inteligencia artificial.
 
 ## Estructura de la carpeta
 ```text
@@ -63,4 +63,4 @@ Utilicé ChatGPT (OpenAI) como una herramienta de apoyo para la revisión del do
 * **Contreras Chávez Kevin Germán**
 * **Herramientas y versiones:** ChatGPT de OpenAI (Codex, GPT-6) y TurboScribe (transcripción automática, versión sin identificar).
 * **Finalidad de uso:** Apoyo en la revisión ortográfica y gramatical, organización de evidencias, preparación de formatos de entrevista y actas, cálculo de huellas SHA-256, revisión de trazabilidad y comprobación de la compilación del documento LaTeX.
-* **Verificación:** Se recalcularon las huellas sobre los archivos privados y se contrastaron los códigos de las actas con las transcripciones de TurboScribe. La integración en LaTeX y la preparación de los commits se realizaron con asistencia de Codex. Quedan pendientes la comparación íntegra de los audios con el texto y la verificación individual de las autorizaciones.
+* **Verificación:** Se recalcularon las huellas sobre los archivos privados y se contrastaron los códigos de las actas con las transcripciones de TurboScribe. La propuesta de prioridades para los tres requisitos no funcionales, la integración en LaTeX y la preparación de los commits se realizaron con asistencia de Codex. Quedan pendientes la comparación íntegra de los audios con el texto y la verificación individual de las autorizaciones.
