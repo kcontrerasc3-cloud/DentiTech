@@ -1,5 +1,9 @@
 
 # DentiTech — Sistema de Gestión Integral para Clínica Odontológica
+## Entregas del repositorio
+
+- **Entrega 1 (`PFC/E1/`):** Plan de elicitación, contexto, partes interesadas e instrumentos base.
+- **Entrega 2 (`TA-PFC-02/`):** Elicitación con evidencias (SHA-256), requisitos, MoSCoW, casos de uso UML y trazabilidad — ver [`TA-PFC-02/README.md`](TA-PFC-02/README.md).
 
 Proyecto Fin de Curso (PFC) desarrollado para la asignatura **Ingeniería de Requerimientos (ISR-401)**, 4.° nivel, Paralelo A, de la **Universidad Técnica Estatal de Quevedo (UTEQ)**, correspondiente al período académico SPA 2026-2027.
 
