@@ -31,7 +31,7 @@
     \textbf{Asignatura:} Ingenier{\'i}a de Requerimientos (ISR-401) -- 4.° Nivel, Paralelo A\\
     \textbf{Docente:} Gleiston Cicer{\'o}n Guerrero Ulloa, PhD\\
     \textbf{Cierre:} 26 de diciembre de 2026, 23:59\\
-    \textbf{Equipo:} Alc{\'i}var V{\'e}lez Anderson Adonis; Contreras Ch{\'a}vez Kevin Germ{\'a}n; Fuertes Calvo Landy Lorena; Mor{\'a}n Pilaguano Frixon Fernando\\
+    \textbf{Equipo:} Contreras Ch{\'a}vez Kevin Germ{\'a}n; Fuertes Calvo Landy Lorena; Mor{\'a}n Pilaguano Frixon Fernando\\
     \textbf{Repositorio:} \url{https://github.com/kcontrerasc3-cloud/DentiTech}
     \end{flushleft}
 \end{titlepage}
@@ -43,21 +43,21 @@
 % 1. PROPOSITO Y ALCANCE
 % ================================================================
 \section{Objetivo y cobertura del presente env{\'i}o}
-Esta entrega convierte el plan de elicitaci{\'o}n de \texttt{TA-PFC-E1} en requisitos analizados, priorizados y modelados con casos de uso para \textbf{DentiTech} en la Cl{\'i}nica Odontol{\'o}gica Medicus (Cooperativa Jet, Quevedo, Los R{\'i}os). Se aplica ISO/IEC/IEEE 29148:2018 \cite{iso29148}, priorizaci{\'o}n MoSCoW y modelado UML \cite{pohl2025}.
+Esta entrega convierte el plan de elicitaci{\'o}n de \texttt{TA-PFC-E1} en requisitos analizados, priorizados y modelados con casos de uso para \textbf{DentiTech} en la Cl{\'i}nica Odontol{\'o}gica Medicus (Cooperativa Jet, Quevedo, Los R{\'i}os). Se aplica ISO/IEC/IEEE 29148:2018 \cite{iso29148}, priorizaci{\'o}n MoSCoW y modelado UML \cite{pohl2025,ireb2026,wiegers2013,wiegers2023}.
 
 \subsection{Qu{\'e} se hizo y elementos usados}
 \begin{itemize}[leftmargin=*]
     \item Se cerraron las correcciones de \texttt{TA-PFC-E1} y se document{\'o} lo pendiente (Secci{\'o}n~2).
-    \item Se registr{\'o} la ejecuci{\'o}n de cinco entrevistas codificadas (\texttt{MED-ODO-04} y \texttt{EXT-PAC-16} a \texttt{EXT-PAC-19}) y su trazabilidad a \texttt{evidencias/} (Secci{\'o}n~3).
+    \item Se registr{\'o} la ejecuci{\'o}n de ocho entrevistas codificadas (\texttt{MED-ODO-01} a \texttt{MED-ODO-03} y \texttt{EXT-PAC-01} a \texttt{EXT-PAC-05}) y su trazabilidad a \texttt{evidencias/MANIFIESTO.md} y \texttt{evidencias/TRAZABILIDAD.md} (Secci{\'o}n~3).
     \item Se formularon 18 requisitos funcionales candidatos verificables y 3 RNF clave (Secci{\'o}n~4).
     \item Se analizaron conflictos, dependencias y completitud (Secci{\'o}n~5), priorizaci{\'o}n MoSCoW (Secci{\'o}n~6), casos de uso UML (Secci{\'o}n~7), trazabilidad (Secci{\'o}n~8) y declaraci{\'o}n de IA (Secci{\'o}n~9).
 \end{itemize}
 
 \subsection{L{\'i}mites que declaramos}
-La evidencia de campo disponible corresponde a tres odont{\'o}logos (\texttt{MED-ODO-01} a \texttt{MED-ODO-03}) y cinco pacientes (\texttt{EXT-PAC-01} a \texttt{EXT-PAC-05}). Varias entrevistas de \texttt{MED-ODO-01}, \texttt{MED-ODO-02}, \texttt{EXT-PAC-01} y \texttt{EXT-PAC-02} presentan respuestas parciales o pendientes de recuperaci{\'o}n en audio. No se ejecutaron a{\'u}n las entrevistas de Administrador, Recepcionista, Higienista, Responsable de contabilidad ni Proveedor de insumos, ni la observaci{\'o}n directa del turno. Se mantienen excluidas la facturaci{\'o}n tributaria/SRI, la integraci{\'o}n con rayos X intraorales y las pasarelas bancarias externas.
+La evidencia de campo disponible corresponde a tres odont{\'o}logos (\texttt{MED-ODO-01} a \texttt{MED-ODO-03}) y cinco pacientes (\texttt{EXT-PAC-01} a \texttt{EXT-PAC-05}). Las entrevistas de \texttt{MED-ODO-01}, \texttt{MED-ODO-02}, \texttt{EXT-PAC-01} y \texttt{EXT-PAC-02} presentan respuestas parciales o pendientes de recuperaci{\'o}n en audio; \texttt{MED-ODO-03} es completa (12 preguntas) pero no cuenta con audio ni video en custodia. No se ejecutaron a{\'u}n las entrevistas de Administrador, Recepcionista, Higienista, Responsable de contabilidad ni Proveedor de insumos, ni la observaci{\'o}n directa del turno, ni la carta de aceptaci{\'o}n formal (\texttt{DOC-E1}). Se mantienen excluidas la facturaci{\'o}n tributaria/SRI, la integraci{\'o}n con rayos X intraorales y las pasarelas bancarias externas.
 
 \subsection{Protecci{\'o}n y uso de la informaci{\'o}n}
-Se trabaja exclusivamente con c{\'o}digos de rol y participante; no se publican nombres, c{\'e}dulas, tel{\'e}fonos, firmas, audios ni transcripciones en el repositorio p{\'u}blico, conforme a la LOPDP \cite{lopdp2021} y al C{\'o}digo de {\'E}tica de la ACM \cite{acm2018}.
+Se trabaja exclusivamente con c{\'o}digos de rol y participante; los originales permanecen en \texttt{DentiTech\_Evidencias\_PFC-02} (\textbf{Restringido}, \texttt{@uteq.edu.ec}) y no se publican nombres, c{\'e}dulas, tel{\'e}fonos, firmas, audios ni transcripciones en el repositorio p{\'u}blico, conforme a la LOPDP \cite{lopdp2021,reglamento_lopdp2023} y al C{\'o}digo de {\'E}tica de la ACM \cite{acm2018}.
 
 % ================================================================
 % 2. CORRECCIONES APLICADAS A LA ENTREGA 1
@@ -72,38 +72,26 @@ C-07 y el ajuste complementario C-08 corresponden a Fuertes Calvo Landy Lorena.
 \caption{Registro de correcciones de la entrega 1.}
 \label{tab:correcciones_e1}
 \scriptsize
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.9cm} >{\raggedright\arraybackslash}p{4.0cm} >{\raggedright\arraybackslash}p{4.4cm} >{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}p{1.6cm}}
-\toprule
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.9cm}|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}p{2.3cm}|>{\raggedright\arraybackslash}p{1.6cm}|}
+\hline
 \textbf{ID} & \textbf{Hallazgo} & \textbf{Correcci{\'o}n aplicada} & \textbf{Respaldo} & \textbf{Estado} \\
-\midrule
+\hline
 C-01 & SGA sin fecha l{\'i}mite y con \guillemotleft PARALELO "B"\guillemotright{} frente a Paralelo A en README. & Se fij{\'o} Paralelo A en portada; queda emitir el PDF de 1 p{\'a}gina del SGA con fecha y URL. & Ficha E1; SGA E2 & Cerrada \\
-\addlinespace
+\hline
 C-02 & Errores de compilaci{\'o}n y desajuste entre ZIP y repositorio; falta de \texttt{main.pdf}. & Se corrigieron errores LaTeX y se estandariz{\'o} el PDF compilado como \texttt{main.pdf}. & Repositorio E1 87cb987 & Cerrada \\
-\addlinespace
+\hline
 C-03 & Perspectivas fuera del s{\'i}labo y hallazgos sin fuente. & Reestructuraci{\'o}n de Secci{\'o}n~2 (2.1--2.4.2) a las 8 perspectivas y datos pendientes expl{\'i}citos y partes interesadas. & \texttt{Proyecto corregido E1.txt b3dfa1d y 9bd7ebb} & Cerrada \\
-\addlinespace
-C-04 & Instrumentos solo en PDF sin fuente editable. & Se agregaron \texttt{.tex} y \texttt{.pdf} para pacientes, odont{\'o}logos y consentimiento. & Instrumentos b8eef2f| c7dfed8 |y | 3a3bd69 |  & Cerrada \\
-\addlinespace
+\hline
+C-04 & Instrumentos solo en PDF sin fuente editable. & Se agregaron \texttt{.tex} y \texttt{.pdf} para pacientes, odont{\'o}logos y consentimiento. & Instrumentos b8eef2f, c7dfed8 y 3a3bd69 & Cerrada \\
+\hline
 C-05 & Mensajes de commit autom{\'a}ticos y entrega concentrada. & Commits descriptivos y escalonados exigidos en E2; historial de E1 sin reescribir. & Git \texttt{TA-PFC-02} & Cerrada \\
-\addlinespace
-C-06 & Falta de evidencia de campo, carta y primer contacto. & Entrevistas \texttt{MED-ODO-04} y \texttt{EXT-PAC-16}--\texttt{19} en \texttt{evidencias/}; roles restantes pendientes. & \texttt{evidencias/} y Sec.~3 & Cerrada \\
-\addlinespace
-C-07 & Inconsistencias entre los diagramas y las partes interesadas.
-& Se aline{\'o} la matriz poder-inter{\'e}s y los flujos del diagrama de contexto con los ocho roles definidos, manteniendo las validaciones pendientes.
-& \texttt{modelos/} y \texttt{figuras/}; commits 00ae070 y 0f699b7
-& Cerrada \\
-\addlinespace
-C-08 & Ajuste complementario de la caracterización,
-problemas identificados, visión, objetivos de
-negocio y alcance funcional de E1.
-& Se actualizaron los procesos, roles, perspectivas
-del contexto, indicadores y funcionalidades.
-Se diferenciaron los hallazgos respaldados de los
-datos pendientes de validación.
-& E1, revisión \texttt{9b26753};
-MED-ODO-02 (P6).
-& Parcial \\
-\bottomrule
+\hline
+C-06 & Falta de evidencia de campo, carta y primer contacto. & Entrevistas \texttt{MED-ODO-03} y \texttt{EXT-PAC-03}--\texttt{05} custodiadas con SHA-256 en \texttt{evidencias/MANIFIESTO.md}; \texttt{DOC-E1} y roles restantes pendientes. & \texttt{evidencias/} y Sec.~3 & Cerrada \\
+\hline
+C-07 & Inconsistencias entre los diagramas y las partes interesadas. & Se aline{\'o} la matriz poder-inter{\'e}s y los flujos del diagrama de contexto con los ocho roles definidos, manteniendo las validaciones pendientes. & \texttt{modelos/} y \texttt{figuras/}; commits 00ae070 y 0f699b7 & Cerrada \\
+\hline
+C-08 & Ajuste complementario de los problemas identificados y objetivos de negocio OB-01, OB-02 y OB-03. & Se precisaron los problemas, indicadores y m{\'e}todos de medici{\'o}n. Los valores de l{\'i}nea base quedan pendientes de comprobaci{\'o}n. & Entrega 1; MED-ODO-02 (P6). & Parcial \\
+\hline
 \end{tabularx}
 \end{table}
 
@@ -117,32 +105,32 @@ MED-ODO-02 (P6).
 \caption{Plan de elicitaci{\'o}n de la entrega 1 frente a lo ejecutado.}
 \label{tab:estado_sesiones}
 \scriptsize
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}p{2.7cm} >{\raggedright\arraybackslash}p{2.1cm} >{\raggedright\arraybackslash}p{1.6cm} >{\raggedright\arraybackslash}p{1.4cm} >{\raggedright\arraybackslash}X}
-\toprule
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.8cm}|>{\raggedright\arraybackslash}p{2.7cm}|>{\raggedright\arraybackslash}p{2.1cm}|>{\raggedright\arraybackslash}p{1.6cm}|>{\raggedright\arraybackslash}p{1.4cm}|>{\raggedright\arraybackslash}X|}
+\hline
 \textbf{Sesi{\'o}n} & \textbf{Participante} & \textbf{T{\'e}cnica} & \textbf{Entrevist.} & \textbf{Fecha} & \textbf{Estado y evidencia} \\
-\midrule
-ENT-ODO-01 & Odont{\'o}logo (\texttt{MED-ODO-01}) & Entrevista (12 preg.) & Landy & \texttt{[fecha]} & Parcial (P1, P2, P4, P6). Completar audio/acta/consent. \\
-\addlinespace
-ENT-ODO-02 & Odont{\'o}loga (\texttt{MED-ODO-02}) & Entrevista (9 {\'i}tems) & Landy & \texttt{[fecha]} & Parcial (t{\'e}rmino ``bono'' por confirmar en audio). \\
-\addlinespace
-ENT-ODO-03 & Odont{\'o}logo (\texttt{MED-ODO-03}) & Entrevista (12 preg.) & Frixon & \texttt{[fecha]} & Completa. Audio, grabaci{\'o}n de Teams, transcripci{\'o}n y consentimiento informado. \\
-\addlinespace
-ENT-PAC-01 & Paciente (\texttt{EXT-PAC-01}) & Entrevista (12 preg.) & Landy & \texttt{[fecha]} & Parcial (P1, P7, P8 pendientes). \\
-\addlinespace
-ENT-PAC-02 & Paciente (\texttt{EXT-PAC-02}) & Entrevista (12 preg.) & Landy & \texttt{[fecha]} & Parcial (P4, P7, P8 pendientes). \\
-\addlinespace
-ENT-PAC-03 & Paciente (\texttt{EXT-PAC-03}) & Entrevista (12 preg.) & Frixon & \texttt{[fecha]} & Completa. Audio, grabaci{\'o}n de Teams, transcripci{\'o}n y consentimiento informado. \\
-\addlinespace
-ENT-PAC-04 & Paciente (\texttt{EXT-PAC-04}) & Entrevista (12 preg.) & Frixon & \texttt{[fecha]} & Completa. Audio, grabaci{\'o}n de Teams, transcripci{\'o}n y consentimiento informado. \\
-\addlinespace
-ENT-PAC-05 & Paciente (\texttt{EXT-PAC-05}) & Entrevista (12 preg.) & Frixon & \texttt{[fecha]} & Completa. Audio, grabaci{\'o}n de Teams, transcripci{\'o}n y consentimiento informado. \\
-\addlinespace
-S1 & Admin.\ y Recepci{\'o}n & Entrevista / cuestionario & Equipo & \texttt{[fecha]} & No ejecutada. Pendiente \texttt{OB-01}--\texttt{OB-03}. \\
-\addlinespace
-S2 & Odont.\ e Higienista / Asist. & Observaci{\'o}n / entrevista & Equipo & \texttt{[fecha]} & No ejecutada. Observaci{\'o}n de sill{\'o}n pendiente. \\
-\addlinespace
-S3 & Contabilidad y Proveedor & Entrevista / documental & Equipo & \texttt{[fecha]} & No ejecutada. Validaci{\'o}n de caja y reposici{\'o}n pendiente. \\
-\bottomrule
+\hline
+ENT-ODO-01 & Odont{\'o}logo (\texttt{MED-ODO-01}) & Entrevista (12 preg.) & Landy & 24/12/2026 & Parcial (P1, P2, P4, P6). Completar audio/acta/consent. \\
+\hline
+ENT-ODO-02 & Odont{\'o}loga (\texttt{MED-ODO-02}) & Entrevista (9 {\'i}tems) & Landy & 17/12/2026 & Parcial (t{\'e}rmino ``bono'' por confirmar en audio). \\
+\hline
+ENT-ODO-03 & Odont{\'o}logo (\texttt{MED-ODO-03}) & Entrevista (12 preg.) & Frixon & \texttt{20/12/2026} & Parcial. Transcripci{\'o}n y consentimiento informado; sin audio ni video en custodia. \\
+\hline
+ENT-PAC-01 & Paciente (\texttt{EXT-PAC-01}) & Entrevista (12 preg.) & Landy & 17/12/2026 & Parcial (P1, P7, P8 pendientes). \\
+\hline
+ENT-PAC-02 & Paciente (\texttt{EXT-PAC-02}) & Entrevista (12 preg.) & Landy & 17/12/2026 & Parcial (P4, P7, P8 pendientes). \\
+\hline
+ENT-PAC-03 & Paciente (\texttt{EXT-PAC-03}) & Entrevista (12 preg.) & Frixon & \texttt{20/12/2026} & Completa. Audio, grabaci{\'o}n de Google Meet, transcripci{\'o}n y consentimiento informado. \\
+\hline
+ENT-PAC-04 & Paciente (\texttt{EXT-PAC-04}) & Entrevista (12 preg.) & Frixon & \texttt{21/12/2026} & Completa. Audio, grabaci{\'o}n de Google Meet, transcripci{\'o}n y consentimiento informado. \\
+\hline
+ENT-PAC-05 & Paciente (\texttt{EXT-PAC-05}) & Entrevista (12 preg.) & Frixon & \texttt{23/12/2026} & Completa. Audio, grabaci{\'o}n de Google Meet, transcripci{\'o}n y consentimiento informado. \\
+\hline
+S1 & Admin.\ y Recepci{\'o}n & Entrevista / cuestionario & Equipo & Pendiente & No ejecutada. Pendiente \texttt{OB-01}--\texttt{OB-03}. \\
+\hline
+S2 & Odont.\ e Higienista / Asist. & Observaci{\'o}n / entrevista & Equipo & Pendiente & No ejecutada. Observaci{\'o}n de sill{\'o}n pendiente. \\
+\hline
+S3 & Contabilidad y Proveedor & Entrevista / documental & Equipo & Pendiente & No ejecutada. Validaci{\'o}n de caja y reposici{\'o}n pendiente. \\
+\hline
 \end{tabularx}
 \end{table}
 
@@ -152,30 +140,30 @@ S3 & Contabilidad y Proveedor & Entrevista / documental & Equipo & \texttt{[fech
 \caption{Evidencias por sesi{\'o}n y uso en la formulaci{\'o}n de requisitos.}
 \label{tab:evidencias_sesiones}
 \scriptsize
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.0cm} >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}X}
-\toprule
-\textbf{C{\'o}digo} & \textbf{Evidencia} & \textbf{Piezas / SHA-256} & \textbf{Uso en esta entrega} \\
-\midrule
-MED-ODO-01 & Entrevista + consent. & \texttt{[archivo / hash]} & RF-01, RF-02, RF-04, RF-07 \\
-\addlinespace
-MED-ODO-02 & Entrevista + consent. & \texttt{[archivo / hash]} & RF-01, RF-02, RF-03, RF-04, RF-11, RF-18 \\
-\addlinespace
-MED-ODO-03 & Entrevista + consent. & \texttt{[archivo / hash]} & RF-01 a RF-17, RNF-01 \\
-\addlinespace
-EXT-PAC-01 & Entrevista + consent. & \texttt{[archivo / hash]} & RF-02, RF-04, RF-05, RF-08, RF-11, RF-15, RF-18 \\
-\addlinespace
-EXT-PAC-02 & Entrevista + consent. & \texttt{[archivo / hash]} & RF-02, RF-04, RF-08, RF-10, RF-11, RF-15, EXC-01 \\
-\addlinespace
-EXT-PAC-03 & Entrevista + consent. & \texttt{[archivo / hash]} & RF-02, RF-03, RF-04, RF-05, RF-06, RF-08, RF-10, RF-11, RF-12, RF-15, RNF-01, RNF-02 \\
-\addlinespace
-EXT-PAC-04 & Entrevista + consent. & \texttt{[archivo / hash]} & RF-02, RF-03, RF-04, RF-05, RF-06, RF-11, RF-12, RF-15, RNF-02, RNF-03 \\
-\addlinespace
-EXT-PAC-05 & Entrevista + consent. & \texttt{[archivo / hash]} & RF-02, RF-04, RF-05, RF-06, RF-08, RF-11, RF-15, RNF-01, RNF-02 \\
-\addlinespace
-DOC-E1 & Carta / primer contacto & \texttt{[archivo / no aplica]} & Autorizaci{\'o}n institucional y contexto E1 \\
-\addlinespace
-INS-01/02 & Guiones \texttt{.tex}+\texttt{.pdf} & \texttt{[rutas / hash]} & Instrumentos aplicados en las 8 entrevistas \\
-\bottomrule
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.0cm}|>{\raggedright\arraybackslash}p{3.0cm}|>{\raggedright\arraybackslash}p{3.1cm}|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{C{\'o}digo} & \textbf{Evidencia} & \textbf{Piezas en el manifiesto} & \textbf{Uso en esta entrega} \\
+\hline
+MED-ODO-01 & Entrevista parcial y consent. & EV-01, EV-17 (pendientes) & Fuente parcial de RF-01, RF-02, RF-04, RF-07 \\
+\hline
+MED-ODO-02 & Entrevista parcial y consent. & EV-02, EV-18 (pendientes) & Fuente parcial de RF-01 a RF-04, RF-11, RF-18 \\
+\hline
+MED-ODO-03 & Transcripci{\'o}n y consent. (sin audio/video) & EV-03, EV-19 & Fuente de RF-01 a RF-17 y RNF-01 \\
+\hline
+EXT-PAC-01 & Entrevista parcial y consent. & EV-04, EV-20 (pendientes) & Fuente parcial de RF-02, RF-04, RF-05, RF-08, RF-11, RF-15, RF-18 \\
+\hline
+EXT-PAC-02 & Entrevista parcial y consent. & EV-05, EV-21 (pendientes) & Fuente parcial de RF-02, RF-04, RF-08, RF-10, RF-11, RF-15 y EXC-01 \\
+\hline
+EXT-PAC-03 & Transcripci{\'o}n, video, audio y consent. & EV-06, EV-10, EV-14, EV-22 & Fuente de RF-02 a RF-06, RF-08, RF-10 a RF-12, RF-15, RNF-01 y RNF-02 \\
+\hline
+EXT-PAC-04 & Transcripci{\'o}n, video, audio y consent. & EV-07, EV-11, EV-15, EV-23 & Fuente de RF-02 a RF-06, RF-11, RF-12, RF-15, RNF-02 y RNF-03 \\
+\hline
+EXT-PAC-05 & Transcripci{\'o}n, video, audio y consent. & EV-08, EV-12, EV-16, EV-24 & Fuente de RF-02, RF-04 a RF-06, RF-08, RF-11, RF-15, RNF-01 y RNF-02 \\
+\hline
+Documento & Carta de aceptaci{\'o}n / primer contacto & DOC-E1 (pendiente) & Pendiente por falta de entrega de Contreras; habilita el estudio \\
+\hline
+Instrumento & Guiones editables odont{\'o}logos y pacientes & INS-01, INS-02 & Instrumentos aplicados en las ocho entrevistas \\
+\hline
 \end{tabularx}
 \end{table}
 
@@ -186,34 +174,33 @@ Se cuenta con ocho entrevistas codificadas (cuatro completas y cuatro parciales)
 % 4. REQUISITOS FUNCIONALES CANDIDATOS
 % ================================================================
 \section{Requisitos funcionales}
-\begin{longtable}{>{\raggedright\arraybackslash}p{1.2cm} >{\raggedright\arraybackslash}p{5.8cm} >{\raggedright\arraybackslash}p{3.5cm} >{\raggedright\arraybackslash}p{3.0cm}}
-\toprule
+\begin{longtable}{|>{\raggedright\arraybackslash}p{1.2cm}|>{\raggedright\arraybackslash}p{5.8cm}|>{\raggedright\arraybackslash}p{3.5cm}|>{\raggedright\arraybackslash}p{3.0cm}|}
+\hline
 \textbf{ID} & \textbf{Requisito} & \textbf{Criterio de verificaci{\'o}n} & \textbf{Fuente} \\
-\midrule
+\hline
 \endfirsthead
-\toprule
+\hline
 \textbf{ID} & \textbf{Requisito} & \textbf{Criterio de verificaci{\'o}n} & \textbf{Fuente} \\
-\midrule
+\hline
 \endhead
-RF-01 & El sistema debe registrar pacientes nuevos (filiaci{\'o}n, alergias, enfermedades sist{\'e}micas como hipertensi{\'o}n/diabetes, antecedentes y consentimiento) evitando fichas duplicadas. & Alta duplicada rechazada; ficha persistida. & \texttt{MED-ODO-01} (P6); \texttt{MED-ODO-02} (P2, P4); \texttt{MED-ODO-03} (P6, P12) \\
-RF-02 & El sistema debe centralizar citas solicitadas por chat/WhatsApp, tel{\'e}fono, directo o presencial en una agenda \'unica con cronograma de especialistas itinerantes. & Cita de cualquier canal visible en agenda. & \texttt{MED-ODO-01} (P2); \texttt{MED-ODO-02} (P3); \texttt{MED-ODO-03} (P2); \texttt{EXT-PAC-01}--\texttt{05} (P2, P3) \\
-RF-03 & El sistema debe verificar disponibilidad en tiempo real y bloquear el cupo para impedir cruces. & Doble reserva simult{\'a}nea bloqueada. & \texttt{MED-ODO-02} (P6); \texttt{MED-ODO-03} (P3, P12); \texttt{EXT-PAC-03,04} (P3) \\
-RF-04 & El sistema debe gestionar reprogramaciones y cancelaciones: tempranas en recepci{\'o}n/coordinaci{\'o}n; tard{\'i}as con validaci{\'o}n cl{\'i}nica y motivo registrado. & Cambio tard{\'i}o sin motivo rechazado. & \texttt{MED-ODO-01} (P4); \texttt{MED-ODO-02} (P7); \texttt{MED-ODO-03} (P4); \texttt{EXT-PAC-01}--\texttt{05} (P5) \\
-RF-05 & El sistema debe emitir confirmaci{\'o}n escrita y comprobante de cita (fecha, hora espec{\'i}fica, ubicaci{\'o}n y estado). & Comprobante emitido tras agendar/mover. & \texttt{EXT-PAC-01} (P4, P12); \texttt{EXT-PAC-03}--\texttt{05} (P4, P10, P12) \\
-RF-06 & El sistema debe registrar llegada, liberar cupos por inasistencia y permitir urgencias seg{\'u}n sill{\'o}n y bioseguridad. & Inasistencia libera cupo; urgencia auditable. & \texttt{MED-ODO-03} (P3, P5); \texttt{EXT-PAC-03}--\texttt{05} (P6--P7) \\
-RF-07 & El sistema debe mostrar motivo de consulta, enfermedades sist{\'e}micas y alertas cl{\'i}nicas antes de abrir consulta. & Alergias/alertas visibles al abrir ficha. & \texttt{MED-ODO-01} (P6); \texttt{MED-ODO-03} (P2, P6) \\
-RF-08 & El sistema debe enviar recordatorios autom{\'a}ticos de citas/controles y avisos de retraso sin exponer datos sensibles. & Recordatorio sin c{\'e}dula ni diagn{\'o}stico. & \texttt{MED-ODO-03} (P8); \texttt{EXT-PAC-01,02} (P6); \texttt{EXT-PAC-03,05} (P12) \\
-RF-09 & El sistema debe centralizar historia cl{\'i}nica y odontograma con edici{\'o}n cl{\'i}nica y auditor{\'i}a de cambios. & Edici{\'o}n guarda autor, fecha y hora. & \texttt{MED-ODO-03} (P1, P7) \\
-RF-10 & El sistema debe vincular controles (ej.\ ortodoncia) al plan de tratamiento y registrar evoluci{\'o}n, recetas e indicaciones. & Control enlazado al plan activo. & \texttt{MED-ODO-03} (P1, P8); \texttt{EXT-PAC-02} (P1); \texttt{EXT-PAC-03} (P8) \\
-RF-11 & El sistema debe registrar presupuesto, abonos parciales, cargos adicionales (ej.\ da{\~n}os de brackets), m{\'e}todo de pago (transferencia/efectivo/bono por confirmar) y saldo pendiente. & Saldo = total $+$ adicionales $-$ abonos. & \texttt{MED-ODO-02} (P5, P8); \texttt{MED-ODO-03} (P1, P9); \texttt{EXT-PAC-01}--\texttt{05} (P9) \\
-RF-12 & El sistema debe permitir consultar historial de citas, pagos y saldo propio bajo autenticaci{\'o}n. & Aislamiento entre pacientes verificado. & \texttt{EXT-PAC-03,04} (P9, P12) \\
-RF-13 & El sistema debe descontar inventario por consumo registrado en consulta. & Stock decrece seg{\'u}n consumo. & \texttt{MED-ODO-03} (P1, P10) \\
-RF-14 & El sistema debe alertar por caducidad pr{\'o}xima y stock m{\'i}nimo para reposici{\'o}n. & Alerta emitida al cruzar umbral. & \texttt{MED-ODO-03} (P10) \\
-RF-15 & El sistema debe aplicar control de acceso basado en roles (RBAC) y m{\'i}nimo privilegio. & Acceso no autorizado bloqueado y auditado. & \texttt{MED-ODO-03} (P1, P6, P11); \texttt{EXT-PAC-01}--\texttt{05} (P11) \\
-RF-16 & El sistema debe mostrar reglas visibles de cancelaci{\'o}n y reprogramaci{\'o}n al confirmar. & Pol{\'i}tica visible en comprobante. & \texttt{MED-ODO-03} (P4) \\
-RF-17 & El sistema debe generar reportes operativos de agenda, inasistencias, saldos e inventario. & Reporte cuadra con registros del periodo. & \texttt{MED-ODO-03} (P9, P11) \\
-RF-18 & El sistema debe identificar y filtrar citas pendientes de confirmaci{\'o}n para seguimiento por recepci{\'o}n o asistente. & Listado de citas no confirmadas visible. & \texttt{MED-ODO-02} (P9); \texttt{EXT-PAC-01} (P4) \\
-\bottomrule
+RF-01 & El sistema debe registrar pacientes nuevos (filiaci{\'o}n, alergias, enfermedades sist{\'e}micas como hipertensi{\'o}n/diabetes, antecedentes y consentimiento) evitando fichas duplicadas. & Alta duplicada rechazada; ficha persistida. & \texttt{MED-ODO-01} (P6); \texttt{MED-ODO-02} (P2, P4); \texttt{MED-ODO-03} (P6, P12) \\ \hline
+RF-02 & El sistema debe centralizar citas solicitadas por chat/WhatsApp, tel{\'e}fono, directo o presencial en una agenda \'unica con cronograma de especialistas itinerantes. & Cita de cualquier canal visible en agenda. & \texttt{MED-ODO-01} (P2); \texttt{MED-ODO-02} (P3); \texttt{MED-ODO-03} (P2); \texttt{EXT-PAC-01}--\texttt{05} (P2, P3) \\ \hline
+RF-03 & El sistema debe verificar disponibilidad en tiempo real y bloquear el cupo para impedir cruces. & Doble reserva simult{\'a}nea bloqueada. & \texttt{MED-ODO-02} (P6); \texttt{MED-ODO-03} (P3, P12); \texttt{EXT-PAC-03,04} (P3) \\ \hline
+RF-04 & El sistema debe gestionar reprogramaciones y cancelaciones: tempranas en recepci{\'o}n/coordinaci{\'o}n; tard{\'i}as con validaci{\'o}n cl{\'i}nica y motivo registrado. & Cambio tard{\'i}o sin motivo rechazado. & \texttt{MED-ODO-01} (P4); \texttt{MED-ODO-02} (P7); \texttt{MED-ODO-03} (P4); \texttt{EXT-PAC-01}--\texttt{05} (P5) \\ \hline
+RF-05 & El sistema debe emitir confirmaci{\'o}n escrita y comprobante de cita (fecha, hora espec{\'i}fica, ubicaci{\'o}n y estado). & Comprobante emitido tras agendar/mover. & \texttt{EXT-PAC-01} (P4, P12); \texttt{EXT-PAC-03}--\texttt{05} (P4, P10, P12) \\ \hline
+RF-06 & El sistema debe registrar llegada, liberar cupos por inasistencia y permitir urgencias seg{\'u}n sill{\'o}n y bioseguridad. & Inasistencia libera cupo; urgencia auditable. & \texttt{MED-ODO-03} (P3, P5); \texttt{EXT-PAC-03}--\texttt{05} (P6--P7) \\ \hline
+RF-07 & El sistema debe mostrar motivo de consulta, enfermedades sist{\'e}micas y alertas cl{\'i}nicas antes de abrir consulta. & Alergias/alertas visibles al abrir ficha. & \texttt{MED-ODO-01} (P6); \texttt{MED-ODO-03} (P2, P6) \\ \hline
+RF-08 & El sistema debe enviar recordatorios autom{\'a}ticos de citas/controles y avisos de retraso sin exponer datos sensibles. & Recordatorio sin c{\'e}dula ni diagn{\'o}stico. & \texttt{MED-ODO-03} (P8); \texttt{EXT-PAC-01,02} (P6); \texttt{EXT-PAC-03,05} (P12) \\ \hline
+RF-09 & El sistema debe centralizar historia cl{\'i}nica y odontograma con edici{\'o}n cl{\'i}nica y auditor{\'i}a de cambios. & Edici{\'o}n guarda autor, fecha y hora. & \texttt{MED-ODO-03} (P1, P7) \\ \hline
+RF-10 & El sistema debe vincular controles (ej.\ ortodoncia) al plan de tratamiento y registrar evoluci{\'o}n, recetas e indicaciones. & Control enlazado al plan activo. & \texttt{MED-ODO-03} (P1, P8); \texttt{EXT-PAC-02} (P1); \texttt{EXT-PAC-03} (P8) \\ \hline
+RF-11 & El sistema debe registrar presupuesto, abonos parciales, cargos adicionales (ej.\ da{\~n}os de brackets), m{\'e}todo de pago (transferencia/efectivo/bono por confirmar) y saldo pendiente. & Saldo = total $+$ adicionales $-$ abonos. & \texttt{MED-ODO-02} (P5, P8); \texttt{MED-ODO-03} (P1, P9); \texttt{EXT-PAC-01}--\texttt{05} (P9) \\ \hline
+RF-12 & El sistema debe permitir consultar historial de citas, pagos y saldo propio bajo autenticaci{\'o}n. & Aislamiento entre pacientes verificado. & \texttt{EXT-PAC-03,04} (P9, P12) \\ \hline
+RF-13 & El sistema debe descontar inventario por consumo registrado en consulta. & Stock decrece seg{\'u}n consumo. & \texttt{MED-ODO-03} (P1, P10) \\ \hline
+RF-14 & El sistema debe alertar por caducidad pr{\'o}xima y stock m{\'i}nimo para reposici{\'o}n. & Alerta emitida al cruzar umbral. & \texttt{MED-ODO-03} (P10) \\ \hline
+RF-15 & El sistema debe aplicar control de acceso basado en roles (RBAC) y m{\'i}nimo privilegio. & Acceso no autorizado bloqueado y auditado. & \texttt{MED-ODO-03} (P1, P6, P11); \texttt{EXT-PAC-01}--\texttt{05} (P11) \\ \hline
+RF-16 & El sistema debe mostrar reglas visibles de cancelaci{\'o}n y reprogramaci{\'o}n al confirmar. & Pol{\'i}tica visible en comprobante. & \texttt{MED-ODO-03} (P4) \\ \hline
+RF-17 & El sistema debe generar reportes operativos de agenda, inasistencias, saldos e inventario. & Reporte cuadra con registros del periodo. & \texttt{MED-ODO-03} (P9, P11) \\ \hline
+RF-18 & El sistema debe identificar y filtrar citas pendientes de confirmaci{\'o}n para seguimiento por recepci{\'o}n o asistente. & Listado de citas no confirmadas visible. & \texttt{MED-ODO-02} (P9); \texttt{EXT-PAC-01} (P4) \\ \hline
 \end{longtable}
 
 \subsection{Requisitos no funcionales (RNF)}
@@ -241,81 +228,80 @@ RF-18 & El sistema debe identificar y filtrar citas pendientes de confirmaci{\'o
 \caption{Dependencias entre requisitos funcionales de DentiTech.}
 \label{tab:dependencias_rf}
 \scriptsize
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.4cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}X}
-\toprule
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{1.4cm}|>{\raggedright\arraybackslash}p{3.0cm}|>{\raggedright\arraybackslash}X|}
+\hline
 \textbf{RF} & \textbf{Depende de} & \textbf{Motivo} \\
-\midrule
+\hline
 RF-02 & RF-01 & Sin ficha de paciente no se consolida la agenda \'unica. \\
-\addlinespace
+\hline
 RF-03 & RF-02 & El bloqueo en tiempo real opera sobre solicitudes centralizadas. \\
-\addlinespace
+\hline
 RF-04 & RF-02, RF-03 & Solo se reprograma o cancela una cita ya agendada y bloqueada. \\
-\addlinespace
+\hline
 RF-05 & RF-02, RF-03 & La confirmaci{\'o}n escrita requiere cita registrada y cupo asignado. \\
-\addlinespace
+\hline
 RF-06 & RF-02, RF-03 & Llegadas, inasistencias y urgencias act{\'u}an sobre la agenda activa. \\
-\addlinespace
+\hline
 RF-07 & RF-01, RF-02 & Las alertas cl{\'i}nicas previas exigen ficha y cita vinculada. \\
-\addlinespace
+\hline
 RF-08 & RF-02, RF-05, RF-10 & Recordatorios y avisos de retraso usan citas, confirmaciones y controles. \\
-\addlinespace
+\hline
 RF-09 & RF-01, RF-15 & Historia cl{\'i}nica y odontograma exigen paciente y control RBAC. \\
-\addlinespace
+\hline
 RF-10 & RF-01, RF-09 & Controles y evoluci{\'o}n dependen del plan y la historia cl{\'i}nica. \\
-\addlinespace
+\hline
 RF-11 & RF-01, RF-10 & Presupuesto, abonos, adicionales y saldos se enlazan al paciente y plan. \\
-\addlinespace
+\hline
 RF-12 & RF-01, RF-11, RF-15 & Consulta segura de citas y saldos exige autenticaci{\'o}n y RBAC. \\
-\addlinespace
+\hline
 RF-13 & RF-07, RF-09 & El descuento por consumo se asocia a la atenci{\'o}n cl{\'i}nica. \\
-\addlinespace
+\hline
 RF-14 & RF-13 & Alertas de caducidad y reposici{\'o}n usan el stock descontado. \\
-\addlinespace
+\hline
 RF-16 & RF-04, RF-05 & Pol{\'i}ticas visibles se integran en confirmaci{\'o}n y cambios. \\
-\addlinespace
+\hline
 RF-17 & RF-02, RF-06, RF-11, RF-13, RF-14 & Reportes operativos agregan agenda, asistencias, saldos e insumos. \\
-\addlinespace
+\hline
 RF-18 & RF-02, RF-05 & El filtro de pendientes de confirmaci{\'o}n opera sobre la agenda \'unica. \\
-\bottomrule
+\hline
 \end{tabularx}
 \end{table}
 
 \subsection{Completitud}
-La agenda, admisi{\'o}n, historia cl{\'i}nica y experiencia del paciente cuentan con respaldo directo de tres odont{\'o}logos y cinco pacientes. Quedan pendientes de validaci{\'o}n en la siguiente iteraci{\'o}n las reglas detalladas de cierre de caja, reposici{\'o}n con proveedores, el t{\'e}rmino exacto ``bono'' en \texttt{MED-ODO-02} y el umbral horario de \texttt{RF-04}.
+La agenda, admisi{\'o}n, historia cl{\'i}nica y experiencia del paciente cuentan con respaldo directo de tres odont{\'o}logos y cinco pacientes. Quedan pendientes de validaci{\'o}n en la siguiente iteraci{\'o}n las reglas detalladas de cierre de caja, reposici{\'o}n con proveedores, el t{\'e}rmino exacto ``bono'' en \texttt{MED-ODO-02} y el umbral horario de \texttt{RF-04} \cite{pmbok2021,iso31000}.
 
 % ================================================================
 % 6. PRIORIZACION MOSCOW
 % ================================================================
 \section{Priorizaci{\'o}n MoSCoW}
-\begin{longtable}{>{\raggedright\arraybackslash}p{1.2cm} >{\raggedright\arraybackslash}p{2.1cm} >{\raggedright\arraybackslash}p{1.4cm} >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}p{6.8cm}}
-\toprule
+\begin{longtable}{|>{\raggedright\arraybackslash}p{1.2cm}|>{\raggedright\arraybackslash}p{2.1cm}|>{\raggedright\arraybackslash}p{1.4cm}|>{\raggedright\arraybackslash}p{1.5cm}|>{\raggedright\arraybackslash}p{6.8cm}|}
+\hline
 \textbf{ID} & \textbf{Prioridad} & \textbf{Valor} & \textbf{Riesgo} & \textbf{Justificaci{\'o}n} \\
-\midrule
+\hline
 \endfirsthead
-\toprule
+\hline
 \textbf{ID} & \textbf{Prioridad} & \textbf{Valor} & \textbf{Riesgo} & \textbf{Justificaci{\'o}n} \\
-\midrule
+\hline
 \endhead
-RF-01 & Must & Alto & Alto & Base de admisi{\'o}n, alertas sist{\'e}micas y consentimiento; evita duplicados. \\
-RF-02 & Must & Alto & Alto & Centraliza canales y cronogramas itinerantes en agenda \'unica. \\
-RF-03 & Must & Alto & Alto & Bloqueo en tiempo real contra dobles reservas. \\
-RF-04 & Must & Alto & Alto & Regla de dos niveles y validaci{\'o}n en cambios tard{\'i}os. \\
-RF-05 & Must & Alto & Medio & Respaldo escrito de confirmaci{\'o}n para el paciente. \\
-RF-07 & Must & Alto & Alto & Alertas cl{\'i}nicas previas para seguridad del paciente. \\
-RF-09 & Must & Alto & Alto & Historia cl{\'i}nica y odontograma centralizados con auditor{\'i}a. \\
-RF-11 & Must & Alto & Alto & Control de presupuestos, abonos, adicionales y saldos. \\
-RF-15 & Must & Alto & Alto & Control RBAC y protecci{\'o}n de datos bajo LOPDP. \\
-RF-06 & Should & Alto & Medio & Llegadas, inasistencias y urgencias; apoyable en recepci{\'o}n. \\
-RF-08 & Should & Alto & Medio & Recordatorios y avisos de retraso sin exponer datos. \\
-RF-10 & Should & Alto & Medio & Vincula controles (ortodoncia) al plan de tratamiento. \\
-RF-12 & Should & Medio & Medio & Consulta segura de historial y saldo propio. \\
-RF-13 & Should & Medio & Medio & Descuento de insumos por consumo registrado. \\
-RF-16 & Should & Medio & Bajo & Pol{\'i}tica visible de cancelaci{\'o}n y reprogramaci{\'o}n. \\
-RF-18 & Should & Alto & Medio & Filtro de citas pendientes de confirmaci{\'o}n (\texttt{MED-ODO-02}). \\
-RF-14 & Could & Medio & Bajo & Alertas preventivas de caducidad y reposici{\'o}n. \\
-RF-17 & Could & Medio & Bajo & Reportes operativos agregados posteriores al n{\'u}cleo. \\
-EXC-01 & Won't & Bajo & Alto & Contabilidad/SRI, rayos X y pasarelas bancarias web fuera de alcance. \\
-\bottomrule
+RF-01 & Must & Alto & Alto & Base de admisi{\'o}n, alertas sist{\'e}micas y consentimiento; evita duplicados. \\ \hline
+RF-02 & Must & Alto & Alto & Centraliza canales y cronogramas itinerantes en agenda \'unica. \\ \hline
+RF-03 & Must & Alto & Alto & Bloqueo en tiempo real contra dobles reservas. \\ \hline
+RF-04 & Must & Alto & Alto & Regla de dos niveles y validaci{\'o}n en cambios tard{\'i}os. \\ \hline
+RF-05 & Must & Alto & Medio & Respaldo escrito de confirmaci{\'o}n para el paciente. \\ \hline
+RF-07 & Must & Alto & Alto & Alertas cl{\'i}nicas previas para seguridad del paciente. \\ \hline
+RF-09 & Must & Alto & Alto & Historia cl{\'i}nica y odontograma centralizados con auditor{\'i}a. \\ \hline
+RF-11 & Must & Alto & Alto & Control de presupuestos, abonos, adicionales y saldos. \\ \hline
+RF-15 & Must & Alto & Alto & Control RBAC y protecci{\'o}n de datos bajo LOPDP. \\ \hline
+RF-06 & Should & Alto & Medio & Llegadas, inasistencias y urgencias; apoyable en recepci{\'o}n. \\ \hline
+RF-08 & Should & Alto & Medio & Recordatorios y avisos de retraso sin exponer datos. \\ \hline
+RF-10 & Should & Alto & Medio & Vincula controles (ortodoncia) al plan de tratamiento. \\ \hline
+RF-12 & Should & Medio & Medio & Consulta segura de historial y saldo propio. \\ \hline
+RF-13 & Should & Medio & Medio & Descuento de insumos por consumo registrado. \\ \hline
+RF-16 & Should & Medio & Bajo & Pol{\'i}tica visible de cancelaci{\'o}n y reprogramaci{\'o}n. \\ \hline
+RF-18 & Should & Alto & Medio & Filtro de citas pendientes de confirmaci{\'o}n (\texttt{MED-ODO-02}). \\ \hline
+RF-14 & Could & Medio & Bajo & Alertas preventivas de caducidad y reposici{\'o}n. \\ \hline
+RF-17 & Could & Medio & Bajo & Reportes operativos agregados posteriores al n{\'u}cleo. \\ \hline
+EXC-01 & Won't & Bajo & Alto & Contabilidad/SRI, rayos X y pasarelas bancarias web fuera de alcance. \\ \hline
 \end{longtable}
 % ================================================================
 % 7. CASOS DE USO
@@ -335,15 +321,18 @@ en línea, no se representan como casos de uso.
 \caption{Actores y casos de uso en los que participan.}
 \label{tab:actores_cu}
 \small
-\begin{tabularx}{\textwidth}{p{2.2cm} p{4.2cm} X}
-\toprule
+\begin{tabularx}{\textwidth}{|p{2.2cm}|p{4.2cm}|X|}
+\hline
 \textbf{Actor} & \textbf{Rol} & \textbf{Casos de uso} \\
-\midrule
+\hline
 PAC-01 & Paciente & CU-01, CU-02, CU-03, CU-04 \\
+\hline
 REC-01 & Recepción / Asistente dental & CU-01, CU-02, CU-03, CU-04 \\
+\hline
 ODO-01 & Odontólogo / Especialista & CU-02, CU-05, CU-06 \\
+\hline
 ADM-01 & Administración & CU-04, CU-06 \\
-\bottomrule
+\hline
 \end{tabularx}
 \end{table}
 
@@ -364,26 +353,26 @@ funcional del sistema DentiTech.
 \begin{table}[H]
 \centering
 \scriptsize
-\begin{tabularx}{\textwidth}{p{2.7cm} X}
-\toprule
-\multicolumn{2}{l}{\textbf{CU-01 --- Solicitar y bloquear una cita}} \\
-\midrule
+\begin{tabularx}{\textwidth}{|p{2.7cm}|X|}
+\hline
+\multicolumn{2}{|l|}{\textbf{CU-01 --- Solicitar y bloquear una cita}} \\
+\hline
 \textbf{Actores} & REC-01 (principal); PAC-01 (solicitante). \\
-\midrule
+\hline
 \textbf{Objetivo} & Centralizar la solicitud de citas multicanal,
 bloquear el cupo en tiempo real para evitar cruces y
 entregar confirmación escrita. \\
-\midrule
+\hline
 \textbf{Precondiciones} & Usuario autenticado con rol de
 recepción/asistente (RF-15); paciente registrado sin ficha
 duplicada (RF-01); agenda y cronograma de especialistas
 itinerantes cargados (RF-02). \\
-\midrule
+\hline
 \textbf{Postcondiciones} & Cupo bloqueado en agenda única;
 cita confirmada o pendiente de confirmación;
 comprobante escrito con fecha, hora y política visible
 (RF-05, RF-16). \\
-\midrule
+\hline
 \textbf{Flujo principal} &
 \begin{enumerate}[leftmargin=*,nosep]
     \item El paciente solicita una cita por WhatsApp, teléfono
@@ -394,26 +383,26 @@ comprobante escrito con fecha, hora y política visible
     \item Recepción confirma la cita y el sistema emite
     un comprobante escrito (RF-05, RF-16).
 \end{enumerate} \\
-\midrule
+\hline
 \textbf{Flujos alternativos} &
 \textbf{A1} El paciente aún no confirma el horario:
 el sistema registra la cita como pendiente (RF-18).\newline
 \textbf{A2} Conectividad inestable: el sistema conserva
 los datos mínimos y reintenta el envío (RNF-01). \\
-\midrule
+\hline
 \textbf{Excepciones} &
 \textbf{E1} Cruce simultáneo de horario: el sistema rechaza
 la reserva duplicada y muestra alternativas libres.\newline
 \textbf{E2} Paciente no registrado o posible duplicado:
 el sistema solicita validar la ficha (RF-01). \\
-\midrule
+\hline
 \textbf{Requisitos} & RF-01, RF-02, RF-03, RF-05, RF-15,
 RF-16, RF-18, RNF-01. \\
-\midrule
+\hline
 \textbf{Evidencia} & MED-ODO-01 (P2), MED-ODO-02
 (P2--P4, P6, P9), MED-ODO-03 (P2, P3, P12),
 EXT-PAC-01--05 (P2--P4, P12). \\
-\bottomrule
+\hline
 \end{tabularx}
 \caption{Especificación del caso de uso CU-01.}
 \label{tab:cu01}
@@ -425,25 +414,25 @@ EXT-PAC-01--05 (P2--P4, P12). \\
 \begin{table}[H]
 \centering
 \scriptsize
-\begin{tabularx}{\textwidth}{p{2.7cm} X}
-\toprule
-\multicolumn{2}{l}{\textbf{CU-02 --- Reprogramar o cancelar una cita}} \\
-\midrule
+\begin{tabularx}{\textwidth}{|p{2.7cm}|X|}
+\hline
+\multicolumn{2}{|l|}{\textbf{CU-02 --- Reprogramar o cancelar una cita}} \\
+\hline
 \textbf{Actores} & REC-01 (principal); PAC-01 (solicitante);
 ODO-01 (valida cambios tardíos o clínicos). \\
-\midrule
+\hline
 \textbf{Objetivo} & Reubicar o liberar un cupo de agenda
 aplicando la regla de dos niveles y conservando
 trazabilidad del motivo. \\
-\midrule
+\hline
 \textbf{Precondiciones} & Usuario autenticado (RF-15);
 existe una cita activa registrada en agenda (CU-01). \\
-\midrule
+\hline
 \textbf{Postcondiciones} & Cupo anterior liberado;
 nuevo cupo bloqueado si existe reprogramación;
 movimiento registrado con usuario, hora y motivo;
 nuevo comprobante emitido (RF-04, RF-05). \\
-\midrule
+\hline
 \textbf{Flujo principal} &
 \begin{enumerate}[leftmargin=*,nosep]
     \item El paciente solicita cambiar o cancelar su cita.
@@ -455,26 +444,26 @@ nuevo comprobante emitido (RF-04, RF-05). \\
     trazabilidad y emite un comprobante con la
     política visible (RF-04, RF-05, RF-16).
 \end{enumerate} \\
-\midrule
+\hline
 \textbf{Flujos alternativos} &
 \textbf{A1} Cambio tardío o que altera un tratamiento activo:
 se exige validación del odontólogo y registro del motivo
 (RF-04).\newline
 \textbf{A2} Inasistencia o urgencia: se libera o reasigna
 el cupo según disponibilidad y bioseguridad (RF-06). \\
-\midrule
+\hline
 \textbf{Excepciones} &
 \textbf{E1} Falta el motivo de un cambio tardío:
 el sistema impide guardar la modificación.\newline
 \textbf{E2} No existen cupos disponibles: el sistema mantiene
 la cita actual y muestra otras opciones. \\
-\midrule
+\hline
 \textbf{Requisitos} & RF-03, RF-04, RF-05, RF-06,
 RF-15, RF-16. \\
-\midrule
+\hline
 \textbf{Evidencia} & MED-ODO-01 (P4), MED-ODO-02 (P7),
 MED-ODO-03 (P4, P5), EXT-PAC-01--05 (P5--P7). \\
-\bottomrule
+\hline
 \end{tabularx}
 \caption{Especificación del caso de uso CU-02.}
 \label{tab:cu02}
@@ -485,25 +474,25 @@ MED-ODO-03 (P4, P5), EXT-PAC-01--05 (P5--P7). \\
 \begin{table}[H]
 \centering
 \scriptsize
-\begin{tabularx}{\textwidth}{p{2.7cm} X}
-\toprule
-\multicolumn{2}{l}{\textbf{CU-03 --- Enviar recordatorios y avisos de retraso}} \\
-\midrule
+\begin{tabularx}{\textwidth}{|p{2.7cm}|X|}
+\hline
+\multicolumn{2}{|l|}{\textbf{CU-03 --- Enviar recordatorios y avisos de retraso}} \\
+\hline
 \textbf{Actores} & REC-01 (dispara o supervisa);
 PAC-01 (receptor). \\
-\midrule
+\hline
 \textbf{Objetivo} & Recordar citas o controles próximos
 y notificar retrasos sin exponer datos clínicos
 ni personales sensibles. \\
-\midrule
+\hline
 \textbf{Precondiciones} & Cita confirmada o control
 vinculado a un plan activo (RF-02, RF-10);
 canal de mensajería registrado. \\
-\midrule
+\hline
 \textbf{Postcondiciones} & Recordatorio o aviso enviado
 con fecha, hora y estado mínimo; registro del envío
 guardado sin datos sensibles (RF-08, RNF-02). \\
-\midrule
+\hline
 \textbf{Flujo principal} &
 \begin{enumerate}[leftmargin=*,nosep]
     \item El sistema identifica citas o controles próximos.
@@ -512,23 +501,23 @@ guardado sin datos sensibles (RF-08, RNF-02). \\
     \item El mensaje se envía al paciente por el canal registrado.
     \item El sistema guarda el estado del envío para recepción.
 \end{enumerate} \\
-\midrule
+\hline
 \textbf{Flujos alternativos} &
 \textbf{A1} Retraso o urgencia en la atención:
 recepción activa un aviso hacia el siguiente
 turno afectado (RF-08). \\
-\midrule
+\hline
 \textbf{Excepciones} &
 \textbf{E1} Falla de red: el sistema conserva el mensaje
 en cola para reintentar el envío y alerta a recepción
 (RNF-01). \\
-\midrule
+\hline
 \textbf{Requisitos} & RF-02, RF-05, RF-08, RF-10,
 RNF-01, RNF-02. \\
-\midrule
+\hline
 \textbf{Evidencia} & MED-ODO-03 (P8),
 EXT-PAC-01,02 (P6), EXT-PAC-03,05 (P12). \\
-\bottomrule
+\hline
 \end{tabularx}
 \caption{Especificación del caso de uso CU-03.}
 \label{tab:cu03}
@@ -540,25 +529,25 @@ EXT-PAC-01,02 (P6), EXT-PAC-03,05 (P12). \\
 \begin{table}[H]
 \centering
 \scriptsize
-\begin{tabularx}{\textwidth}{p{2.7cm} X}
-\toprule
-\multicolumn{2}{l}{\textbf{CU-04 --- Presupuestos, abonos y saldos}} \\
-\midrule
+\begin{tabularx}{\textwidth}{|p{2.7cm}|X|}
+\hline
+\multicolumn{2}{|l|}{\textbf{CU-04 --- Presupuestos, abonos y saldos}} \\
+\hline
 \textbf{Actores} & REC-01 (registra); PAC-01
 (consulta saldo propio); ADM-01 (supervisa). \\
-\midrule
+\hline
 \textbf{Objetivo} & Controlar presupuestos, abonos
 parciales, adicionales y saldos pendientes, sin incluir
 contabilidad tributaria ni pasarelas bancarias externas. \\
-\midrule
+\hline
 \textbf{Precondiciones} & Usuario autenticado con rol
 autorizado (RF-15); paciente y plan de tratamiento
 registrados (RF-01, RF-10). \\
-\midrule
+\hline
 \textbf{Postcondiciones} & Pago y abono registrados
 con método y comprobante interno;
 saldo pendiente recalculado. \\
-\midrule
+\hline
 \textbf{Flujo principal} &
 \begin{enumerate}[leftmargin=*,nosep]
     \item Recepción consulta la ficha financiera del paciente.
@@ -570,24 +559,24 @@ saldo pendiente recalculado. \\
     \item El paciente autenticado consulta su historial
     de pagos y saldo propio (RF-12).
 \end{enumerate} \\
-\midrule
+\hline
 \textbf{Flujos alternativos} &
 \textbf{A1} Cargo adicional, como daño de brackets:
 se registra el rubro y se recalcula el saldo (RF-11). \\
-\midrule
+\hline
 \textbf{Excepciones} &
 \textbf{E1} Intento de consultar saldos de otro paciente:
 el sistema bloquea el acceso (RF-12, RF-15).\newline
 \textbf{E2} Abono superior al saldo pendiente:
 el sistema advierte la diferencia y solicita corregir
 el monto. \\
-\midrule
+\hline
 \textbf{Requisitos} & RF-01, RF-10, RF-11, RF-12,
 RF-15, RNF-02, RNF-03. \\
-\midrule
+\hline
 \textbf{Evidencia} & MED-ODO-02 (P5, P8),
 MED-ODO-03 (P1, P9), EXT-PAC-01--05 (P9, P11, P12). \\
-\bottomrule
+\hline
 \end{tabularx}
 \caption{Especificación del caso de uso CU-04.}
 \label{tab:cu04}
@@ -598,24 +587,24 @@ MED-ODO-03 (P1, P9), EXT-PAC-01--05 (P9, P11, P12). \\
 \begin{table}[H]
 \centering
 \scriptsize
-\begin{tabularx}{\textwidth}{p{2.7cm} X}
-\toprule
-\multicolumn{2}{l}{\textbf{CU-05 --- Historia clínica y odontograma}} \\
-\midrule
+\begin{tabularx}{\textwidth}{|p{2.7cm}|X|}
+\hline
+\multicolumn{2}{|l|}{\textbf{CU-05 --- Historia clínica y odontograma}} \\
+\hline
 \textbf{Actores} & ODO-01 (principal). \\
-\midrule
+\hline
 \textbf{Objetivo} & Centralizar la atención clínica
 con alertas previas, odontograma editable, controles
 vinculados al plan y auditoría de cambios. \\
-\midrule
+\hline
 \textbf{Precondiciones} & Usuario autenticado con rol
 de odontólogo (RF-15); paciente con ficha y cita activa
 (RF-01, CU-01). \\
-\midrule
+\hline
 \textbf{Postcondiciones} & Historia clínica y odontograma
 actualizados con registro de autor, fecha y hora;
 consumo de insumos registrado si corresponde. \\
-\midrule
+\hline
 \textbf{Flujo principal} &
 \begin{enumerate}[leftmargin=*,nosep]
     \item El odontólogo abre la ficha del paciente.
@@ -628,24 +617,24 @@ consumo de insumos registrado si corresponde. \\
     \item El sistema guarda los cambios con auditoría
     de autor, fecha y hora.
 \end{enumerate} \\
-\midrule
+\hline
 \textbf{Flujos alternativos} &
 \textbf{A1} Consumo de insumos durante la consulta:
 el personal clínico registra los materiales utilizados
 para descontar inventario (RF-13). \\
-\midrule
+\hline
 \textbf{Excepciones} &
 \textbf{E1} Usuario sin permiso clínico intenta abrir
 o editar la historia: el sistema bloquea la acción
 y registra el intento (RF-15). \\
-\midrule
+\hline
 \textbf{Requisitos} & RF-01, RF-07, RF-09, RF-10,
 RF-13, RF-15. \\
-\midrule
+\hline
 \textbf{Evidencia} & MED-ODO-01 (P6), MED-ODO-03
 (P1, P2, P6--P8, P10), EXT-PAC-02 (P1),
 EXT-PAC-03 (P8). \\
-\bottomrule
+\hline
 \end{tabularx}
 \caption{Especificación del caso de uso CU-05.}
 \label{tab:cu05}
@@ -657,25 +646,25 @@ EXT-PAC-03 (P8). \\
 \begin{table}[H]
 \centering
 \scriptsize
-\begin{tabularx}{\textwidth}{p{2.7cm} X}
-\toprule
-\multicolumn{2}{l}{\textbf{CU-06 --- Inventario y reportes operativos}} \\
-\midrule
+\begin{tabularx}{\textwidth}{|p{2.7cm}|X|}
+\hline
+\multicolumn{2}{|l|}{\textbf{CU-06 --- Inventario y reportes operativos}} \\
+\hline
 \textbf{Actores} & ODO-01 (registra consumo);
 ADM-01 (consulta alertas y reportes). \\
-\midrule
+\hline
 \textbf{Objetivo} & Descontar existencias por consumo
 en consulta, alertar sobre caducidad y niveles mínimos,
 y emitir reportes operativos consolidados. \\
-\midrule
+\hline
 \textbf{Precondiciones} & Usuario autenticado con rol
 autorizado (RF-15); catálogo de insumos con stock
 mínimo y fechas de caducidad registrados. \\
-\midrule
+\hline
 \textbf{Postcondiciones} & Existencias actualizadas,
 alertas emitidas al cruzar umbrales y reporte
 operativo generado para el periodo. \\
-\midrule
+\hline
 \textbf{Flujo principal} &
 \begin{enumerate}[leftmargin=*,nosep]
     \item El odontólogo o apoyo clínico registra
@@ -687,21 +676,21 @@ operativo generado para el periodo. \\
     \item Administración solicita el reporte operativo
     de agenda, inasistencias, saldos e inventario (RF-17).
 \end{enumerate} \\
-\midrule
+\hline
 \textbf{Flujos alternativos} &
 \textbf{A1} Consulta sin registro de insumos:
 el sistema permite cerrar la atención y marca
 el consumo como pendiente de revisión. \\
-\midrule
+\hline
 \textbf{Excepciones} &
 \textbf{E1} Descuento mayor a las existencias disponibles:
 el sistema advierte la inconsistencia y exige
 justificación para continuar. \\
-\midrule
+\hline
 \textbf{Requisitos} & RF-13, RF-14, RF-15, RF-17. \\
-\midrule
+\hline
 \textbf{Evidencia} & MED-ODO-03 (P1, P9--P11). \\
-\bottomrule
+\hline
 \end{tabularx}
 \caption{Especificación del caso de uso CU-06.}
 \label{tab:cu06}
@@ -714,34 +703,34 @@ Los seis casos de uso detallados (\texttt{CU-01} a \texttt{CU-06}) cubren los 18
 % 8. TRAZABILIDAD
 % ================================================================
 \section{Trazabilidad}
-\begin{longtable}{>{\raggedright\arraybackslash}p{1.2cm} >{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}p{1.6cm} >{\raggedright\arraybackslash}p{3.8cm}}
-\toprule
-\textbf{RF} & \textbf{Fuente} & \textbf{Caso de uso} & \textbf{MoSCoW} & \textbf{Entrevistador(a)} \\
-\midrule
-\endfirsthead
-\toprule
+\begin{longtable}{|>{\raggedright\arraybackslash}p{1.2cm}|>{\raggedright\arraybackslash}p{4.3cm}|>{\raggedright\arraybackslash}p{1.8cm}|>{\raggedright\arraybackslash}p{1.6cm}|>{\raggedright\arraybackslash}p{3.8cm}|}
+\hline
 \textbf{RF} & \textbf{Evidencia / fuente} & \textbf{Caso de uso} & \textbf{MoSCoW} & \textbf{Entrevistador(a)} \\
-\midrule
+\hline
+\endfirsthead
+\hline
+\textbf{RF} & \textbf{Evidencia / fuente} & \textbf{Caso de uso} & \textbf{MoSCoW} & \textbf{Entrevistador(a)} \\
+\hline
 \endhead
-RF-01 & \texttt{MED-ODO-01,02,03} & CU-01, CU-05 & Must & Landy, Frixon \\
-RF-02 & \texttt{MED-ODO-01,02,03}; \texttt{EXT-PAC-01}--\texttt{05} & CU-01 & Must & Landy, Frixon \\
-RF-03 & \texttt{MED-ODO-02,03}; \texttt{EXT-PAC-03,04} & CU-01 & Must & Landy, Frixon \\
-RF-04 & \texttt{MED-ODO-01,02,03}; \texttt{EXT-PAC-01}--\texttt{05} & CU-02 & Must & Landy, Frixon \\
-RF-05 & \texttt{EXT-PAC-01,03,04,05} & CU-01, CU-02 & Must & Landy, Frixon \\
-RF-06 & \texttt{MED-ODO-03}; \texttt{EXT-PAC-03,04,05} & CU-02 & Should & Frixon \\
-RF-07 & \texttt{MED-ODO-01,03} & CU-05 & Must & Landy, Frixon \\
-RF-08 & \texttt{MED-ODO-03}; \texttt{EXT-PAC-01,02,03,05} & CU-03 & Should & Landy, Frixon \\
-RF-09 & \texttt{MED-ODO-03} & CU-05 & Must & Frixon \\
-RF-10 & \texttt{MED-ODO-03}; \texttt{EXT-PAC-02,03} & CU-05 & Should & Landy, Frixon \\
-RF-11 & \texttt{MED-ODO-02,03}; \texttt{EXT-PAC-01}--\texttt{05} & CU-04 & Must & Landy, Frixon \\
-RF-12 & \texttt{EXT-PAC-03,04} & CU-04 & Should & Frixon \\
-RF-13 & \texttt{MED-ODO-03} & CU-05, CU-06 & Should & Frixon \\
-RF-14 & \texttt{MED-ODO-03} & CU-06 & Could & Frixon \\
-RF-15 & \texttt{MED-ODO-03}; \texttt{EXT-PAC-01}--\texttt{05} & Todos & Must & Landy, Frixon \\
-RF-16 & \texttt{MED-ODO-03} & CU-01, CU-02 & Should & Frixon \\
-RF-17 & \texttt{MED-ODO-03} & CU-06 & Could & Frixon \\
-RF-18 & \texttt{MED-ODO-02}; \texttt{EXT-PAC-01} & CU-01 & Should & Landy \\
-\bottomrule
+RF-01 & \texttt{MED-ODO-01,02,03} & CU-01, CU-05 & Must & Landy, Frixon \\ \hline
+RF-02 & \texttt{MED-ODO-01,02,03}; \texttt{EXT-PAC-01}--\texttt{05} & CU-01 & Must & Landy, Frixon \\ \hline
+RF-03 & \texttt{MED-ODO-02,03}; \texttt{EXT-PAC-03,04} & CU-01 & Must & Landy, Frixon \\ \hline
+RF-04 & \texttt{MED-ODO-01,02,03}; \texttt{EXT-PAC-01}--\texttt{05} & CU-02 & Must & Landy, Frixon \\ \hline
+RF-05 & \texttt{EXT-PAC-01,03,04,05} & CU-01, CU-02 & Must & Landy, Frixon \\ \hline
+RF-06 & \texttt{MED-ODO-03}; \texttt{EXT-PAC-03,04,05} & CU-02 & Should & Frixon \\ \hline
+RF-07 & \texttt{MED-ODO-01,03} & CU-05 & Must & Landy, Frixon \\ \hline
+RF-08 & \texttt{MED-ODO-03}; \texttt{EXT-PAC-01,02,03,05} & CU-03 & Should & Landy, Frixon \\ \hline
+RF-09 & \texttt{MED-ODO-03} & CU-05 & Must & Frixon \\ \hline
+RF-10 & \texttt{MED-ODO-03}; \texttt{EXT-PAC-02,03} & CU-05 & Should & Landy, Frixon \\ \hline
+RF-11 & \texttt{MED-ODO-02,03}; \texttt{EXT-PAC-01}--\texttt{05} & CU-04 & Must & Landy, Frixon \\ \hline
+RF-12 & \texttt{EXT-PAC-03,04} & CU-04 & Should & Frixon \\ \hline
+RF-13 & \texttt{MED-ODO-03} & CU-05, CU-06 & Should & Frixon \\ \hline
+RF-14 & \texttt{MED-ODO-03} & CU-06 & Could & Frixon \\ \hline
+RF-15 & \texttt{MED-ODO-03}; \texttt{EXT-PAC-01}--\texttt{05} & Todos & Must & Landy, Frixon \\ \hline
+RF-16 & \texttt{MED-ODO-03} & CU-01, CU-02 & Should & Frixon \\ \hline
+RF-17 & \texttt{MED-ODO-03} & CU-06 & Could & Frixon \\ \hline
+RF-18 & \texttt{MED-ODO-02}; \texttt{EXT-PAC-01} & CU-01 & Should & Landy \\ \hline
+EXC-01 & \texttt{MED-ODO-03} (P9) vs.\ \texttt{EXT-PAC-02} (P12) & --- (fuera de alcance) & Won't & Landy, Frixon \\ \hline
 \end{longtable}
 
 % ================================================================
