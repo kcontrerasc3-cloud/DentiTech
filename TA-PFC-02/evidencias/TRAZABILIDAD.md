@@ -1,6 +1,6 @@
 # Trazabilidad entre evidencias y requisitos — TA-PFC-02
 
-Este archivo cierra el enlace de trazabilidad del proyecto DentiTech: cada evidencia de campo queda asociada a por lo menos un requisito funcional, y cada requisito con fuente de campo queda asociado a su evidencia y caso de uso. Los originales son privados y permanecen en carpetas institucionales `@uteq.edu.ec` (`DentiTech_Evidencias_PFC-02` en **Restringido**); aquí solo constan los códigos del manifiesto (`evidencias/MANIFIESTO.md`).
+Este archivo cierra el enlace de trazabilidad del proyecto DentiTech: cada evidencia de campo queda asociada a por lo menos un requisito funcional, y cada requisito con fuente de campo queda asociado a su evidencia y caso de uso. Los originales son privados. La ubicación institucional prevista corresponde a carpetas `@uteq.edu.ec` (`DentiTech_Evidencias_PFC-02` en **Restringido**); aquí solo constan los códigos del manifiesto (`evidencias/MANIFIESTO.md`).
 
 ## 1. Evidencia → requisitos
 
@@ -8,12 +8,16 @@ Este archivo cierra el enlace de trazabilidad del proyecto DentiTech: cada evide
 | :--- | :--- | :--- | :--- | :--- |
 | `MED-ODO-01` | Odontólogo | Landy | `RF-01`, `RF-02`, `RF-04`, `RF-07` | Entrevista parcial (P1, P2, P4, P6). |
 | `MED-ODO-02` | Odontóloga | Landy | `RF-01`, `RF-02`, `RF-03`, `RF-04`, `RF-11`, `RF-18` | Entrevista parcial (9 ítems; término «bono» por confirmar en audio). |
-| `MED-ODO-03` | Odontólogo | Frixon | `RF-01` a `RF-17`, `RNF-01` | Entrevista parcial (12 preguntas); sin audio ni video en custodia solo tiene transcripción y consentimiento. |
+| `MED-ODO-03` | Odontólogo | Frixon | `RF-01` a `RF-17`, `RNF-01` | Doce preguntas documentadas. Respaldo parcial, sin audio ni video en custodia solo tiene transcripción y consentimiento. |
 | `EXT-PAC-01` | Paciente | Landy | `RF-02`, `RF-04`, `RF-05`, `RF-08`, `RF-11`, `RF-15`, `RF-18` | Entrevista parcial (P1, P7, P8 pendientes). |
 | `EXT-PAC-02` | Paciente | Landy | `RF-02`, `RF-04`, `RF-08`, `RF-10`, `RF-11`, `RF-15`, `EXC-01` | Entrevista parcial (P4, P7, P8 pendientes). |
 | `EXT-PAC-03` | Paciente | Frixon | `RF-02`, `RF-03`, `RF-04`, `RF-05`, `RF-06`, `RF-08`, `RF-10`, `RF-11`, `RF-12`, `RF-15`, `RNF-01`, `RNF-02` | Entrevista completa (12 preguntas; audio, Google Meet, transcripción y consentimiento). |
 | `EXT-PAC-04` | Paciente | Frixon | `RF-02`, `RF-03`, `RF-04`, `RF-05`, `RF-06`, `RF-11`, `RF-12`, `RF-15`, `RNF-02`, `RNF-03` | Entrevista completa (12 preguntas; audio, Google Meet, transcripción y consentimiento). |
 | `EXT-PAC-05` | Paciente | Frixon | `RF-02`, `RF-04`, `RF-05`, `RF-06`, `RF-08`, `RF-11`, `RF-15`, `RNF-01`, `RNF-02` | Entrevista completa (12 preguntas; audio, Google Meet, transcripción y consentimiento). |
+| `EXT-PAC-06` | Participante externo | Kevin | RF-02, RF-03, RF-11 | EV-29 a EV-31. P2–P3 y P9. Solicitud por WhatsApp, elección entre horarios ofrecidos y comunicación del costo total. |
+| `EXT-PAC-07` | Participante externo | Kevin | RF-02, RF-04, RF-16, RNF-03 | EV-32 a EV-34. P2, P4–P5 y P12. Reserva web con dificultades para confirmar. La experiencia de cancelación sugiere explicar las condiciones antes de confirmar. |
+| `EXT-PAC-08` | Participante externo | Kevin | RF-02, RF-03, RF-04 | EV-35 a EV-37. P2–P5. Consulta de horarios por mensajería, espera de respuesta y cambio de cita con anticipación. |
+| `EXT-PAC-09` | Participante externo | Kevin | RF-02, RF-08, RF-15 | EV-38 a EV-40. P2, P11–P12. Solicitud presencial o por mensajería, interés en recordatorios automáticos y acceso restringido a la información. |
 | `DOC-E1` | Carta / primer contacto | Equipo | Contexto institucional | Pendiente de respaldo formal (sin entrega de Contreras). |
 | `INS-01/02` | Guiones editables | Equipo | `RF-01` a `RF-18`, `RNF-01` a `RNF-03` | Instrumentos aplicados; no son fuente de hallazgos por sí mismos. |
 
@@ -22,21 +26,21 @@ Este archivo cierra el enlace de trazabilidad del proyecto DentiTech: cada evide
 | Requisito | Evidencia / fuente | Caso de uso | MoSCoW | Entrevistador(a) |
 | :--- | :--- | :--- | :--- | :--- |
 | `RF-01` | `MED-ODO-01`, `02`, `03` | `CU-01`, `CU-05` | Must | Landy, Frixon |
-| `RF-02` | `MED-ODO-01`, `02`, `03`; `EXT-PAC-01`–`05` | `CU-01` | Must | Landy, Frixon |
-| `RF-03` | `MED-ODO-02`, `03`; `EXT-PAC-03`, `04` | `CU-01` | Must | Landy, Frixon |
-| `RF-04` | `MED-ODO-01`, `02`, `03`; `EXT-PAC-01`–`05` | `CU-02` | Must | Landy, Frixon |
+| `RF-02` | `MED-ODO-01`, `02`, `03`; `EXT-PAC-01`–`05`; `EXT-PAC-06`, `EXT-PAC-07`, `EXT-PAC-08`, `EXT-PAC-09` | `CU-01` | Must | Landy, Frixon, Kevin |
+| `RF-03` | `MED-ODO-02`, `03`; `EXT-PAC-03`, `04`; `EXT-PAC-06`, `EXT-PAC-08` | `CU-01` | Must | Landy, Frixon, Kevin |
+| `RF-04` | `MED-ODO-01`, `02`, `03`; `EXT-PAC-01`–`05`; `EXT-PAC-07`, `EXT-PAC-08` | `CU-02` | Must | Landy, Frixon, Kevin |
 | `RF-05` | `EXT-PAC-01`, `03`, `04`, `05` | `CU-01`, `CU-02` | Must | Landy, Frixon |
 | `RF-06` | `MED-ODO-03`; `EXT-PAC-03`, `04`, `05` | `CU-02` | Should | Frixon |
 | `RF-07` | `MED-ODO-01`, `03` | `CU-05` | Must | Landy, Frixon |
-| `RF-08` | `MED-ODO-03`; `EXT-PAC-01`, `02`, `03`, `05` | `CU-03` | Should | Landy, Frixon |
+| `RF-08` | `MED-ODO-03`; `EXT-PAC-01`, `02`, `03`, `05`; `EXT-PAC-09` | `CU-03` | Should | Landy, Frixon, Kevin |
 | `RF-09` | `MED-ODO-03` | `CU-05` | Must | Frixon |
 | `RF-10` | `MED-ODO-03`; `EXT-PAC-02`, `03` | `CU-05` | Should | Landy, Frixon |
-| `RF-11` | `MED-ODO-02`, `03`; `EXT-PAC-01`–`05` | `CU-04` | Must | Landy, Frixon |
+| `RF-11` | `MED-ODO-02`, `03`; `EXT-PAC-01`–`05`; `EXT-PAC-06` | `CU-04` | Must | Landy, Frixon, Kevin |
 | `RF-12` | `EXT-PAC-03`, `04` | `CU-04` | Should | Frixon |
 | `RF-13` | `MED-ODO-03` | `CU-05`, `CU-06` | Should | Frixon |
 | `RF-14` | `MED-ODO-03` | `CU-06` | Could | Frixon |
-| `RF-15` | `MED-ODO-03`; `EXT-PAC-01`–`05` | Todos | Must | Landy, Frixon |
-| `RF-16` | `MED-ODO-03` | `CU-01`, `CU-02` | Should | Frixon |
+| `RF-15` | `MED-ODO-03`; `EXT-PAC-01`–`05`; `EXT-PAC-09` | Todos | Must | Landy, Frixon, Kevin |
+| `RF-16` | `MED-ODO-03`; `EXT-PAC-07` | `CU-01`, `CU-02` | Should | Frixon, Kevin |
 | `RF-17` | `MED-ODO-03` | `CU-06` | Could | Frixon |
 | `RF-18` | `MED-ODO-02`; `EXT-PAC-01` | `CU-01` | Should | Landy |
 | `EXC-01` | `MED-ODO-03` (P9) vs. `EXT-PAC-02` (P12) | — (fuera de alcance) | Won't | Landy, Frixon |
